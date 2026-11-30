@@ -1279,6 +1279,7 @@
     CweIDs:
     - CWE-297
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     References:
@@ -1316,6 +1317,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     References:
@@ -1354,6 +1356,7 @@
     CweIDs:
     - CWE-400
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -1397,6 +1400,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 1
       redhat: 2
       ubuntu: 2
     References:
