@@ -5413,6 +5413,7 @@
     - CWE-122
     VendorSeverity:
       amazon: 3
+      azure: 3
       bitnami: 3
       redhat: 3
     CVSS:
@@ -5455,6 +5456,7 @@
     - CWE-59
     VendorSeverity:
       amazon: 3
+      azure: 3
       bitnami: 3
       redhat: 3
     CVSS:
@@ -5503,6 +5505,7 @@
     - CWE-1220
     VendorSeverity:
       amazon: 3
+      azure: 2
       bitnami: 2
       redhat: 3
     CVSS:
@@ -5816,6 +5819,7 @@
     - CWE-777
     - CWE-1286
     VendorSeverity:
+      azure: 3
       bitnami: 3
       ghsa: 3
       redhat: 3
@@ -5871,6 +5875,7 @@
     CweIDs:
     - CWE-78
     VendorSeverity:
+      azure: 3
       bitnami: 3
       ghsa: 3
       redhat: 3
@@ -5921,6 +5926,7 @@
     CweIDs:
     - CWE-144
     VendorSeverity:
+      azure: 3
       bitnami: 3
       ghsa: 3
       ubuntu: 2
@@ -5965,6 +5971,7 @@
     CweIDs:
     - CWE-522
     VendorSeverity:
+      azure: 3
       bitnami: 3
       ghsa: 3
       redhat: 2
@@ -6054,6 +6061,7 @@
     - CWE-122
     VendorSeverity:
       amazon: 3
+      azure: 3
       bitnami: 3
       redhat: 3
     CVSS:
@@ -6096,6 +6104,7 @@
     - CWE-59
     VendorSeverity:
       amazon: 3
+      azure: 3
       bitnami: 3
       redhat: 3
     CVSS:
@@ -6144,6 +6153,7 @@
     - CWE-1220
     VendorSeverity:
       amazon: 3
+      azure: 2
       bitnami: 2
       redhat: 3
     CVSS:
@@ -7170,6 +7180,7 @@
     CweIDs:
     - CWE-184
     VendorSeverity:
+      azure: 1
       redhat: 2
     CVSS:
       redhat:
@@ -17755,6 +17766,96 @@
     - https://www.cve.org/CVERecord?id=CVE-2024-2236
     PublishedDate: '2024-03-06T22:15:57.977Z'
     LastModifiedDate: '2026-11-24T05:18:11.463Z'
+  - VulnerabilityID: CVE-2026-127039
+    PkgID: libgnutls30t64@3.8.9-3+deb13u4
+    PkgName: libgnutls30t64
+    PkgIdentifier:
+      PURL: pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4?arch=amd64&distro=debian-13.8
+      UID: e8c6a3b1b686310e
+    InstalledVersion: 3.8.9-3+deb13u4
+    Status: affected
+    Layer:
+      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
+      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-127039
+    DataSource:
+      ID: debian
+      Name: Debian Security Tracker
+      URL: https://salsa.debian.org/security-tracker-team/security-tracker
+    Fingerprint: sha256:8df7f83f6426db47de6d8a67505a4331ccd6a77ce1f0216c564458f8136d1533
+    Title: The certificate authentication info handling in gnutls from 2.5.9 up t ...
+    Description: The certificate authentication info handling in gnutls from 2.5.9 up to 3.8.13 does not reset the certificate count and list pointer when re-allocation of raw_certificate_list fails, which allows remote attackers to cause a denial of service for a peer under heap pressure.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      azure: 2
+    References:
+    - https://gitlab.com/gnutls/gnutls/-/work_items/1863
+    - https://gnutls.org/security-new.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-127039
+    PublishedDate: '2026-11-19T00:17:41.443Z'
+    LastModifiedDate: '2026-11-23T16:06:05.54Z'
+  - VulnerabilityID: CVE-2026-127040
+    PkgID: libgnutls30t64@3.8.9-3+deb13u4
+    PkgName: libgnutls30t64
+    PkgIdentifier:
+      PURL: pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4?arch=amd64&distro=debian-13.8
+      UID: e8c6a3b1b686310e
+    InstalledVersion: 3.8.9-3+deb13u4
+    Status: affected
+    Layer:
+      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
+      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-127040
+    DataSource:
+      ID: debian
+      Name: Debian Security Tracker
+      URL: https://salsa.debian.org/security-tracker-team/security-tracker
+    Fingerprint: sha256:8c74a32b35a8e16b7f1bceaf8e20189148aa9b44ab9cf68396db174c3d193e60
+    Title: The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not ...
+    Description: The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not return after detecting a memory allocation failure when copying the PSK username, which allows remote attackers to cause a denial of service for a peer under heap pressure.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      azure: 2
+    References:
+    - https://gitlab.com/gnutls/gnutls/-/work_items/1868
+    - https://gnutls.org/security-new.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-127040
+    PublishedDate: '2026-11-19T00:17:41.597Z'
+    LastModifiedDate: '2026-11-23T16:06:05.54Z'
+  - VulnerabilityID: CVE-2026-127231
+    PkgID: libgnutls30t64@3.8.9-3+deb13u4
+    PkgName: libgnutls30t64
+    PkgIdentifier:
+      PURL: pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4?arch=amd64&distro=debian-13.8
+      UID: e8c6a3b1b686310e
+    InstalledVersion: 3.8.9-3+deb13u4
+    Status: affected
+    Layer:
+      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
+      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-127231
+    DataSource:
+      ID: debian
+      Name: Debian Security Tracker
+      URL: https://salsa.debian.org/security-tracker-team/security-tracker
+    Fingerprint: sha256:3e320542f8295049a4cef4d45481e940700a2d0e5fbeeca32f43c0f438cdd096
+    Title: A double free in the X.509 name constraints enforcement of GnuTLS 3.8. ...
+    Description: A double free in the X.509 name constraints enforcement of GnuTLS 3.8.13 on all platforms allows a remote attacker to cause a denial of service (application crash) via a certificate chain containing a NameConstraints extension processed while the application is under memory pressure. When an already populated name constraints object is reinitialized, previously freed list pointers are not cleared, so a memory allocation failure precisely at reinitialization leaves a dangling pointer that is freed again during a later cleanup.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      azure: 2
+    References:
+    - https://gitlab.com/gnutls/gnutls/-/work_items/1906
+    - https://gnutls.org/security-new.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-127231
+    PublishedDate: '2026-11-19T00:17:41.717Z'
+    LastModifiedDate: '2026-11-23T16:06:05.54Z'
   - VulnerabilityID: CVE-2011-3389
     PkgID: libgnutls30t64@3.8.9-3+deb13u4
     PkgName: libgnutls30t64
@@ -17955,6 +18056,7 @@
     CweIDs:
     - CWE-297
     VendorSeverity:
+      azure: 3
       debian: 1
       redhat: 2
       ubuntu: 2
@@ -17993,6 +18095,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 2
       debian: 1
       redhat: 2
       ubuntu: 2
@@ -18032,6 +18135,7 @@
     CweIDs:
     - CWE-400
     VendorSeverity:
+      azure: 3
       debian: 1
       redhat: 2
       ubuntu: 2
@@ -18076,6 +18180,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 1
       debian: 1
       redhat: 2
       ubuntu: 2
@@ -18090,87 +18195,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-95210
     PublishedDate: '2026-10-08T18:18:33.37Z'
     LastModifiedDate: '2026-11-04T05:19:06.733Z'
-  - VulnerabilityID: CVE-2026-127039
-    PkgID: libgnutls30t64@3.8.9-3+deb13u4
-    PkgName: libgnutls30t64
-    PkgIdentifier:
-      PURL: pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4?arch=amd64&distro=debian-13.8
-      UID: e8c6a3b1b686310e
-    InstalledVersion: 3.8.9-3+deb13u4
-    Status: affected
-    Layer:
-      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
-      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-127039
-    DataSource:
-      ID: debian
-      Name: Debian Security Tracker
-      URL: https://salsa.debian.org/security-tracker-team/security-tracker
-    Fingerprint: sha256:8df7f83f6426db47de6d8a67505a4331ccd6a77ce1f0216c564458f8136d1533
-    Title: The certificate authentication info handling in gnutls from 2.5.9 up t ...
-    Description: The certificate authentication info handling in gnutls from 2.5.9 up to 3.8.13 does not reset the certificate count and list pointer when re-allocation of raw_certificate_list fails, which allows remote attackers to cause a denial of service for a peer under heap pressure.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-476
-    References:
-    - https://gitlab.com/gnutls/gnutls/-/work_items/1863
-    - https://gnutls.org/security-new.html
-    PublishedDate: '2026-11-19T00:17:41.443Z'
-    LastModifiedDate: '2026-11-23T16:06:05.54Z'
-  - VulnerabilityID: CVE-2026-127040
-    PkgID: libgnutls30t64@3.8.9-3+deb13u4
-    PkgName: libgnutls30t64
-    PkgIdentifier:
-      PURL: pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4?arch=amd64&distro=debian-13.8
-      UID: e8c6a3b1b686310e
-    InstalledVersion: 3.8.9-3+deb13u4
-    Status: affected
-    Layer:
-      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
-      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-127040
-    DataSource:
-      ID: debian
-      Name: Debian Security Tracker
-      URL: https://salsa.debian.org/security-tracker-team/security-tracker
-    Fingerprint: sha256:8c74a32b35a8e16b7f1bceaf8e20189148aa9b44ab9cf68396db174c3d193e60
-    Title: The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not ...
-    Description: The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not return after detecting a memory allocation failure when copying the PSK username, which allows remote attackers to cause a denial of service for a peer under heap pressure.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-476
-    References:
-    - https://gitlab.com/gnutls/gnutls/-/work_items/1868
-    - https://gnutls.org/security-new.html
-    PublishedDate: '2026-11-19T00:17:41.597Z'
-    LastModifiedDate: '2026-11-23T16:06:05.54Z'
-  - VulnerabilityID: CVE-2026-127231
-    PkgID: libgnutls30t64@3.8.9-3+deb13u4
-    PkgName: libgnutls30t64
-    PkgIdentifier:
-      PURL: pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4?arch=amd64&distro=debian-13.8
-      UID: e8c6a3b1b686310e
-    InstalledVersion: 3.8.9-3+deb13u4
-    Status: affected
-    Layer:
-      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
-      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-127231
-    DataSource:
-      ID: debian
-      Name: Debian Security Tracker
-      URL: https://salsa.debian.org/security-tracker-team/security-tracker
-    Fingerprint: sha256:3e320542f8295049a4cef4d45481e940700a2d0e5fbeeca32f43c0f438cdd096
-    Title: A double free in the X.509 name constraints enforcement of GnuTLS 3.8. ...
-    Description: A double free in the X.509 name constraints enforcement of GnuTLS 3.8.13 on all platforms allows a remote attacker to cause a denial of service (application crash) via a certificate chain containing a NameConstraints extension processed while the application is under memory pressure. When an already populated name constraints object is reinitialized, previously freed list pointers are not cleared, so a memory allocation failure precisely at reinitialization leaves a dangling pointer that is freed again during a later cleanup.
-    Severity: UNKNOWN
-    CweIDs:
-    - CWE-415
-    References:
-    - https://gitlab.com/gnutls/gnutls/-/work_items/1906
-    - https://gnutls.org/security-new.html
-    PublishedDate: '2026-11-19T00:17:41.717Z'
-    LastModifiedDate: '2026-11-23T16:06:05.54Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: libgssapi-krb5-2@1.21.3-5+deb13u2
     PkgName: libgssapi-krb5-2
@@ -22531,8 +22555,20 @@
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:905553c45e910c3a9bbc6160f384b9cc9a705ef182a0e8be3db37022a3660ac4
     Title: CVE-2026-40558
-    Description: Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
     Severity: UNKNOWN
+    CweIDs:
+    - CWE-918
+    References:
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-29T23:17:02.033Z'
   - VulnerabilityID: CVE-2026-107161
     PkgID: libsasl2-2@2.1.28+dfsg1-9
     PkgName: libsasl2-2
@@ -27738,55 +27774,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-86138
     PublishedDate: '2026-09-05T05:17:12.6Z'
     LastModifiedDate: '2026-09-15T19:40:47.56Z'
-  - VulnerabilityID: CVE-2026-86139
-    PkgID: libxml2@2.12.7+dfsg+really2.9.14-2.1+deb13u3
-    PkgName: libxml2
-    PkgIdentifier:
-      PURL: pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3?arch=amd64&distro=debian-13.8
-      UID: b21fee86063dcf60
-    InstalledVersion: 2.12.7+dfsg+really2.9.14-2.1+deb13u3
-    Status: affected
-    Layer:
-      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
-      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
-    SeveritySource: nvd
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-86139
-    DataSource:
-      ID: debian
-      Name: Debian Security Tracker
-      URL: https://salsa.debian.org/security-tracker-team/security-tracker
-    Fingerprint: sha256:417d7c79754d34db7a0151994a05fd6bb9f6e340bac8fb0d9115821868a138d7
-    Title: 'libxml2: libxml2: Integer overflow in xmlURIEscapeStr may lead to arbitrary code execution'
-    Description: In libxml2 before 2.15.4, xmlURIEscapeStr in uri.c has an integer overflow.
-    Severity: HIGH
-    CweIDs:
-    - CWE-190
-    VendorSeverity:
-      julia: 3
-      nvd: 3
-      photon: 3
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      julia:
-        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 7.8
-      nvd:
-        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 7.8
-      redhat:
-        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
-        V3Score: 6.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-86139
-    - https://github.com/GNOME/libxml2/commit/8edbbdb09f24d26a2f900141fddc2b9d014f53b0
-    - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
-    - https://github.com/advisories/GHSA-xvw4-gjw8-rw38
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-86139
-    - https://ubuntu.com/security/notices/USN-8910-1
-    - https://www.cve.org/CVERecord?id=CVE-2026-86139
-    PublishedDate: '2026-09-05T05:17:12.73Z'
-    LastModifiedDate: '2026-09-15T19:39:45.267Z'
   - VulnerabilityID: CVE-2026-86140
     PkgID: libxml2@2.12.7+dfsg+really2.9.14-2.1+deb13u3
     PkgName: libxml2
@@ -28166,56 +28153,6 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-76781
     PublishedDate: '2026-09-17T16:17:42.07Z'
     LastModifiedDate: '2026-11-25T00:17:13.69Z'
-  - VulnerabilityID: CVE-2026-86137
-    PkgID: libxml2@2.12.7+dfsg+really2.9.14-2.1+deb13u3
-    PkgName: libxml2
-    PkgIdentifier:
-      PURL: pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3?arch=amd64&distro=debian-13.8
-      UID: b21fee86063dcf60
-    InstalledVersion: 2.12.7+dfsg+really2.9.14-2.1+deb13u3
-    Status: affected
-    Layer:
-      Digest: sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538388da72e
-      DiffID: sha256:ecdac0c33b15e4e9268b141d3808c66228862f3069eaade1b7210df15dce090f
-    SeveritySource: nvd
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-86137
-    DataSource:
-      ID: debian
-      Name: Debian Security Tracker
-      URL: https://salsa.debian.org/security-tracker-team/security-tracker
-    Fingerprint: sha256:0cac8fd6706bbfaba7708301e51bbc5f8e320c44060488faa8957a363a66f631
-    Title: 'libxml2: libxml2: Denial of Service via out-of-bounds read in xmlFAParsePosCharGroup'
-    Description: In libxml2 before 2.15.4, xmlFAParsePosCharGroup has an out-of-bounds read, aka an out-of-bounds read in the NXT macro in xmlregexp.
-    Severity: MEDIUM
-    CweIDs:
-    - CWE-125
-    VendorSeverity:
-      amazon: 2
-      azure: 1
-      julia: 2
-      nvd: 2
-      photon: 2
-      redhat: 1
-    CVSS:
-      julia:
-        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L
-        V3Score: 6.1
-      nvd:
-        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L
-        V3Score: 6.1
-      redhat:
-        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
-        V3Score: 2.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-86137
-    - https://github.com/GNOME/libxml2/commit/76fe08d97de88bfaef2f7d5cd27f11954cc5bee2
-    - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
-    - https://github.com/advisories/GHSA-cq7w-3xjv-g47g
-    - https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1099
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-86137
-    - https://www.cve.org/CVERecord?id=CVE-2026-86137
-    PublishedDate: '2026-09-05T05:17:11.49Z'
-    LastModifiedDate: '2026-09-15T19:46:11.827Z'
   - VulnerabilityID: CVE-2026-11979
     PkgID: libxml2@2.12.7+dfsg+really2.9.14-2.1+deb13u3
     PkgName: libxml2
@@ -38621,8 +38558,20 @@
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:c66d2340301309a108a8d4476c85e1ade80d73a113f8410ffeced7a24b023d77
     Title: CVE-2026-40558
-    Description: Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
     Severity: UNKNOWN
+    CweIDs:
+    - CWE-918
+    References:
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-29T23:17:02.033Z'
   - VulnerabilityID: CVE-2026-9538
     PkgID: perl-base@5.40.1-6+deb13u1
     PkgName: perl-base
@@ -38844,8 +38793,20 @@
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:42d06f088f3f475d400f3b97e8aa824668e3a9f4bbeac75a2157d0257a6974a5
     Title: CVE-2026-40558
-    Description: Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
     Severity: UNKNOWN
+    CweIDs:
+    - CWE-918
+    References:
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-29T23:17:02.033Z'
   - VulnerabilityID: CVE-2026-9538
     PkgID: perl-modules-5.40@5.40.1-6+deb13u1
     PkgName: perl-modules-5.40
@@ -39067,8 +39028,20 @@
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:85b1f6766d5299a299f66a55f463d2e3372b795f8029423f41eb9ada83ac5146
     Title: CVE-2026-40558
-    Description: Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
     Severity: UNKNOWN
+    CweIDs:
+    - CWE-918
+    References:
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-29T23:17:02.033Z'
   - VulnerabilityID: CVE-2005-1119
     PkgID: sudo@1.9.16p2-3+deb13u5
     PkgName: sudo
@@ -41121,6 +41094,7 @@
     CweIDs:
     - CWE-180
     VendorSeverity:
+      azure: 2
       redhat: 1
     CVSS:
       redhat:
@@ -41348,6 +41322,7 @@
     CweIDs:
     - CWE-180
     VendorSeverity:
+      azure: 2
       redhat: 1
     CVSS:
       redhat:
@@ -41575,6 +41550,7 @@
     CweIDs:
     - CWE-180
     VendorSeverity:
+      azure: 2
       redhat: 1
     CVSS:
       redhat:
@@ -41802,6 +41778,7 @@
     CweIDs:
     - CWE-180
     VendorSeverity:
+      azure: 2
       redhat: 1
     CVSS:
       redhat:
@@ -42414,6 +42391,7 @@
     CweIDs:
     - CWE-180
     VendorSeverity:
+      azure: 2
       redhat: 1
     CVSS:
       redhat:
