@@ -2117,6 +2117,52 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48959
     PublishedDate: '2026-05-27T04:16:31.093Z'
     LastModifiedDate: '2026-11-10T13:19:18.663Z'
+  - VulnerabilityID: CVE-2026-48961
+    PkgID: libperl5.40@5.40.1-7ubuntu0.4
+    PkgName: libperl5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=amd64&distro=ubuntu-26.04
+      UID: 25fe83ce02b78282
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-48961
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:7112753211ddf0b94049bc36ff8f35b1a7aa42aa91c03f11a7e3ee89103e8101
+    Title: 'perl-IO-Compress: IO::Compress: Denial of Service in zipdetails CLI tool via malformed Info-ZIP Unix Extra Field'
+    Description: |-
+      IO::Compress versions from 2.207 before 2.220 for Perl ship a zipdetails CLI tool that crashes with undefined subroutine on Info-ZIP Unix Extra Field with 8-byte UID or GID.
+
+      When decode_ux() in bin/zipdetails handles an Info-ZIP Unix Extra Field (tag 0x7875) with UID Size or GID Size set to 8, causing zipdetails to decode an 8-byte UID or GID value, it dispatches through decodeLitteEndian(), which calls a misnamed helper unpackValueQ. The actual function defined in the same file is unpackValue_Q (with underscore); the call raises 'Undefined subroutine &main::unpackValueQ' and the script exits with status 255.
+
+      Library callers of IO::Compress and IO::Uncompress are not affected; the defect is in the bundled CLI tool.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-755
+    VendorSeverity:
+      amazon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/3
+    - https://access.redhat.com/security/cve/CVE-2026-48961
+    - https://github.com/pmqs/IO-Compress/commit/33c89d03d6e746ed2ead4f2f6570d47864c61bc7.patch
+    - https://lists.security.metacpan.org/cve-announce/msg/40434383/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.220/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-48961
+    - https://www.cve.org/CVERecord?id=CVE-2026-48961
+    PublishedDate: '2026-05-27T04:16:31.21Z'
+    LastModifiedDate: '2026-07-24T12:10:00.21Z'
   - VulnerabilityID: CVE-2026-48962
     PkgID: libperl5.40@5.40.1-7ubuntu0.4
     PkgName: libperl5.40
@@ -2192,6 +2238,59 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48962
     PublishedDate: '2026-05-27T04:16:31.333Z'
     LastModifiedDate: '2026-11-10T13:19:18.847Z'
+  - VulnerabilityID: CVE-2026-7017
+    PkgID: libperl5.40@5.40.1-7ubuntu0.4
+    PkgName: libperl5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=amd64&distro=ubuntu-26.04
+      UID: 25fe83ce02b78282
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-7017
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:09aabd954ec915f021b5b2979dc7929e0259026be0cb1f40426399eabfec0b27
+    Title: 'perl-HTTP-Tiny: HTTP::Tiny: Information disclosure via cross-origin redirect of credential headers'
+    Description: |-
+      HTTP::Tiny versions before 0.095 for Perl forward credential headers to cross-origin redirect targets.
+
+      When the server returns a 3xx redirect, `_maybe_redirect` follows the `Location:` header and `_prepare_headers_and_cb` re-merges the caller's `headers` argument into the new request, without checking whether the redirect target shares an origin with the original URL. Caller-supplied `Authorization`, `Cookie` and `Proxy-Authorization` headers are therefore re-sent to whatever host the redirect names, across scheme, host or port boundaries, and including `https` to `http` downgrades that expose them in plaintext on the wire.
+
+      The HTTP::Tiny POD note that "Authorization headers will not be included in a redirected request" applied only to the URL-userinfo Basic-auth path, not to headers passed explicitly by the caller.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-522
+    VendorSeverity:
+      amazon: 2
+      azure: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/07/07/13
+    - https://access.redhat.com/security/cve/CVE-2026-7017
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/84984ef3930ddd4afcf5eb83b40d3cee200739c3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/8f32ca89e21c3ad0422adc698fa6ad17a193f55f.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/e7a03aedf2395158f2b0d3bad2df943349227bb3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/pull/36
+    - https://lists.security.metacpan.org/cve-announce/msg/41618211/
+    - https://metacpan.org/release/HAARG/HTTP-Tiny-0.095-TRIAL/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-7017
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://ubuntu.com/security/notices/USN-9198-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-7017
+    PublishedDate: '2026-07-07T19:16:55.53Z'
+    LastModifiedDate: '2026-11-10T13:19:40.47Z'
   - VulnerabilityID: CVE-2026-9538
     PkgID: libperl5.40@5.40.1-7ubuntu0.4
     PkgName: libperl5.40
@@ -6394,6 +6493,52 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48959
     PublishedDate: '2026-05-27T04:16:31.093Z'
     LastModifiedDate: '2026-11-10T13:19:18.663Z'
+  - VulnerabilityID: CVE-2026-48961
+    PkgID: perl@5.40.1-7ubuntu0.4
+    PkgName: perl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&distro=ubuntu-26.04
+      UID: f34c09d930c4971d
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-48961
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:92f6b577c5361351a5a67a59a9b4b99a286220ef72e916f7fbbabce6a6bbf652
+    Title: 'perl-IO-Compress: IO::Compress: Denial of Service in zipdetails CLI tool via malformed Info-ZIP Unix Extra Field'
+    Description: |-
+      IO::Compress versions from 2.207 before 2.220 for Perl ship a zipdetails CLI tool that crashes with undefined subroutine on Info-ZIP Unix Extra Field with 8-byte UID or GID.
+
+      When decode_ux() in bin/zipdetails handles an Info-ZIP Unix Extra Field (tag 0x7875) with UID Size or GID Size set to 8, causing zipdetails to decode an 8-byte UID or GID value, it dispatches through decodeLitteEndian(), which calls a misnamed helper unpackValueQ. The actual function defined in the same file is unpackValue_Q (with underscore); the call raises 'Undefined subroutine &main::unpackValueQ' and the script exits with status 255.
+
+      Library callers of IO::Compress and IO::Uncompress are not affected; the defect is in the bundled CLI tool.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-755
+    VendorSeverity:
+      amazon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/3
+    - https://access.redhat.com/security/cve/CVE-2026-48961
+    - https://github.com/pmqs/IO-Compress/commit/33c89d03d6e746ed2ead4f2f6570d47864c61bc7.patch
+    - https://lists.security.metacpan.org/cve-announce/msg/40434383/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.220/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-48961
+    - https://www.cve.org/CVERecord?id=CVE-2026-48961
+    PublishedDate: '2026-05-27T04:16:31.21Z'
+    LastModifiedDate: '2026-07-24T12:10:00.21Z'
   - VulnerabilityID: CVE-2026-48962
     PkgID: perl@5.40.1-7ubuntu0.4
     PkgName: perl
@@ -6469,6 +6614,59 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48962
     PublishedDate: '2026-05-27T04:16:31.333Z'
     LastModifiedDate: '2026-11-10T13:19:18.847Z'
+  - VulnerabilityID: CVE-2026-7017
+    PkgID: perl@5.40.1-7ubuntu0.4
+    PkgName: perl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&distro=ubuntu-26.04
+      UID: f34c09d930c4971d
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-7017
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0c4e6272ee6ffb5ccfc6d8079c831a56d742fffae492ea267bb7a34ab3a8886c
+    Title: 'perl-HTTP-Tiny: HTTP::Tiny: Information disclosure via cross-origin redirect of credential headers'
+    Description: |-
+      HTTP::Tiny versions before 0.095 for Perl forward credential headers to cross-origin redirect targets.
+
+      When the server returns a 3xx redirect, `_maybe_redirect` follows the `Location:` header and `_prepare_headers_and_cb` re-merges the caller's `headers` argument into the new request, without checking whether the redirect target shares an origin with the original URL. Caller-supplied `Authorization`, `Cookie` and `Proxy-Authorization` headers are therefore re-sent to whatever host the redirect names, across scheme, host or port boundaries, and including `https` to `http` downgrades that expose them in plaintext on the wire.
+
+      The HTTP::Tiny POD note that "Authorization headers will not be included in a redirected request" applied only to the URL-userinfo Basic-auth path, not to headers passed explicitly by the caller.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-522
+    VendorSeverity:
+      amazon: 2
+      azure: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/07/07/13
+    - https://access.redhat.com/security/cve/CVE-2026-7017
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/84984ef3930ddd4afcf5eb83b40d3cee200739c3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/8f32ca89e21c3ad0422adc698fa6ad17a193f55f.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/e7a03aedf2395158f2b0d3bad2df943349227bb3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/pull/36
+    - https://lists.security.metacpan.org/cve-announce/msg/41618211/
+    - https://metacpan.org/release/HAARG/HTTP-Tiny-0.095-TRIAL/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-7017
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://ubuntu.com/security/notices/USN-9198-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-7017
+    PublishedDate: '2026-07-07T19:16:55.53Z'
+    LastModifiedDate: '2026-11-10T13:19:40.47Z'
   - VulnerabilityID: CVE-2026-9538
     PkgID: perl@5.40.1-7ubuntu0.4
     PkgName: perl
@@ -6581,6 +6779,52 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48959
     PublishedDate: '2026-05-27T04:16:31.093Z'
     LastModifiedDate: '2026-11-10T13:19:18.663Z'
+  - VulnerabilityID: CVE-2026-48961
+    PkgID: perl-base@5.40.1-7ubuntu0.4
+    PkgName: perl-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd64&distro=ubuntu-26.04
+      UID: e9301c7753989bc3
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-48961
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:4b3720d334b466dca4401b015bbecc0c4417952b0d0648c43efbc6778f0180f4
+    Title: 'perl-IO-Compress: IO::Compress: Denial of Service in zipdetails CLI tool via malformed Info-ZIP Unix Extra Field'
+    Description: |-
+      IO::Compress versions from 2.207 before 2.220 for Perl ship a zipdetails CLI tool that crashes with undefined subroutine on Info-ZIP Unix Extra Field with 8-byte UID or GID.
+
+      When decode_ux() in bin/zipdetails handles an Info-ZIP Unix Extra Field (tag 0x7875) with UID Size or GID Size set to 8, causing zipdetails to decode an 8-byte UID or GID value, it dispatches through decodeLitteEndian(), which calls a misnamed helper unpackValueQ. The actual function defined in the same file is unpackValue_Q (with underscore); the call raises 'Undefined subroutine &main::unpackValueQ' and the script exits with status 255.
+
+      Library callers of IO::Compress and IO::Uncompress are not affected; the defect is in the bundled CLI tool.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-755
+    VendorSeverity:
+      amazon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/3
+    - https://access.redhat.com/security/cve/CVE-2026-48961
+    - https://github.com/pmqs/IO-Compress/commit/33c89d03d6e746ed2ead4f2f6570d47864c61bc7.patch
+    - https://lists.security.metacpan.org/cve-announce/msg/40434383/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.220/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-48961
+    - https://www.cve.org/CVERecord?id=CVE-2026-48961
+    PublishedDate: '2026-05-27T04:16:31.21Z'
+    LastModifiedDate: '2026-07-24T12:10:00.21Z'
   - VulnerabilityID: CVE-2026-48962
     PkgID: perl-base@5.40.1-7ubuntu0.4
     PkgName: perl-base
@@ -6656,6 +6900,59 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48962
     PublishedDate: '2026-05-27T04:16:31.333Z'
     LastModifiedDate: '2026-11-10T13:19:18.847Z'
+  - VulnerabilityID: CVE-2026-7017
+    PkgID: perl-base@5.40.1-7ubuntu0.4
+    PkgName: perl-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd64&distro=ubuntu-26.04
+      UID: e9301c7753989bc3
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-7017
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:3150cade567c3fe884ddf053ce298e264baa44f5bc8c3f53b141589cb0d8871b
+    Title: 'perl-HTTP-Tiny: HTTP::Tiny: Information disclosure via cross-origin redirect of credential headers'
+    Description: |-
+      HTTP::Tiny versions before 0.095 for Perl forward credential headers to cross-origin redirect targets.
+
+      When the server returns a 3xx redirect, `_maybe_redirect` follows the `Location:` header and `_prepare_headers_and_cb` re-merges the caller's `headers` argument into the new request, without checking whether the redirect target shares an origin with the original URL. Caller-supplied `Authorization`, `Cookie` and `Proxy-Authorization` headers are therefore re-sent to whatever host the redirect names, across scheme, host or port boundaries, and including `https` to `http` downgrades that expose them in plaintext on the wire.
+
+      The HTTP::Tiny POD note that "Authorization headers will not be included in a redirected request" applied only to the URL-userinfo Basic-auth path, not to headers passed explicitly by the caller.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-522
+    VendorSeverity:
+      amazon: 2
+      azure: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/07/07/13
+    - https://access.redhat.com/security/cve/CVE-2026-7017
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/84984ef3930ddd4afcf5eb83b40d3cee200739c3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/8f32ca89e21c3ad0422adc698fa6ad17a193f55f.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/e7a03aedf2395158f2b0d3bad2df943349227bb3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/pull/36
+    - https://lists.security.metacpan.org/cve-announce/msg/41618211/
+    - https://metacpan.org/release/HAARG/HTTP-Tiny-0.095-TRIAL/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-7017
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://ubuntu.com/security/notices/USN-9198-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-7017
+    PublishedDate: '2026-07-07T19:16:55.53Z'
+    LastModifiedDate: '2026-11-10T13:19:40.47Z'
   - VulnerabilityID: CVE-2026-9538
     PkgID: perl-base@5.40.1-7ubuntu0.4
     PkgName: perl-base
@@ -6768,6 +7065,52 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48959
     PublishedDate: '2026-05-27T04:16:31.093Z'
     LastModifiedDate: '2026-11-10T13:19:18.663Z'
+  - VulnerabilityID: CVE-2026-48961
+    PkgID: perl-modules-5.40@5.40.1-7ubuntu0.4
+    PkgName: perl-modules-5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?arch=all&distro=ubuntu-26.04
+      UID: 9649e7c13a104ce5
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-48961
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ace9768aaea10a086868cac5c8e5201a8eafd479efab59245389aa2fdbca24e2
+    Title: 'perl-IO-Compress: IO::Compress: Denial of Service in zipdetails CLI tool via malformed Info-ZIP Unix Extra Field'
+    Description: |-
+      IO::Compress versions from 2.207 before 2.220 for Perl ship a zipdetails CLI tool that crashes with undefined subroutine on Info-ZIP Unix Extra Field with 8-byte UID or GID.
+
+      When decode_ux() in bin/zipdetails handles an Info-ZIP Unix Extra Field (tag 0x7875) with UID Size or GID Size set to 8, causing zipdetails to decode an 8-byte UID or GID value, it dispatches through decodeLitteEndian(), which calls a misnamed helper unpackValueQ. The actual function defined in the same file is unpackValue_Q (with underscore); the call raises 'Undefined subroutine &main::unpackValueQ' and the script exits with status 255.
+
+      Library callers of IO::Compress and IO::Uncompress are not affected; the defect is in the bundled CLI tool.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-755
+    VendorSeverity:
+      amazon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/3
+    - https://access.redhat.com/security/cve/CVE-2026-48961
+    - https://github.com/pmqs/IO-Compress/commit/33c89d03d6e746ed2ead4f2f6570d47864c61bc7.patch
+    - https://lists.security.metacpan.org/cve-announce/msg/40434383/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.220/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-48961
+    - https://www.cve.org/CVERecord?id=CVE-2026-48961
+    PublishedDate: '2026-05-27T04:16:31.21Z'
+    LastModifiedDate: '2026-07-24T12:10:00.21Z'
   - VulnerabilityID: CVE-2026-48962
     PkgID: perl-modules-5.40@5.40.1-7ubuntu0.4
     PkgName: perl-modules-5.40
@@ -6843,6 +7186,59 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-48962
     PublishedDate: '2026-05-27T04:16:31.333Z'
     LastModifiedDate: '2026-11-10T13:19:18.847Z'
+  - VulnerabilityID: CVE-2026-7017
+    PkgID: perl-modules-5.40@5.40.1-7ubuntu0.4
+    PkgName: perl-modules-5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?arch=all&distro=ubuntu-26.04
+      UID: 9649e7c13a104ce5
+    InstalledVersion: 5.40.1-7ubuntu0.4
+    Status: affected
+    Layer:
+      Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c62da08dc
+      DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f3058c2eaa05aafcd5093585e
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-7017
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:db90558d2912fb9040042a7e53971603ba432414b8ed33adb6f66059f3eb29c9
+    Title: 'perl-HTTP-Tiny: HTTP::Tiny: Information disclosure via cross-origin redirect of credential headers'
+    Description: |-
+      HTTP::Tiny versions before 0.095 for Perl forward credential headers to cross-origin redirect targets.
+
+      When the server returns a 3xx redirect, `_maybe_redirect` follows the `Location:` header and `_prepare_headers_and_cb` re-merges the caller's `headers` argument into the new request, without checking whether the redirect target shares an origin with the original URL. Caller-supplied `Authorization`, `Cookie` and `Proxy-Authorization` headers are therefore re-sent to whatever host the redirect names, across scheme, host or port boundaries, and including `https` to `http` downgrades that expose them in plaintext on the wire.
+
+      The HTTP::Tiny POD note that "Authorization headers will not be included in a redirected request" applied only to the URL-userinfo Basic-auth path, not to headers passed explicitly by the caller.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-522
+    VendorSeverity:
+      amazon: 2
+      azure: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/07/07/13
+    - https://access.redhat.com/security/cve/CVE-2026-7017
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/84984ef3930ddd4afcf5eb83b40d3cee200739c3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/8f32ca89e21c3ad0422adc698fa6ad17a193f55f.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/commit/e7a03aedf2395158f2b0d3bad2df943349227bb3.patch
+    - https://github.com/Perl-Toolchain-Gang/HTTP-Tiny/pull/36
+    - https://lists.security.metacpan.org/cve-announce/msg/41618211/
+    - https://metacpan.org/release/HAARG/HTTP-Tiny-0.095-TRIAL/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-7017
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://ubuntu.com/security/notices/USN-9198-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-7017
+    PublishedDate: '2026-07-07T19:16:55.53Z'
+    LastModifiedDate: '2026-11-10T13:19:40.47Z'
   - VulnerabilityID: CVE-2026-9538
     PkgID: perl-modules-5.40@5.40.1-7ubuntu0.4
     PkgName: perl-modules-5.40
@@ -8782,11 +9178,15 @@
     - CWE-59
     VendorSeverity:
       alma: 2
+      julia: 2
       oracle-oval: 2
       redhat: 2
       rocky: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 4.4
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
         V3Score: 4.4
