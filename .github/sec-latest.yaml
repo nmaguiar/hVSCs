@@ -27661,7 +27661,7 @@
     - https://github.com/libexpat/libexpat/pull/1537
     - https://www.vulncheck.com/advisories/libexpat-through-2.11.0-denial-of-service-via-defineattribute-duplicate-declarations
     PublishedDate: '2026-11-27T17:17:58.203Z'
-    LastModifiedDate: '2026-11-27T17:17:58.323Z'
+    LastModifiedDate: '2026-11-30T17:18:48.45Z'
   - VulnerabilityID: CVE-2026-102010
     PkgID: libgcc-s1@14.2.0-19
     PkgName: libgcc-s1
@@ -28641,6 +28641,7 @@
     - http://www.openwall.com/lists/oss-security/2026/11/22/11
     - http://www.openwall.com/lists/oss-security/2026/11/22/6
     - http://www.openwall.com/lists/oss-security/2026/11/23/14
+    - https://access.redhat.com/errata/RHBA-2020:4548
     - https://access.redhat.com/errata/RHSA-2026:102781
     - https://access.redhat.com/security/cve/CVE-2026-129975
     - https://bugzilla.redhat.com/show_bug.cgi?id=2574514
@@ -28649,7 +28650,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-129975
     - https://www.cve.org/CVERecord?id=CVE-2026-129975
     PublishedDate: '2026-11-23T16:17:26.243Z'
-    LastModifiedDate: '2026-11-28T03:16:59.97Z'
+    LastModifiedDate: '2026-11-30T12:18:01.84Z'
   - VulnerabilityID: CVE-2026-107364
     VendorIDs:
     - DSA-6650-1
@@ -42072,7 +42073,7 @@
       Name: Debian Security Tracker
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:c7431b0ab24bd40ace1ae8a7c5230d097b025569b9704fd4fc436534af131d8a
-    Title: CVE-2026-40558
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data c ...
     Description: |-
       Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
 
@@ -42083,10 +42084,11 @@
     CweIDs:
     - CWE-918
     References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
     - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
     - https://metacpan.org/release/SHAY/libnet-3.17/changes
     PublishedDate: '2026-11-29T23:17:02.033Z'
-    LastModifiedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-30T01:17:04.91Z'
   - VulnerabilityID: CVE-2026-107161
     PkgID: libsasl2-2@2.1.28+dfsg1-9
     PkgName: libsasl2-2
@@ -45987,7 +45989,7 @@
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
     PublishedDate: '2026-11-24T12:17:25.983Z'
-    LastModifiedDate: '2026-11-24T18:50:55.377Z'
+    LastModifiedDate: '2026-11-30T17:18:57.517Z'
   - VulnerabilityID: CVE-2026-84786
     PkgID: libssl3t64@3.5.7-1~deb13u2
     PkgName: libssl3t64
@@ -50172,6 +50174,8 @@
     Title: 'zstd: Zstandard Information Disclosure via Uninitialized Buffer'
     Description: An information disclosure vulnerability in Zstandard versions 1.5.1 through 1.5.7 allows specially crafted compressed data to expose the contents of an internal buffer through decompressed output. The buffer is 64 KiB in the default configuration and may contain uninitialized memory or literals from earlier decompressions performed using the same decompression context. An attacker who can submit compressed data and observe the resulting output can recover the buffer's contents.
     Severity: HIGH
+    CweIDs:
+    - CWE-226
     VendorSeverity:
       redhat: 3
     CVSS:
@@ -50186,7 +50190,7 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-124851
     - https://www.facebook.com/security/advisories/cve-2026-124851
     PublishedDate: '2026-11-24T00:17:28.767Z'
-    LastModifiedDate: '2026-11-28T03:16:59.557Z'
+    LastModifiedDate: '2026-11-30T15:17:15.763Z'
   - VulnerabilityID: CVE-2026-115819
     PkgID: locales@2.41-12+deb13u3
     PkgName: locales
@@ -60357,7 +60361,7 @@
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
     PublishedDate: '2026-11-24T12:17:25.983Z'
-    LastModifiedDate: '2026-11-24T18:50:55.377Z'
+    LastModifiedDate: '2026-11-30T17:18:57.517Z'
   - VulnerabilityID: CVE-2026-84786
     PkgID: openssl@3.5.7-1~deb13u2
     PkgName: openssl
@@ -62949,7 +62953,7 @@
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
     PublishedDate: '2026-11-24T12:17:25.983Z'
-    LastModifiedDate: '2026-11-24T18:50:55.377Z'
+    LastModifiedDate: '2026-11-30T17:18:57.517Z'
   - VulnerabilityID: CVE-2026-84786
     PkgID: openssl-provider-legacy@3.5.7-1~deb13u2
     PkgName: openssl-provider-legacy
@@ -65282,7 +65286,7 @@
       Name: Debian Security Tracker
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:e954b7b4c8ce263682eba9606bfc4fed65a02b4ab4ee859bf66fe63d9b8c0f22
-    Title: CVE-2026-40558
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data c ...
     Description: |-
       Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
 
@@ -65293,10 +65297,11 @@
     CweIDs:
     - CWE-918
     References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
     - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
     - https://metacpan.org/release/SHAY/libnet-3.17/changes
     PublishedDate: '2026-11-29T23:17:02.033Z'
-    LastModifiedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-30T01:17:04.91Z'
   - VulnerabilityID: CVE-2026-13221
     PkgID: perl-base@5.40.1-6
     PkgName: perl-base
@@ -66304,7 +66309,7 @@
       Name: Debian Security Tracker
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:acd9d23b1193158ffa9afc0b054993ef3ddb8796a4c9fcdcc5e782abc47e09f7
-    Title: CVE-2026-40558
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data c ...
     Description: |-
       Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
 
@@ -66315,10 +66320,11 @@
     CweIDs:
     - CWE-918
     References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
     - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
     - https://metacpan.org/release/SHAY/libnet-3.17/changes
     PublishedDate: '2026-11-29T23:17:02.033Z'
-    LastModifiedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-30T01:17:04.91Z'
   - VulnerabilityID: CVE-2026-13221
     PkgID: perl-modules-5.40@5.40.1-6
     PkgName: perl-modules-5.40
@@ -67326,7 +67332,7 @@
       Name: Debian Security Tracker
       URL: https://salsa.debian.org/security-tracker-team/security-tracker
     Fingerprint: sha256:d86c72329347a87a5faa7eb0346093f8bab2788b62e44712600c8a68735b1da3
-    Title: CVE-2026-40558
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data c ...
     Description: |-
       Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
 
@@ -67337,10 +67343,11 @@
     CweIDs:
     - CWE-918
     References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
     - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
     - https://metacpan.org/release/SHAY/libnet-3.17/changes
     PublishedDate: '2026-11-29T23:17:02.033Z'
-    LastModifiedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-11-30T01:17:04.91Z'
   - VulnerabilityID: CVE-2026-96512
     PkgID: sudo@1.9.16p2-3+deb13u2
     PkgName: sudo
@@ -68553,11 +68560,15 @@
     - CWE-59
     VendorSeverity:
       alma: 2
+      julia: 2
       oracle-oval: 2
       redhat: 2
       rocky: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 4.4
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
         V3Score: 4.4
