@@ -278,8 +278,8 @@
 │                        │       │                  95                                                         
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-274
 │                        │       │                  56                                                         
-│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-536
-│                        │       │                  12                                                         
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548340        
+│                        │       │                                                                             
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-536
 │                        │       │                  13                                                         
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-536
@@ -483,23 +483,17 @@
 │                        │       │                  9                                                          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
-│                        │       │                  https://lists.fedoraproject.org/archives/list/package-annou
-│                        │       │                  nce@lists.fedoraproject.org/message/ODBY7RVMGZCBSTWF2OZGIZS
-│                        │       │                  ...                                                        
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522607        
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-78409      
 │                        │       │                                                                             
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2522607        
 │                        │       │                                                                             
 │                        │       │                  https://github.com/bottlerocket-os/bottlerocket-core-kit/bl
 │                        │       │                  ob/develop/advisories/18.0.0/BRSA-ohdd8mq75jp1.toml        
-│                        │       │                                                                             
 │                        │       │                  https://github.com/util-linux/util-linux/security/advisorie
 │                        │       │                  s/GHSA-8f2p-47x3-43mv                                      
-│                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78409            
 │                        │       │                                                                             
-│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409            
-│                        │       │                                                                             
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
@@ -2775,7 +2769,7 @@
 │                        │       │                  https://bugzilla.redhat.com/2427870                          
 │                        │       │                  https://bugzilla.redhat.com/2529201                          
 │                        │       │                  https://bugzilla.redhat.com/2529203                          
-│                        │       │                  https://access.redhat.com/errata/RHSA-2026:34365             
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2427870          
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2529201          
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2529203          
 │                        │       │                  https://creativecommons.org/licenses/by/4.0/                 
@@ -4366,7 +4360,7 @@
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-102473
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2543005   
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102473      
-│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-102473      
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:10225      
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-29T10:17:10.383Z 
 │                        │       ╰ LastModifiedDate: 2026-11-05T17:17:31.79Z 
@@ -4517,7 +4511,7 @@
 │                        │       ├ References                                                             
 │                        │       │                  ──────────────────────────────────────────────────────
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-128886
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2472930   
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:3193       
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-128886      
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-128886      
 │                        │       │                  
@@ -6089,7 +6083,7 @@
 │                        │       │                           ╰ V3Score : 3.6 
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
-│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-105712     
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:10217           
 │                        │       │                  https://github.com/gpg/gnupg/commit/7a2692fe5e580ae3bbb2a47
 │                        │       │                  abc4baaf1af65aa88                                          
 │                        │       │                  https://lists.gnupg.org/pipermail/gnupg-announce/2026q2/000
@@ -7887,8 +7881,8 @@
 │                        │       │                  xj-jvxr                                                    
 │                        │       │                  https://gitlab.com/git-scm/git/-/blob/v2.50.2/Documentation
 │                        │       │                  /RelNotes/2.50.2.adoc                                      
-│                        │       │                  https://gitlab.com/git-scm/git/-/blob/v2.51.3/Documentation
-│                        │       │                  /RelNotes/2.51.3.adoc                                      
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-42499            
+│                        │       │                                                                             
 │                        │       │                  https://gitlab.com/git-scm/git/-/blob/v2.52.1/Documentation
 │                        │       │                  /RelNotes/2.52.1.adoc                                      
 │                        │       │                  https://gitlab.com/git-scm/git/-/blob/v2.53.1/Documentation
@@ -8335,9 +8329,9 @@
 │                        │       │                   exists in tpm2daemon during handling of the PKDECRYPT
 │                        │       │                   command for TPM-backed RSA and ECC keys. 
 │                        │       ├ Severity        : HIGH 
-│                        │       ├ CweIDs                  
-│                        │       │                  ───────
-│                        │       │                  CWE-121
+│                        │       ├ CweIDs                       
+│                        │       │                  ────────────
+│                        │       │                  GO-2026-6091
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ amazon     : 3 
 │                        │       │                  ├ azure      : 3 
@@ -8607,7 +8601,7 @@
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-57062      
 │                        │       │                  https://ubuntu.com/security/notices/USN-8720-1       
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-57062      
-│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2025-61725      
+│                        │       │                  https://www.gnupg.org/download                       
 │                        │       │                  https://www.gnupg.org/download/                      
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T18:18:10.973Z 
@@ -8799,7 +8793,7 @@
 │                        │       │                  https://dev.gnupg.org/D556                              
 │                        │       │                  https://dev.gnupg.org/T5993                             
 │                        │       │                  https://marc.info/?l=oss-security&m=165696590211434&w=4 
-│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2022-3219          
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-98610.html    
 │                        │       │                  https://security.netapp.com/advisory/ntap-20230324-0001/
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2022-3219          
 │                        │       │                  
@@ -12169,7 +12163,7 @@
 │                        │       │                  08                                                         
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-784
 │                        │       │                  10                                                         
-│                        │       │                  https://errata.rockylinux.org/RLSA-2026:93461              
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548347        
 │                        │       │                                                                             
 │                        │       │                  https://github.com/bottlerocket-os/bottlerocket-core-kit/bl
 │                        │       │                  ob/develop/advisories/18.0.0/BRSA-fdl5c89i6p2y.toml        
@@ -12191,7 +12185,7 @@
 │                        │       │                                                                             
 │                        │       │                  https://linux.oracle.com/errata/ELSA-2026-93461.html       
 │                        │       │                                                                             
-│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-76642            
+│                        │       │                  GO-2026-6600                                               
 │                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-76642            
 │                        │       │                                                                             
@@ -14649,7 +14643,7 @@
 │                        │       │                  http://cxib.net/stuff/glob-0day.c                        
 │                        │       │                  http://securityreason.com/achievement_securityalert/89   
 │                        │       │                  http://securityreason.com/exploitalert/9223              
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444      
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2010-4756     
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=681681       
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2010-4756
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2010-4756           
@@ -17387,17 +17381,17 @@
 │                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I
 │                        │       │                           │           :L/A:N 
 │                        │       │                           ╰ V3Score : 3.7 
-│                        │       ├ References                                                            
-│                        │       │                  ─────────────────────────────────────────────────────
-│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-87864
-│                        │       │                  https://curl.se/docs/CVE-2026-87864.html             
-│                        │       │                  https://curl.se/docs/CVE-2026-87864.json             
-│                        │       │                  https://hackerone.com/reports/3972403                
-│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-87864      
-│                        │       │                  https://ubuntu.com/security/notices/USN-8927-1       
-│                        │       │                  https://ubuntu.com/security/notices/USN-8927-2       
-│                        │       │                  https://ubuntu.com/security/notices/USN-8932-1       
-│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-87864      
+│                        │       ├ References       ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-20T21:17:20.497Z 
 │                        │       ╰ LastModifiedDate: 2026-10-30T12:16:46.137Z 
@@ -17442,7 +17436,7 @@
 │                        │       │                           ╰ V3Score : 3.7 
 │                        │       ├ References                                                            
 │                        │       │                  ─────────────────────────────────────────────────────
-│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-87865
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:86196     
 │                        │       │                  https://curl.se/docs/CVE-2026-87865.html             
 │                        │       │                  https://curl.se/docs/CVE-2026-87865.json             
 │                        │       │                  https://hackerone.com/reports/3975408                
@@ -18554,7 +18548,7 @@
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
-│                        │       │                  CWE-305
+│                        │       │                  false  
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ alma       : 2 
 │                        │       │                  ├ amazon     : 2 
@@ -22075,7 +22069,7 @@
 │                        │       │                  ...
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-27T17:17:58.203Z 
-│                        │       ╰ LastModifiedDate: 2026-11-27T17:17:58.323Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T17:18:48.45Z 
 │                        ├ [337] ╭ VulnerabilityID : CVE-2026-102010 
 │                        │       ├ PkgID           : libgcc-s1@14.2.0-19 
 │                        │       ├ PkgName         : libgcc-s1 
@@ -29410,7 +29404,8 @@
 │                        │       │                          rity-tracker 
 │                        │       ├ Fingerprint     : sha256:905553c45e910c3a9bbc6160f384b9cc9a705ef182a0e8be3db
 │                        │       │                   37022a3660ac4 
-│                        │       ├ Title           : CVE-2026-40558 
+│                        │       ├ Title           : Net::FTP versions before 3.17 for Perl connect the passive
+│                        │       │                    data c ... 
 │                        │       ├ Description     : Net::FTP versions before 3.17 for Perl connect the passive
 │                        │       │                    data channel to the address named in the server's PASV
 │                        │       │                   reply.
@@ -29428,13 +29423,14 @@
 │                        │       │                  
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/29/7    
 │                        │       │                  https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa
 │                        │       │                  901a9bc2aad2b635b5434154983ff12.patch                      
 │                        │       │                  https://metacpan.org/release/SHAY/libnet-3.17/changes      
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-29T23:17:02.033Z 
-│                        │       ╰ LastModifiedDate: 2026-11-29T23:17:02.033Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T01:17:04.91Z 
 │                        ├ [434] ╭ VulnerabilityID : CVE-2026-107161 
 │                        │       ├ PkgID           : libsasl2-2@2.1.28+dfsg1-9 
 │                        │       ├ PkgName         : libsasl2-2 
@@ -32366,7 +32362,7 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-24T18:50:55.377Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                        ├ [473] ╭ VulnerabilityID : CVE-2026-84786 
 │                        │       ├ PkgID           : libssl3t64@3.5.9-1~deb13u1 
 │                        │       ├ PkgName         : libssl3t64 
@@ -47675,7 +47671,7 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-24T18:50:55.377Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                        ├ [683] ╭ VulnerabilityID : CVE-2026-84786 
 │                        │       ├ PkgID           : openssl@3.5.9-1~deb13u1 
 │                        │       ├ PkgName         : openssl 
@@ -48997,7 +48993,7 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-24T18:50:55.377Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                        ├ [697] ╭ VulnerabilityID : CVE-2026-84786 
 │                        │       ├ PkgID           : openssl-provider-legacy@3.5.9-1~deb13u1 
 │                        │       ├ PkgName         : openssl-provider-legacy 
@@ -50611,7 +50607,8 @@
 │                        │       │                          rity-tracker 
 │                        │       ├ Fingerprint     : sha256:c66d2340301309a108a8d4476c85e1ade80d73a113f8410ffec
 │                        │       │                   ed7a24b023d77 
-│                        │       ├ Title           : CVE-2026-40558 
+│                        │       ├ Title           : Net::FTP versions before 3.17 for Perl connect the passive
+│                        │       │                    data c ... 
 │                        │       ├ Description     : Net::FTP versions before 3.17 for Perl connect the passive
 │                        │       │                    data channel to the address named in the server's PASV
 │                        │       │                   reply.
@@ -50629,13 +50626,14 @@
 │                        │       │                  
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/29/7    
 │                        │       │                  https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa
 │                        │       │                  901a9bc2aad2b635b5434154983ff12.patch                      
 │                        │       │                  https://metacpan.org/release/SHAY/libnet-3.17/changes      
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-29T23:17:02.033Z 
-│                        │       ╰ LastModifiedDate: 2026-11-29T23:17:02.033Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T01:17:04.91Z 
 │                        ├ [719] ╭ VulnerabilityID : CVE-2026-9538 
 │                        │       ├ PkgID           : perl-base@5.40.1-6+deb13u1 
 │                        │       ├ PkgName         : perl-base 
@@ -50924,7 +50922,8 @@
 │                        │       │                          rity-tracker 
 │                        │       ├ Fingerprint     : sha256:42d06f088f3f475d400f3b97e8aa824668e3a9f4bbeac75a215
 │                        │       │                   7d0257a6974a5 
-│                        │       ├ Title           : CVE-2026-40558 
+│                        │       ├ Title           : Net::FTP versions before 3.17 for Perl connect the passive
+│                        │       │                    data c ... 
 │                        │       ├ Description     : Net::FTP versions before 3.17 for Perl connect the passive
 │                        │       │                    data channel to the address named in the server's PASV
 │                        │       │                   reply.
@@ -50942,13 +50941,14 @@
 │                        │       │                  
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/29/7    
 │                        │       │                  https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa
 │                        │       │                  901a9bc2aad2b635b5434154983ff12.patch                      
 │                        │       │                  https://metacpan.org/release/SHAY/libnet-3.17/changes      
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-29T23:17:02.033Z 
-│                        │       ╰ LastModifiedDate: 2026-11-29T23:17:02.033Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T01:17:04.91Z 
 │                        ├ [724] ╭ VulnerabilityID : CVE-2026-9538 
 │                        │       ├ PkgID           : perl-modules-5.40@5.40.1-6+deb13u1 
 │                        │       ├ PkgName         : perl-modules-5.40 
@@ -51237,7 +51237,8 @@
 │                        │       │                          rity-tracker 
 │                        │       ├ Fingerprint     : sha256:85b1f6766d5299a299f66a55f463d2e3372b795f8029423f41e
 │                        │       │                   b9ada83ac5146 
-│                        │       ├ Title           : CVE-2026-40558 
+│                        │       ├ Title           : Net::FTP versions before 3.17 for Perl connect the passive
+│                        │       │                    data c ... 
 │                        │       ├ Description     : Net::FTP versions before 3.17 for Perl connect the passive
 │                        │       │                    data channel to the address named in the server's PASV
 │                        │       │                   reply.
@@ -51255,13 +51256,14 @@
 │                        │       │                  
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/29/7    
 │                        │       │                  https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa
 │                        │       │                  901a9bc2aad2b635b5434154983ff12.patch                      
 │                        │       │                  https://metacpan.org/release/SHAY/libnet-3.17/changes      
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-29T23:17:02.033Z 
-│                        │       ╰ LastModifiedDate: 2026-11-29T23:17:02.033Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T01:17:04.91Z 
 │                        ├ [729] ╭ VulnerabilityID : CVE-2005-1119 
 │                        │       ├ PkgID           : sudo@1.9.16p2-3+deb13u5 
 │                        │       ├ PkgName         : sudo 
@@ -52736,11 +52738,15 @@
 │                        │       │                  CWE-59
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ alma       : 2 
+│                        │       │                  ├ julia      : 2 
 │                        │       │                  ├ oracle-oval: 2 
 │                        │       │                  ├ redhat     : 2 
 │                        │       │                  ├ rocky      : 2 
 │                        │       │                  ╰ ubuntu     : 2 
-│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I
+│                        │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I
+│                        │       │                  │        │           :L/A:N 
+│                        │       │                  │        ╰ V3Score : 4.4 
+│                        │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I
 │                        │       │                           │           :L/A:N 
 │                        │       │                           ╰ V3Score : 4.4 
 │                        │       ├ References                                                                    
@@ -71646,7 +71652,7 @@
 │                        │     │                  ──────────────────────────────────────────────────────────────
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:93617              
 │                        │     │                  https://access.redhat.com/errata/RHSA-2026:98479              
-│                        │     │                  https://github.com/golang/go/issues/67680                     
+│                        │     │                  https://access.redhat.com/security/cve/CVE-2026-78669         
 │                        │     │                  https://bugzilla.redhat.com/2548334                           
 │                        │     │                  https://bugzilla.redhat.com/2548336                           
 │                        │     │                  https://bugzilla.redhat.com/2548341                           
@@ -72809,7 +72815,7 @@
 │                        │     │                                                                               
 │                        │     │                  https://github.com/moby/moby/releases/tag/docker-v29.7.0     
 │                        │     │                                                                               
-│                        │     │                  https://ubuntu.com/security/notices/USN-8697-1               
+│                        │     │                  https://linux.oracle.com/cve/CVE-2026-17106.html             
 │                        │     │                                                                               
 │                        │     │                  https://linux.oracle.com/errata/ELSA-2026-98554.html         
 │                        │     │                                                                               
@@ -73785,9 +73791,9 @@
 │                        │      │                   during parsing and materialize Data strings once at the end
 │                        │      │                    of parse. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                                                           
-│                        │      │                  ────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:60025
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-407
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ amazon: 3 
 │                        │      │                  ├ azure : 2 
@@ -74112,7 +74118,7 @@
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-78660.html              
 │                        │      │                  https://linux.oracle.com/errata/ELSA-2026-103499.html         
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78660               
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:29854              
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6610                          
 │                        │      │                  https://ubuntu.com/security/notices/USN-8935-1                
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78660               
 │                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9      
@@ -76007,7 +76013,7 @@
 │                        │      ├ References                                                                   
 │                        │      │                  ────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:23262            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:23264            
+│                        │      │                  https://cert.pl/en/posts/2026/07/CVE-2026-53910             
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:29980            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:29981            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33574            
@@ -76381,7 +76387,7 @@
 │                        │      │                  https://bugzilla.redhat.com/2456333                         
 │                        │      │                  https://bugzilla.redhat.com/2456339                         
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2456335         
-│                        │      │                  https://curl.se/docs/CVE-2025-15224.html                    
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2456339         
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2480757         
 │                        │      │                  https://creativecommons.org/licenses/by/4.0/                
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2713
@@ -76416,9 +76422,9 @@
 │                        │      ├ PublishedDate   : 2026-04-08T02:16:03.247Z 
 │                        │      ╰ LastModifiedDate: 2026-09-18T13:17:45.92Z 
 │                        ├ [12] ╭ VulnerabilityID : CVE-2026-32281 
-│                        │      ├ VendorIDs                                                                     
-│                        │      │                  ─────────────────────────────────────────────────────────────
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-14017
+│                        │      ├ VendorIDs                    
+│                        │      │                  ────────────
+│                        │      │                  GO-2026-4946
 │                        │      │                  
 │                        │      ├ PkgID           : stdlib@v1.20.7 
 │                        │      ├ PkgName         : stdlib 
@@ -76969,7 +76975,7 @@
 │                        ├ [15] ╭ VulnerabilityID : CVE-2026-33814 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  GO-2026-4918
+│                        │      │                  CWE-787     
 │                        │      │                  
 │                        │      ├ PkgID           : stdlib@v1.20.7 
 │                        │      ├ PkgName         : stdlib 
@@ -77277,10 +77283,10 @@
 │                        │      │                   ParseAddressList, and ParseDate were able to trigger
 │                        │      │                   excessive CPU exhaustion and memory allocations. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-770
-│                        │      │                  CWE-606
+│                        │      ├ CweIDs                   
+│                        │      │                  ────────
+│                        │      │                  CWE-1220
+│                        │      │                  CWE-606 
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ alma       : 3 
 │                        │      │                  ├ amazon     : 3 
@@ -77743,7 +77749,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-39821.html            
 │                        │      │                                                                              
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-97386.html        
+│                        │      │                  https://linux.oracle.com/cve/CVE-2024-52005.html            
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-39821             
 │                        │      │                                                                              
@@ -77919,7 +77925,7 @@
 │                        │      │                  https://go.dev/cl/775320                                     
 │                        │      │                  https://go.dev/issue/79006                                   
 │                        │      │                  https://groups.google.com/g/golang-announce/c/qcCIEXso47M    
-│                        │      │                  https://linux.oracle.com/cve/CVE-2026-39836.html             
+│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-105802             
 │                        │      │                  https://linux.oracle.com/errata/ELSA-2026-22121.html         
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-39836              
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-4971                         
@@ -80665,10 +80671,10 @@
 │                        │      ├ PublishedDate   : 2025-02-06T17:15:21.41Z 
 │                        │      ╰ LastModifiedDate: 2026-06-17T08:50:38.563Z 
 │                        ├ [47] ╭ VulnerabilityID : CVE-2025-22870 
-│                        │      ├ VendorIDs                           
-│                        │      │                  ───────────────────
-│                        │      │                  GHSA-qxp5-gwg8-xv66
-│                        │      │                  GO-2025-3503       
+│                        │      ├ VendorIDs                                                      
+│                        │      │                  ──────────────────────────────────────────────
+│                        │      │                  GHSA-qxp5-gwg8-xv66                           
+│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2022-3219
 │                        │      │                  
 │                        │      ├ PkgID           : stdlib@v1.20.7 
 │                        │      ├ PkgName         : stdlib 
@@ -81894,7 +81900,7 @@
 │                        │      │                  ─────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-27142    
 │                        │      │                  https://go.dev/cl/752081                                 
-│                        │      │                  https://go.dev/issue/77954                               
+│                        │      │                  https://linux.oracle.com/cve/CVE-2026-107778.html        
 │                        │      │                  https://groups.google.com/g/golang-announce/c/EdhZqrQ98hk
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-27142          
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-4603                     
@@ -85289,166 +85295,86 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51194            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51341            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:52826            
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1073
-│                        │      │                  64                                                          
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:53374            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53412            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53413            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53415            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:53530            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54191            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54274            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54283            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54284            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54285            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54286            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54287            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54395            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54401            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54435            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54441            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54531            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54580            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54757            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56143            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56223            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56340            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56431            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57194            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57541            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57649            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:57845            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:59546            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:59549            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:59562            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:60315            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:60354            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:60387            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:60520            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:61245            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:61253            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:62549            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:63134            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65126            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65153            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65359            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65534            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65851            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:65886            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66016            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66022            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66350            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:66432            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67149            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67159            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67160            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67287            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67319            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:67517            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:68504            
-│                        │      │                                                                              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-39821       
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2467809                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2467820                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2480756                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2484204                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2515815                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2515820                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2515827                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2515838                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2515839                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/2515840                         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2456333         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2456339         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467809         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467820         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467822         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2480756         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2484204         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515838         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839         
-│                        │      │                                                                              
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515840         
-│                        │      │                                                                              
 │                        │      │                  https://creativecommons.org/licenses/by/4.0/                
-│                        │      │                                                                              
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3228
 │                        │      │                  0                                                           
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3228
@@ -86287,9 +86213,9 @@
 │                        │      ├ Description     : A norm.Iter can enter an infinite loop when handling input
 │                        │      │                   containing invalid UTF-8 bytes. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-835
+│                        │      ├ CweIDs                                                              
+│                        │      │                  ───────────────────────────────────────────────────
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2446448
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ alma       : 3 
 │                        │      │                  ├ amazon     : 3 
@@ -86393,7 +86319,7 @@
 │                        │      ├ Severity        : HIGH 
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
-│                        │      │                  CWE-400
+│                        │      │                  CWE-305
 │                        │      │                  
 │                        │      ├ VendorSeverity   ╭ azure : 3 
 │                        │      │                  ├ ghsa  : 3 
@@ -87151,7 +87077,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33155            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33160            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33163            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:33173            
+│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2025-10966             
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33183            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33524            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33531            
@@ -89634,74 +89560,74 @@
 │                      ├ Title    : Asymmetric Private Key 
 │                      ├ StartLine: 2 
 │                      ├ EndLine  : 6 
-│                      ├ Code      ─ Lines Number│Content│IsCause│Annotation│Truncated│Highlighted│FirstCause│...
-│                      │                   ──────┼───────┼───────┼──────────┼─────────┼───────────┼──────────┼...
-│                      │                   1     │-----BE│false  │          │false    │-----BEGIN │false     │...
-│                      │                         │GIN    │       │          │         │OPENSSH    │          │...
-│                      │                         │OPENSSH│       │          │         │PRIVATE    │          │...
-│                      │                         │PRIVATE│       │          │         │KEY-----   │          │...
-│                      │                         │KEY----│       │          │         │           │          │...
-│                      │                         │-      │       │          │         │           │          │...
-│                      │                   2     │*******│true   │          │false    │***********│true      │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │****       │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                   3     │*******│true   │          │false    │***********│false     │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │****       │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                   4     │*******│true   │          │false    │***********│false     │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │****       │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                   5     │*******│true   │          │false    │***********│false     │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │****       │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                   6     │*******│true   │          │false    │***********│false     │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │***********│          │...
-│                      │                         │*******│       │          │         │*          │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │*******│       │          │         │           │          │...
-│                      │                         │       │       │          │         │           │          │...
-│                      │                         │       │       │          │         │           │          │...
-│                      │                   7     │-----EN│false  │          │false    │-----END   │false     │...
-│                      │                         │D      │       │          │         │OPENSSH    │          │...
-│                      │                         │OPENSSH│       │          │         │PRIVATE    │          │...
-│                      │                         │PRIVATE│       │          │         │KEY-----   │          │...
-│                      │                         │KEY----│       │          │         │           │          │...
-│                      │                         │-      │       │          │         │           │          │...
-│                      │                         │       │       │          │         │           │          │...
-│                      │                         │       │       │          │         │           │          │...
-│                      │                         │       │       │          │         │           │          │...
-│                      │                         │       │       │          │         │           │          │...
+│                      ├ Code      ─ Lines Number                                         │Content│IsCause│...
+│                      │                   ───────────────────────────────────────────────┼───────┼───────┼...
+│                      │                   https://www.cve.org/CVERecord?id=CVE-2026-10536│-----BE│false  │...
+│                      │                                                                  │GIN    │       │...
+│                      │                                                                  │OPENSSH│       │...
+│                      │                                                                  │PRIVATE│       │...
+│                      │                                                                  │KEY----│       │...
+│                      │                                                                  │-      │       │...
+│                      │                   2                                              │*******│true   │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                   3                                              │*******│true   │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                   4                                              │*******│true   │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                   5                                              │*******│true   │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                   6                                              │*******│true   │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │*******│       │...
+│                      │                                                                  │       │       │...
+│                      │                                                                  │       │       │...
+│                      │                   7                                              │-----EN│false  │...
+│                      │                                                                  │D      │       │...
+│                      │                                                                  │OPENSSH│       │...
+│                      │                                                                  │PRIVATE│       │...
+│                      │                                                                  │KEY----│       │...
+│                      │                                                                  │-      │       │...
+│                      │                                                                  │       │       │...
+│                      │                                                                  │       │       │...
+│                      │                                                                  │       │       │...
+│                      │                                                                  │       │       │...
 │                      │                   
 │                      ├ Match    : ********************************************************************** 
 │                      ├ Layer     ╭ Digest   : sha256:8349978c7ec327bf395d3a20f33800be71e9c9c232b180046fa3c538
