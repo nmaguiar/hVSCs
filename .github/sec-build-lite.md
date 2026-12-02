@@ -176,6 +176,8 @@
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
 │                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -238,7 +240,7 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
 │                        ├ [2]   ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : bsdutils@1:2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : bsdutils 
@@ -288,6 +290,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -350,13 +354,13 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
 │                        ├ [3]   ╭ VulnerabilityID : CVE-2026-102473 
 │                        │       ├ PkgID           : dash@0.5.12-12ubuntu3 
 │                        │       ├ PkgName         : dash 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/dash@0.5.12-12ubuntu3?arch=amd64&dis
 │                        │       │                  │       tro=ubuntu-26.04 
-│                        │       │                  ╰ UID : aae76bcb2cfc4bd9 
+│                        │       │                  ╰ UID : 54a5f28898f0b771 
 │                        │       ├ InstalledVersion: 0.5.12-12ubuntu3 
 │                        │       ├ Status          : affected 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
@@ -402,7 +406,7 @@
 │                        │       ├ PkgName         : dash 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/dash@0.5.12-12ubuntu3?arch=amd64&dis
 │                        │       │                  │       tro=ubuntu-26.04 
-│                        │       │                  ╰ UID : aae76bcb2cfc4bd9 
+│                        │       │                  ╰ UID : 54a5f28898f0b771 
 │                        │       ├ InstalledVersion: 0.5.12-12ubuntu3 
 │                        │       ├ Status          : affected 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
@@ -941,7 +945,7 @@
 │                        │       │                           ╰ V3Score : 3.6 
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
-│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-105712     
+│                        │       │                  https://bugzilla.redhat.com/2548334                        
 │                        │       │                  https://github.com/gpg/gnupg/commit/7a2692fe5e580ae3bbb2a47
 │                        │       │                  abc4baaf1af65aa88                                          
 │                        │       │                  https://lists.gnupg.org/pipermail/gnupg-announce/2026q2/000
@@ -1408,6 +1412,8 @@
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
 │                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -1470,7 +1476,7 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
 │                        ├ [20]  ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : libblkid1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libblkid1 
@@ -1520,6 +1526,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -1582,8 +1590,1118 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [21]  ╭ VulnerabilityID : CVE-2026-19617 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [21]  ╭ VulnerabilityID : CVE-2026-100290 
+│                        │       ├ PkgID           : libc-bin@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-bin 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 12fcc0b2c6aa4cbb 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-100290 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:57c33ffb7d35f50697a3fa70d8e73d103901392c501a9723608
+│                        │       │                   54cad09e55a7f 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via memory allocation
+│                        │       │                   failure during regular expression processing 
+│                        │       ├ Description     : The regcomp and regexec functions in the GNU C Library
+│                        │       │                   version 2.3 to version 2.44 may read freed memory and free
+│                        │       │                    the same heap block twice when a memory allocation fails
+│                        │       │                   while a regular expression is compiled or matched.  The
+│                        │       │                   re_dfa_add_node (the NFA node table) and build_range_exp
+│                        │       │                   (bracket ranges) grow several arrays with consecutive
+│                        │       │                   realloc calls and store the new pointers only after all of
+│                        │       │                    them succeed.  When a later call fails, the pattern
+│                        │       │                   buffer keeps pointers to blocks that were already freed,
+│                        │       │                   and the error cleanup frees them again.  In regexec, the
+│                        │       │                   back-reference cache (match_ctx_add_entry) frees its array
+│                        │       │                    when a realloc fails but keeps the pointer, which is
+│                        │       │                   freed again on the error path.
+│                        │       │                   
+│                        │       │                   An attacker does not need to supply a crafted regular
+│                        │       │                   expression: patterns large enough to grow these arrays are
+│                        │       │                    common.  The failure has to hit a specific allocation,
+│                        │       │                   though, so the issue can only be reached when the system
+│                        │       │                   is already under memory pressure.  An attacker who
+│                        │       │                   supplies the pattern or the subject string has little
+│                        │       │                   control over which allocation fails, so the expected
+│                        │       │                   impact is a crash of the process.  This issue affects all
+│                        │       │                   architectures and ABIs supported by the GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-415
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-100290     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-100290           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=31935      
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34991      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0028                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-100290           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
+│                        ├ [22]  ╭ VulnerabilityID : CVE-2026-115819 
+│                        │       ├ PkgID           : libc-bin@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-bin 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 12fcc0b2c6aa4cbb 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115819 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:17c5c7f8f03709f22a9227e542d59bdbdc24868cba3a5a22d69
+│                        │       │                   964852d5fb864 
+│                        │       ├ Title           : glibc: glibc: Memory corruption via out-of-bounds write in
+│                        │       │                    wide scanf functions 
+│                        │       ├ Description     : Calling the wide scanf family of functions (swscanf,
+│                        │       │                   fwscanf, wscanf, vswscanf, vfwscanf and vwscanf) with a %s
+│                        │       │                    or %[ conversion without the 'l' length modifier in the
+│                        │       │                   GNU C Library version 2.2 to version 2.44 writes an extra
+│                        │       │                   null byte one past the end of the destination array when
+│                        │       │                   the converted multibyte string and its terminating null
+│                        │       │                   byte exactly fill that array.
+│                        │       │                   
+│                        │       │                   These conversions store each wide input character into the
+│                        │       │                    caller's char array as a multibyte sequence.  The
+│                        │       │                   conversion ends with the sequence that returns to the
+│                        │       │                   initial shift state, which also stores the terminating
+│                        │       │                   null byte, and the functions then append a second null
+│                        │       │                   byte.  A destination sized for the converted string and
+│                        │       │                   one terminator, as the C standard requires the caller to
+│                        │       │                   provide, is therefore written one byte past its end.  The
+│                        │       │                   out-of-bounds byte is always a null byte, which may
+│                        │       │                   corrupt adjacent data or crash the process.  An attacker
+│                        │       │                   who supplies the input can trigger the overflow with a
+│                        │       │                   string whose converted length exactly fills the
+│                        │       │                   destination.
+│                        │       │                   The narrow scanf functions, the %ls and %l[ conversions
+│                        │       │                   into a wchar_t array, and the 'a' and 'm' allocation
+│                        │       │                   modifiers are not affected, and storing a wide scanf
+│                        │       │                   conversion into a narrow char array is uncommon.  This
+│                        │       │                   issue affects all architectures and ABIs supported by the
+│                        │       │                   GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-193
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :L/A:L 
+│                        │       │                           ╰ V3Score : 4.8 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-115819     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115819           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34989      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0027                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115819           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
+│                        ├ [23]  ╭ VulnerabilityID : CVE-2026-121757 
+│                        │       ├ PkgID           : libc-bin@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-bin 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 12fcc0b2c6aa4cbb 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:58fb52af99089c914593a69ef33d7dc19027ca965f8a35eef06
+│                        │       │                   1533f7ce831d8 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
+│                        │       │                   CP949 character conversion 
+│                        │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
+│                        │       │                    and ignoring invalid characters, in the GNU C Library
+│                        │       │                   version 2.1 or later may result in the converter reading
+│                        │       │                   past the end of the input buffer, causing the calling
+│                        │       │                   application to crash.
+│                        │       │                   
+│                        │       │                   When the CP949 decoder encounters an invalid input byte
+│                        │       │                   sequence like '\xa2\xe8' it ends up advancing the pointer
+│                        │       │                   tracking the read buffer position twice.  If //IGNORE is
+│                        │       │                   set on the destination encoding and this sequence is at
+│                        │       │                   the end of the input buffer, the decoder may then end up
+│                        │       │                   reading past the bounds of the input buffer.  To exploit
+│                        │       │                   this, the target iconv function needs to set //IGNORE on
+│                        │       │                   the destination of the conversion and the input and
+│                        │       │                   encoding needs to be attacker controlled. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-121757     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121757           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=35016      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0029                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121757           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [24]  ╭ VulnerabilityID : CVE-2026-121758 
+│                        │       ├ PkgID           : libc-bin@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-bin 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 12fcc0b2c6aa4cbb 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121758 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:8f67188ec5c0722647a2868f0720a7dcf6d9692d792358e8098
+│                        │       │                   85c234be676c1 
+│                        │       ├ Title           : Converting crafted ISO-2022-CN-EXT input in the GNU C
+│                        │       │                   Library version  ... 
+│                        │       ├ Description     : Converting crafted ISO-2022-CN-EXT input in the GNU C
+│                        │       │                   Library version 2.2 through 2.44 may result in the
+│                        │       │                   converter reading past the end of the input buffer,
+│                        │       │                   causing the calling application to crash.
+│                        │       │                   
+│                        │       │                   When the ISO-2022-CN-EXT decoder encounters an invalid
+│                        │       │                   input byte sequence like '\x0e' it ends up advancing the
+│                        │       │                   pointer tracking the read buffer position twice.  If this
+│                        │       │                   sequence is at the end of the input buffer, the decoder
+│                        │       │                   may then end up reading past the bounds of the input
+│                        │       │                   buffer.  To exploit this, the input and encoding needs to
+│                        │       │                   be attacker controlled. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-675
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34774      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-00230                                 
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0030                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121758           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:45.85Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T15:17:15.527Z 
+│                        ├ [25]  ╭ VulnerabilityID : CVE-2026-124024 
+│                        │       ├ PkgID           : libc-bin@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-bin 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 12fcc0b2c6aa4cbb 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124024 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:886482c410c3a543a589b706b08179adc604588fc8a88c15bb8
+│                        │       │                   c97f36e17f4a5 
+│                        │       ├ Title           : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                        │       │                   character en ... 
+│                        │       ├ Description     : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                        │       │                   character encoding, in the GNU C Library version 2.3.3 and
+│                        │       │                    later may result in the converter reading past the end of
+│                        │       │                    the input buffer, causing the calling application to
+│                        │       │                   crash.
+│                        │       │                   
+│                        │       │                   When converting from UCS-4, these encoders may encounter a
+│                        │       │                    combining base such as U+00E6 and jump ahead by 4 bytes
+│                        │       │                   to check the next UCS-4 code point.  The check for end of
+│                        │       │                   buffer however does not account for this, which may result
+│                        │       │                    in a buffer overread if the following code point has less
+│                        │       │                    than 4 bytes remaining.  Exploitation of this bug not
+│                        │       │                   only requires attacker control of input and encoding, but
+│                        │       │                   also strict control over layout of the input in memory. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34914      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-00231                                 
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0031                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124024           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:46.107Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [26]  ╭ VulnerabilityID : CVE-2026-126765 
+│                        │       ├ PkgID           : libc-bin@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-bin 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 12fcc0b2c6aa4cbb 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-126765 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:3966c48fca2a53b21c57d03468e936e33ad38c9077692410781
+│                        │       │                   a5f50e9783a56 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via double free in glob
+│                        │       │                   functions 
+│                        │       ├ Description     : The glob functions in the GNU C Library versions 2.44 and
+│                        │       │                   earlier may free the same heap block twice when a memory
+│                        │       │                   allocation fails while glob prepends the directory name to
+│                        │       │                    the names it matched.  The names already rewritten are
+│                        │       │                   freed, but their pointers stay in the result vector, and
+│                        │       │                   the error path frees them again with globfree.
+│                        │       │                   
+│                        │       │                   The allocation must fail after at least one name has been
+│                        │       │                   rewritten, so the issue can only be reached when the
+│                        │       │                   process is already close to its memory limit, for example
+│                        │       │                   under an address space limit (RLIMIT_AS) or on a 32-bit
+│                        │       │                   system.  The attacker needs control to make the result
+│                        │       │                   large enough to make the program or service run out of
+│                        │       │                   memory, either by controlling the glob pattern and having
+│                        │       │                   knowledge of the filesystem layout or through other means.
+│                        │       │                     This issue affects all architectures and ABIs supported
+│                        │       │                   by the GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-415
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/19/9    
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-126765     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-126765           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34993      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0032                                  
+│                        │       │                  https://sourceware.org/pipermail/libc-alpha/2026-November/1
+│                        │       │                  82067.html                                                 
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-126765           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/19/9   
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [27]  ╭ VulnerabilityID : CVE-2026-100290 
+│                        │       ├ PkgID           : libc-gconv-modules-extra@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-gconv-modules-extra 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubunt
+│                        │       │                  │       u2.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 903bce73ff16e433 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-100290 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:e53f85a6ac4cf3252224d09a3251c30bd694207f529fa6f38d2
+│                        │       │                   a2c2682f5cf13 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via memory allocation
+│                        │       │                   failure during regular expression processing 
+│                        │       ├ Description     : The regcomp and regexec functions in the GNU C Library
+│                        │       │                   version 2.3 to version 2.44 may read freed memory and free
+│                        │       │                    the same heap block twice when a memory allocation fails
+│                        │       │                   while a regular expression is compiled or matched.  The
+│                        │       │                   re_dfa_add_node (the NFA node table) and build_range_exp
+│                        │       │                   (bracket ranges) grow several arrays with consecutive
+│                        │       │                   realloc calls and store the new pointers only after all of
+│                        │       │                    them succeed.  When a later call fails, the pattern
+│                        │       │                   buffer keeps pointers to blocks that were already freed,
+│                        │       │                   and the error cleanup frees them again.  In regexec, the
+│                        │       │                   back-reference cache (match_ctx_add_entry) frees its array
+│                        │       │                    when a realloc fails but keeps the pointer, which is
+│                        │       │                   freed again on the error path.
+│                        │       │                   
+│                        │       │                   An attacker does not need to supply a crafted regular
+│                        │       │                   expression: patterns large enough to grow these arrays are
+│                        │       │                    common.  The failure has to hit a specific allocation,
+│                        │       │                   though, so the issue can only be reached when the system
+│                        │       │                   is already under memory pressure.  An attacker who
+│                        │       │                   supplies the pattern or the subject string has little
+│                        │       │                   control over which allocation fails, so the expected
+│                        │       │                   impact is a crash of the process.  This issue affects all
+│                        │       │                   architectures and ABIs supported by the GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-415
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-100290     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-100290           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=31935      
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34991      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0028                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-100290           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
+│                        ├ [28]  ╭ VulnerabilityID : CVE-2026-115819 
+│                        │       ├ PkgID           : libc-gconv-modules-extra@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-gconv-modules-extra 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubunt
+│                        │       │                  │       u2.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 903bce73ff16e433 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115819 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:7bd0865d5588a23f77cfec2eec27a48b2b8bdfb3bc5be078de9
+│                        │       │                   1ce19314ae6eb 
+│                        │       ├ Title           : glibc: glibc: Memory corruption via out-of-bounds write in
+│                        │       │                    wide scanf functions 
+│                        │       ├ Description     : Calling the wide scanf family of functions (swscanf,
+│                        │       │                   fwscanf, wscanf, vswscanf, vfwscanf and vwscanf) with a %s
+│                        │       │                    or %[ conversion without the 'l' length modifier in the
+│                        │       │                   GNU C Library version 2.2 to version 2.44 writes an extra
+│                        │       │                   null byte one past the end of the destination array when
+│                        │       │                   the converted multibyte string and its terminating null
+│                        │       │                   byte exactly fill that array.
+│                        │       │                   
+│                        │       │                   These conversions store each wide input character into the
+│                        │       │                    caller's char array as a multibyte sequence.  The
+│                        │       │                   conversion ends with the sequence that returns to the
+│                        │       │                   initial shift state, which also stores the terminating
+│                        │       │                   null byte, and the functions then append a second null
+│                        │       │                   byte.  A destination sized for the converted string and
+│                        │       │                   one terminator, as the C standard requires the caller to
+│                        │       │                   provide, is therefore written one byte past its end.  The
+│                        │       │                   out-of-bounds byte is always a null byte, which may
+│                        │       │                   corrupt adjacent data or crash the process.  An attacker
+│                        │       │                   who supplies the input can trigger the overflow with a
+│                        │       │                   string whose converted length exactly fills the
+│                        │       │                   destination.
+│                        │       │                   The narrow scanf functions, the %ls and %l[ conversions
+│                        │       │                   into a wchar_t array, and the 'a' and 'm' allocation
+│                        │       │                   modifiers are not affected, and storing a wide scanf
+│                        │       │                   conversion into a narrow char array is uncommon.  This
+│                        │       │                   issue affects all architectures and ABIs supported by the
+│                        │       │                   GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-193
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :L/A:L 
+│                        │       │                           ╰ V3Score : 4.8 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-115819     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115819           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34989      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0027                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115819           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
+│                        ├ [29]  ╭ VulnerabilityID : CVE-2026-121757 
+│                        │       ├ PkgID           : libc-gconv-modules-extra@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-gconv-modules-extra 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubunt
+│                        │       │                  │       u2.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 903bce73ff16e433 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:6efd271b80b8629b197bed4d5575ad30b39df1086b1c8f334fb
+│                        │       │                   d4fcb84445c8b 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
+│                        │       │                   CP949 character conversion 
+│                        │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
+│                        │       │                    and ignoring invalid characters, in the GNU C Library
+│                        │       │                   version 2.1 or later may result in the converter reading
+│                        │       │                   past the end of the input buffer, causing the calling
+│                        │       │                   application to crash.
+│                        │       │                   
+│                        │       │                   When the CP949 decoder encounters an invalid input byte
+│                        │       │                   sequence like '\xa2\xe8' it ends up advancing the pointer
+│                        │       │                   tracking the read buffer position twice.  If //IGNORE is
+│                        │       │                   set on the destination encoding and this sequence is at
+│                        │       │                   the end of the input buffer, the decoder may then end up
+│                        │       │                   reading past the bounds of the input buffer.  To exploit
+│                        │       │                   this, the target iconv function needs to set //IGNORE on
+│                        │       │                   the destination of the conversion and the input and
+│                        │       │                   encoding needs to be attacker controlled. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-121757     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121757           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=35016      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0029                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121757           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [30]  ╭ VulnerabilityID : CVE-2026-121758 
+│                        │       ├ PkgID           : libc-gconv-modules-extra@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-gconv-modules-extra 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubunt
+│                        │       │                  │       u2.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 903bce73ff16e433 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121758 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:86322597cd2ff8d21fba6bee85fd21266cf7170b4ff08161a8a
+│                        │       │                   eddf83fb45b7f 
+│                        │       ├ Title           : Converting crafted ISO-2022-CN-EXT input in the GNU C
+│                        │       │                   Library version  ... 
+│                        │       ├ Description     : Converting crafted ISO-2022-CN-EXT input in the GNU C
+│                        │       │                   Library version 2.2 through 2.44 may result in the
+│                        │       │                   converter reading past the end of the input buffer,
+│                        │       │                   causing the calling application to crash.
+│                        │       │                   
+│                        │       │                   When the ISO-2022-CN-EXT decoder encounters an invalid
+│                        │       │                   input byte sequence like '\x0e' it ends up advancing the
+│                        │       │                   pointer tracking the read buffer position twice.  If this
+│                        │       │                   sequence is at the end of the input buffer, the decoder
+│                        │       │                   may then end up reading past the bounds of the input
+│                        │       │                   buffer.  To exploit this, the input and encoding needs to
+│                        │       │                   be attacker controlled. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34774      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-00230                                 
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0030                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121758           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:45.85Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T15:17:15.527Z 
+│                        ├ [31]  ╭ VulnerabilityID : CVE-2026-124024 
+│                        │       ├ PkgID           : libc-gconv-modules-extra@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-gconv-modules-extra 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubunt
+│                        │       │                  │       u2.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 903bce73ff16e433 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124024 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:0de2454f96aa02ba45137ab2e9febe22d779af441120b9f957c
+│                        │       │                   62cd9bc21022d 
+│                        │       ├ Title           : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                        │       │                   character en ... 
+│                        │       ├ Description     : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                        │       │                   character encoding, in the GNU C Library version 2.3.3 and
+│                        │       │                    later may result in the converter reading past the end of
+│                        │       │                    the input buffer, causing the calling application to
+│                        │       │                   crash.
+│                        │       │                   
+│                        │       │                   When converting from UCS-4, these encoders may encounter a
+│                        │       │                    combining base such as U+00E6 and jump ahead by 4 bytes
+│                        │       │                   to check the next UCS-4 code point.  The check for end of
+│                        │       │                   buffer however does not account for this, which may result
+│                        │       │                    in a buffer overread if the following code point has less
+│                        │       │                    than 4 bytes remaining.  Exploitation of this bug not
+│                        │       │                   only requires attacker control of input and encoding, but
+│                        │       │                   also strict control over layout of the input in memory. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34914      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-00231                                 
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0031                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124024           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:46.107Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [32]  ╭ VulnerabilityID : CVE-2026-126765 
+│                        │       ├ PkgID           : libc-gconv-modules-extra@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc-gconv-modules-extra 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubunt
+│                        │       │                  │       u2.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 903bce73ff16e433 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-126765 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:b4ba41d875b3cd55d05d84ebef5dfc2b0cb8d95f10158f5b161
+│                        │       │                   d1d96e48609b6 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via double free in glob
+│                        │       │                   functions 
+│                        │       ├ Description     : The glob functions in the GNU C Library versions 2.44 and
+│                        │       │                   earlier may free the same heap block twice when a memory
+│                        │       │                   allocation fails while glob prepends the directory name to
+│                        │       │                    the names it matched.  The names already rewritten are
+│                        │       │                   freed, but their pointers stay in the result vector, and
+│                        │       │                   the error path frees them again with globfree.
+│                        │       │                   
+│                        │       │                   The allocation must fail after at least one name has been
+│                        │       │                   rewritten, so the issue can only be reached when the
+│                        │       │                   process is already close to its memory limit, for example
+│                        │       │                   under an address space limit (RLIMIT_AS) or on a 32-bit
+│                        │       │                   system.  The attacker needs control to make the result
+│                        │       │                   large enough to make the program or service run out of
+│                        │       │                   memory, either by controlling the glob pattern and having
+│                        │       │                   knowledge of the filesystem layout or through other means.
+│                        │       │                     This issue affects all architectures and ABIs supported
+│                        │       │                   by the GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-415
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/19/9    
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-126765     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-126765           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34993      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0032                                  
+│                        │       │                  https://sourceware.org/pipermail/libc-alpha/2026-November/1
+│                        │       │                  82067.html                                                 
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-126765           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/19/9   
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [33]  ╭ VulnerabilityID : CVE-2026-100290 
+│                        │       ├ PkgID           : libc6@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc6 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&dis
+│                        │       │                  │       tro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 738ee88c8886b159 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-100290 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:54a656b36b418f98755eca3c9ed615dd24ea611d6dce22617eb
+│                        │       │                   cca908ad443f2 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via memory allocation
+│                        │       │                   failure during regular expression processing 
+│                        │       ├ Description     : The regcomp and regexec functions in the GNU C Library
+│                        │       │                   version 2.3 to version 2.44 may read freed memory and free
+│                        │       │                    the same heap block twice when a memory allocation fails
+│                        │       │                   while a regular expression is compiled or matched.  The
+│                        │       │                   re_dfa_add_node (the NFA node table) and build_range_exp
+│                        │       │                   (bracket ranges) grow several arrays with consecutive
+│                        │       │                   realloc calls and store the new pointers only after all of
+│                        │       │                    them succeed.  When a later call fails, the pattern
+│                        │       │                   buffer keeps pointers to blocks that were already freed,
+│                        │       │                   and the error cleanup frees them again.  In regexec, the
+│                        │       │                   back-reference cache (match_ctx_add_entry) frees its array
+│                        │       │                    when a realloc fails but keeps the pointer, which is
+│                        │       │                   freed again on the error path.
+│                        │       │                   
+│                        │       │                   An attacker does not need to supply a crafted regular
+│                        │       │                   expression: patterns large enough to grow these arrays are
+│                        │       │                    common.  The failure has to hit a specific allocation,
+│                        │       │                   though, so the issue can only be reached when the system
+│                        │       │                   is already under memory pressure.  An attacker who
+│                        │       │                   supplies the pattern or the subject string has little
+│                        │       │                   control over which allocation fails, so the expected
+│                        │       │                   impact is a crash of the process.  This issue affects all
+│                        │       │                   architectures and ABIs supported by the GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-415
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-100290     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-100290           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=31935      
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34991      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0028                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-100290           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
+│                        ├ [34]  ╭ VulnerabilityID : CVE-2026-115819 
+│                        │       ├ PkgID           : libc6@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc6 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&dis
+│                        │       │                  │       tro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 738ee88c8886b159 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115819 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:de3c3372d023871f9ae5b6370eb460b0351b77ffdcb92d5d9ee
+│                        │       │                   ad1867ddf4f2b 
+│                        │       ├ Title           : glibc: glibc: Memory corruption via out-of-bounds write in
+│                        │       │                    wide scanf functions 
+│                        │       ├ Description     : Calling the wide scanf family of functions (swscanf,
+│                        │       │                   fwscanf, wscanf, vswscanf, vfwscanf and vwscanf) with a %s
+│                        │       │                    or %[ conversion without the 'l' length modifier in the
+│                        │       │                   GNU C Library version 2.2 to version 2.44 writes an extra
+│                        │       │                   null byte one past the end of the destination array when
+│                        │       │                   the converted multibyte string and its terminating null
+│                        │       │                   byte exactly fill that array.
+│                        │       │                   
+│                        │       │                   These conversions store each wide input character into the
+│                        │       │                    caller's char array as a multibyte sequence.  The
+│                        │       │                   conversion ends with the sequence that returns to the
+│                        │       │                   initial shift state, which also stores the terminating
+│                        │       │                   null byte, and the functions then append a second null
+│                        │       │                   byte.  A destination sized for the converted string and
+│                        │       │                   one terminator, as the C standard requires the caller to
+│                        │       │                   provide, is therefore written one byte past its end.  The
+│                        │       │                   out-of-bounds byte is always a null byte, which may
+│                        │       │                   corrupt adjacent data or crash the process.  An attacker
+│                        │       │                   who supplies the input can trigger the overflow with a
+│                        │       │                   string whose converted length exactly fills the
+│                        │       │                   destination.
+│                        │       │                   The narrow scanf functions, the %ls and %l[ conversions
+│                        │       │                   into a wchar_t array, and the 'a' and 'm' allocation
+│                        │       │                   modifiers are not affected, and storing a wide scanf
+│                        │       │                   conversion into a narrow char array is uncommon.  This
+│                        │       │                   issue affects all architectures and ABIs supported by the
+│                        │       │                   GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-193
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :L/A:L 
+│                        │       │                           ╰ V3Score : 4.8 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-115819     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115819           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34989      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0027                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115819           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
+│                        ├ [35]  ╭ VulnerabilityID : CVE-2026-121757 
+│                        │       ├ PkgID           : libc6@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc6 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&dis
+│                        │       │                  │       tro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 738ee88c8886b159 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:1b2080708a9630b9c6441c6135378007bf774a81dd4b36cb77f
+│                        │       │                   f5acc12b931d6 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
+│                        │       │                   CP949 character conversion 
+│                        │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
+│                        │       │                    and ignoring invalid characters, in the GNU C Library
+│                        │       │                   version 2.1 or later may result in the converter reading
+│                        │       │                   past the end of the input buffer, causing the calling
+│                        │       │                   application to crash.
+│                        │       │                   
+│                        │       │                   When the CP949 decoder encounters an invalid input byte
+│                        │       │                   sequence like '\xa2\xe8' it ends up advancing the pointer
+│                        │       │                   tracking the read buffer position twice.  If //IGNORE is
+│                        │       │                   set on the destination encoding and this sequence is at
+│                        │       │                   the end of the input buffer, the decoder may then end up
+│                        │       │                   reading past the bounds of the input buffer.  To exploit
+│                        │       │                   this, the target iconv function needs to set //IGNORE on
+│                        │       │                   the destination of the conversion and the input and
+│                        │       │                   encoding needs to be attacker controlled. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-121757     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121757           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=35016      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0029                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121757           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [36]  ╭ VulnerabilityID : CVE-2026-121758 
+│                        │       ├ PkgID           : libc6@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc6 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&dis
+│                        │       │                  │       tro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 738ee88c8886b159 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121758 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:835cc29a3196afc2f99ab9bfcc5da0ad076d54773f6560fb34d
+│                        │       │                   c92838678334b 
+│                        │       ├ Title           : Converting crafted ISO-2022-CN-EXT input in the GNU C
+│                        │       │                   Library version  ... 
+│                        │       ├ Description     : Converting crafted ISO-2022-CN-EXT input in the GNU C
+│                        │       │                   Library version 2.2 through 2.44 may result in the
+│                        │       │                   converter reading past the end of the input buffer,
+│                        │       │                   causing the calling application to crash.
+│                        │       │                   
+│                        │       │                   When the ISO-2022-CN-EXT decoder encounters an invalid
+│                        │       │                   input byte sequence like '\x0e' it ends up advancing the
+│                        │       │                   pointer tracking the read buffer position twice.  If this
+│                        │       │                   sequence is at the end of the input buffer, the decoder
+│                        │       │                   may then end up reading past the bounds of the input
+│                        │       │                   buffer.  To exploit this, the input and encoding needs to
+│                        │       │                   be attacker controlled. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34774      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-00230                                 
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0030                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121758           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:45.85Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T15:17:15.527Z 
+│                        ├ [37]  ╭ VulnerabilityID : CVE-2026-124024 
+│                        │       ├ PkgID           : libc6@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc6 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&dis
+│                        │       │                  │       tro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 738ee88c8886b159 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124024 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:94cfeb036d92719551d4c0c30a0ea93b5ee1a54fc60dc4812f6
+│                        │       │                   0b41ac9291d78 
+│                        │       ├ Title           : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                        │       │                   character en ... 
+│                        │       ├ Description     : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                        │       │                   character encoding, in the GNU C Library version 2.3.3 and
+│                        │       │                    later may result in the converter reading past the end of
+│                        │       │                    the input buffer, causing the calling application to
+│                        │       │                   crash.
+│                        │       │                   
+│                        │       │                   When converting from UCS-4, these encoders may encounter a
+│                        │       │                    combining base such as U+00E6 and jump ahead by 4 bytes
+│                        │       │                   to check the next UCS-4 code point.  The check for end of
+│                        │       │                   buffer however does not account for this, which may result
+│                        │       │                    in a buffer overread if the following code point has less
+│                        │       │                    than 4 bytes remaining.  Exploitation of this bug not
+│                        │       │                   only requires attacker control of input and encoding, but
+│                        │       │                   also strict control over layout of the input in memory. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34914      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-00231                                 
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0031                                  
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124024           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32  
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T23:17:46.107Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [38]  ╭ VulnerabilityID : CVE-2026-126765 
+│                        │       ├ PkgID           : libc6@2.43-2ubuntu2.7 
+│                        │       ├ PkgName         : libc6 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.7?arch=amd64&dis
+│                        │       │                  │       tro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 738ee88c8886b159 
+│                        │       ├ InstalledVersion: 2.43-2ubuntu2.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-126765 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:2c94d33daecb5af8c451a4c0f6f871b48c6e5a2a1c620df03f2
+│                        │       │                   1657671cee09a 
+│                        │       ├ Title           : glibc: glibc: Denial of Service via double free in glob
+│                        │       │                   functions 
+│                        │       ├ Description     : The glob functions in the GNU C Library versions 2.44 and
+│                        │       │                   earlier may free the same heap block twice when a memory
+│                        │       │                   allocation fails while glob prepends the directory name to
+│                        │       │                    the names it matched.  The names already rewritten are
+│                        │       │                   freed, but their pointers stay in the result vector, and
+│                        │       │                   the error path frees them again with globfree.
+│                        │       │                   
+│                        │       │                   The allocation must fail after at least one name has been
+│                        │       │                   rewritten, so the issue can only be reached when the
+│                        │       │                   process is already close to its memory limit, for example
+│                        │       │                   under an address space limit (RLIMIT_AS) or on a 32-bit
+│                        │       │                   system.  The attacker needs control to make the result
+│                        │       │                   large enough to make the program or service run out of
+│                        │       │                   memory, either by controlling the glob pattern and having
+│                        │       │                   knowledge of the filesystem layout or through other means.
+│                        │       │                     This issue affects all architectures and ABIs supported
+│                        │       │                   by the GNU C Library. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-415
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  http://www.openwall.com/lists/oss-security/2026/11/19/9    
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-126765     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-126765           
+│                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34993      
+│                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
+│                        │       │                  sories/GLIBC-SA-2026-0032                                  
+│                        │       │                  https://sourceware.org/pipermail/libc-alpha/2026-November/1
+│                        │       │                  82067.html                                                 
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-126765           
+│                        │       │                                                                             
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/11/19/9   
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
+│                        │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
+│                        ├ [39]  ╭ VulnerabilityID : CVE-2026-19617 
 │                        │       ├ PkgID           : libdevmapper1.02.1@2:1.02.205-2ubuntu3 
 │                        │       ├ PkgName         : libdevmapper1.02.1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libdevmapper1.02.1@1.02.205-2ubuntu3
@@ -1633,14 +2751,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-08-14T06:17:14.41Z 
 │                        │       ╰ LastModifiedDate: 2026-11-24T11:17:17.687Z 
-│                        ├ [22]  ╭ VulnerabilityID : CVE-2026-63379 
+│                        ├ [40]  ╭ VulnerabilityID : CVE-2026-63379 
 │                        │       ├ PkgID           : libevent-core-2.1-7t64@2.1.12-stable-10ubuntu0.2 
 │                        │       ├ PkgName         : libevent-core-2.1-7t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libevent-core-2.1-7t64@2.1.12-stable
 │                        │       │                  │       -10ubuntu0.2?arch=amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : c4f706c0d0bfd61d 
 │                        │       ├ InstalledVersion: 2.1.12-stable-10ubuntu0.2 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 2.1.12-stable-10ubuntu0.3 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -1738,12 +2857,14 @@
 │                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-63379            
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9246-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-63379            
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-08-20T18:16:35.2Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T10:10:00.14Z 
-│                        ├ [23]  ╭ VulnerabilityID : CVE-2025-66382 
+│                        ├ [41]  ╭ VulnerabilityID : CVE-2025-66382 
 │                        │       ├ PkgID           : libexpat1@2.7.4-1ubuntu0.3 
 │                        │       ├ PkgName         : libexpat1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libexpat1@2.7.4-1ubuntu0.3?arch=amd6
@@ -1803,7 +2924,57 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2025-11-28T07:15:57.9Z 
 │                        │       ╰ LastModifiedDate: 2026-10-19T13:10:00.11Z 
-│                        ├ [24]  ╭ VulnerabilityID : CVE-2026-67693 
+│                        ├ [42]  ╭ VulnerabilityID : CVE-2026-137992 
+│                        │       ├ PkgID           : libexpat1@2.7.4-1ubuntu0.3 
+│                        │       ├ PkgName         : libexpat1 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libexpat1@2.7.4-1ubuntu0.3?arch=amd6
+│                        │       │                  │       4&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 6d402eae16db45a4 
+│                        │       ├ InstalledVersion: 2.7.4-1ubuntu0.3 
+│                        │       ├ FixedVersion    : 2.7.4-1ubuntu0.4 
+│                        │       ├ Status          : fixed 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-137992 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:8ee380025247a9359cd949e59886248743b905a0aa093adb09a
+│                        │       │                   1133177d2081c 
+│                        │       ├ Title           : libexpat through 2.11.0 contains a denial of service
+│                        │       │                   vulnerability in  ... 
+│                        │       ├ Description     : libexpat through 2.11.0 contains a denial of service
+│                        │       │                   vulnerability in defineAttribute() of lib/xmlparse.c that
+│                        │       │                   fails to detect duplicate non-ID #IMPLIED or #REQUIRED
+│                        │       │                   attribute declarations. Attackers can supply a crafted XML
+│                        │       │                    document with repeated ATTLIST declarations in an
+│                        │       │                   internal DTD subset to cause quadratic CPU consumption in
+│                        │       │                   storeAtts() during parsing. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-407
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References       ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  ...
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-27T17:17:58.203Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T17:18:48.45Z 
+│                        ├ [43]  ╭ VulnerabilityID : CVE-2026-67693 
 │                        │       ├ PkgID           : libgnutls30t64@3.8.12-2ubuntu1.1 
 │                        │       ├ PkgName         : libgnutls30t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgnutls30t64@3.8.12-2ubuntu1.1?arc
@@ -1863,7 +3034,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-08T19:18:41.28Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T05:19:00.233Z 
-│                        ├ [25]  ╭ VulnerabilityID : CVE-2026-88647 
+│                        ├ [44]  ╭ VulnerabilityID : CVE-2026-88647 
 │                        │       ├ PkgID           : libgnutls30t64@3.8.12-2ubuntu1.1 
 │                        │       ├ PkgName         : libgnutls30t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgnutls30t64@3.8.12-2ubuntu1.1?arc
@@ -1922,7 +3093,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-08T17:17:17.783Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T05:19:04.98Z 
-│                        ├ [26]  ╭ VulnerabilityID : CVE-2026-88648 
+│                        ├ [45]  ╭ VulnerabilityID : CVE-2026-88648 
 │                        │       ├ PkgID           : libgnutls30t64@3.8.12-2ubuntu1.1 
 │                        │       ├ PkgName         : libgnutls30t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgnutls30t64@3.8.12-2ubuntu1.1?arc
@@ -1980,7 +3151,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-08T19:20:52.703Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T05:19:05.203Z 
-│                        ├ [27]  ╭ VulnerabilityID : CVE-2026-95184 
+│                        ├ [46]  ╭ VulnerabilityID : CVE-2026-95184 
 │                        │       ├ PkgID           : libgnutls30t64@3.8.12-2ubuntu1.1 
 │                        │       ├ PkgName         : libgnutls30t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgnutls30t64@3.8.12-2ubuntu1.1?arc
@@ -2043,7 +3214,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-08T18:18:33.24Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T05:19:05.8Z 
-│                        ├ [28]  ╭ VulnerabilityID : CVE-2026-95210 
+│                        ├ [47]  ╭ VulnerabilityID : CVE-2026-95210 
 │                        │       ├ PkgID           : libgnutls30t64@3.8.12-2ubuntu1.1 
 │                        │       ├ PkgName         : libgnutls30t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgnutls30t64@3.8.12-2ubuntu1.1?arc
@@ -2100,7 +3271,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-08T18:18:33.37Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T05:19:06.733Z 
-│                        ├ [29]  ╭ VulnerabilityID : CVE-2026-22185 
+│                        ├ [48]  ╭ VulnerabilityID : CVE-2026-22185 
 │                        │       ├ PkgID           : liblmdb0@0.9.31-1build2 
 │                        │       ├ PkgName         : liblmdb0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/liblmdb0@0.9.31-1build2?arch=amd64&d
@@ -2155,7 +3326,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-01-07T21:16:01.733Z 
 │                        │       ╰ LastModifiedDate: 2026-10-29T21:17:22.293Z 
-│                        ├ [30]  ╭ VulnerabilityID : CVE-2026-76642 
+│                        ├ [49]  ╭ VulnerabilityID : CVE-2026-76642 
 │                        │       ├ PkgID           : libmount1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libmount1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.41.3-3ubuntu2.2?arch=amd
@@ -2276,7 +3447,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                        │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                        ├ [31]  ╭ VulnerabilityID : CVE-2026-78408 
+│                        ├ [50]  ╭ VulnerabilityID : CVE-2026-78408 
 │                        │       ├ PkgID           : libmount1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libmount1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.41.3-3ubuntu2.2?arch=amd
@@ -2327,6 +3498,8 @@
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7840
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
+│                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
@@ -2390,8 +3563,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
-│                        ├ [32]  ╭ VulnerabilityID : CVE-2026-78410 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
+│                        ├ [51]  ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : libmount1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libmount1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.41.3-3ubuntu2.2?arch=amd
@@ -2440,6 +3613,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -2502,8 +3677,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [33]  ╭ VulnerabilityID : CVE-2026-121876 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [52]  ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : libnss-systemd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libnss-systemd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libnss-systemd@259.9-0ubuntu0.1?arch
@@ -2624,7 +3799,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [34]  ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [53]  ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : libnss-systemd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libnss-systemd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libnss-systemd@259.9-0ubuntu0.1?arch
@@ -2673,7 +3848,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [35]  ╭ VulnerabilityID : CVE-2026-13757 
+│                        ├ [54]  ╭ VulnerabilityID : CVE-2026-13757 
 │                        │       ├ PkgID           : libp11-kit0@0.26.2-2 
 │                        │       ├ PkgName         : libp11-kit0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libp11-kit0@0.26.2-2?arch=amd64&dist
@@ -2761,7 +3936,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-29T19:16:40.907Z 
 │                        │       ╰ LastModifiedDate: 2026-11-24T11:17:11.13Z 
-│                        ├ [36]  ╭ VulnerabilityID : CVE-2026-18938 
+│                        ├ [55]  ╭ VulnerabilityID : CVE-2026-18938 
 │                        │       ├ PkgID           : libp11-kit0@0.26.2-2 
 │                        │       ├ PkgName         : libp11-kit0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libp11-kit0@0.26.2-2?arch=amd64&dist
@@ -2816,7 +3991,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-08-07T09:16:58.67Z 
 │                        │       ╰ LastModifiedDate: 2026-08-14T19:07:46.08Z 
-│                        ├ [37]  ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [56]  ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : libpam-systemd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libpam-systemd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpam-systemd@259.9-0ubuntu0.1?arch
@@ -2937,7 +4112,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [38]  ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [57]  ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : libpam-systemd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libpam-systemd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpam-systemd@259.9-0ubuntu0.1?arch
@@ -2986,7 +4161,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [39]  ╭ VulnerabilityID : CVE-2026-48959 
+│                        ├ [58]  ╭ VulnerabilityID : CVE-2026-48959 
 │                        │       ├ PkgID           : libperl5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : libperl5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=a
@@ -3051,7 +4226,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.093Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.663Z 
-│                        ├ [40]  ╭ VulnerabilityID : CVE-2026-48961 
+│                        ├ [59]  ╭ VulnerabilityID : CVE-2026-48961 
 │                        │       ├ PkgID           : libperl5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : libperl5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=a
@@ -3117,7 +4292,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.21Z 
 │                        │       ╰ LastModifiedDate: 2026-07-24T12:10:00.21Z 
-│                        ├ [41]  ╭ VulnerabilityID : CVE-2026-48962 
+│                        ├ [60]  ╭ VulnerabilityID : CVE-2026-48962 
 │                        │       ├ PkgID           : libperl5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : libperl5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=a
@@ -3216,7 +4391,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.333Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.847Z 
-│                        ├ [42]  ╭ VulnerabilityID : CVE-2026-7017 
+│                        ├ [61]  ╭ VulnerabilityID : CVE-2026-7017 
 │                        │       ├ PkgID           : libperl5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : libperl5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=a
@@ -3295,7 +4470,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-07T19:16:55.53Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:40.47Z 
-│                        ├ [43]  ╭ VulnerabilityID : CVE-2026-9538 
+│                        ├ [62]  ╭ VulnerabilityID : CVE-2026-9538 
 │                        │       ├ PkgID           : libperl5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : libperl5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.4?arch=a
@@ -3377,7 +4552,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-26T02:16:41.15Z 
 │                        │       ╰ LastModifiedDate: 2026-07-23T11:10:00.12Z 
-│                        ├ [44]  ╭ VulnerabilityID : CVE-2026-0864 
+│                        ├ [63]  ╭ VulnerabilityID : CVE-2026-0864 
 │                        │       ├ PkgID           : libpython3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14@3.14.4-1ubuntu0.2?arch
@@ -3413,12 +4588,19 @@
 │                        │       ├ VendorSeverity   ╭ amazon : 3 
 │                        │       │                  ├ azure  : 2 
 │                        │       │                  ├ bitnami: 2 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 2 
 │                        │       │                  ├ photon : 2 
 │                        │       │                  ├ redhat : 2 
 │                        │       │                  ╰ ubuntu : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
 │                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ╰ V40Score : 4.1 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:H/A:N 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
+│                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 5.5 
 │                        │       │                  │         ╰ V40Score : 4.1 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:H/A:N 
@@ -3456,7 +4638,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                        ├ [45]  ╭ VulnerabilityID : CVE-2026-11940 
+│                        ├ [64]  ╭ VulnerabilityID : CVE-2026-11940 
 │                        │       ├ PkgID           : libpython3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14@3.14.4-1ubuntu0.2?arch
@@ -3564,7 +4746,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T17:16:40.847Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T11:10:00.157Z 
-│                        ├ [46]  ╭ VulnerabilityID : CVE-2026-12345 
+│                        ├ [65]  ╭ VulnerabilityID : CVE-2026-12345 
 │                        │       ├ PkgID           : libpython3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14@3.14.4-1ubuntu0.2?arch
@@ -3646,12 +4828,18 @@
 │                        │       │                  38795df302fe60b544dc74                                     
 │                        │       │                  https://github.com/python/cpython/commit/5c20517a4fc56683ef
 │                        │       │                  e63a7751020db9573f538d                                     
+│                        │       │                  https://github.com/python/cpython/commit/8fa0152f7dbd65b634
+│                        │       │                  1a7b00a56227127dc2ec99                                     
 │                        │       │                  https://github.com/python/cpython/commit/aa17c688d2c160969f
 │                        │       │                  2c8963f4454cdd139808e7                                     
+│                        │       │                  https://github.com/python/cpython/commit/ac0487e42060a39ce6
+│                        │       │                  48e40f0a63e37391b2d816                                     
 │                        │       │                  https://github.com/python/cpython/commit/c39b52d00b42200aaa
 │                        │       │                  dff679e2fe3f1006d57c58                                     
 │                        │       │                  https://github.com/python/cpython/commit/e1f3590f155c6d6600
 │                        │       │                  7e958c98c9d69316551993                                     
+│                        │       │                  https://github.com/python/cpython/commit/e82a65ade532d4204e
+│                        │       │                  9c507e462dbcce8815fb93                                     
 │                        │       │                  https://github.com/python/cpython/issues/157579            
 │                        │       │                                                                             
 │                        │       │                  https://github.com/python/cpython/pull/157580              
@@ -3666,8 +4854,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-29T18:17:14.707Z 
-│                        │       ╰ LastModifiedDate: 2026-11-19T01:16:48.603Z 
-│                        ├ [47]  ╭ VulnerabilityID : CVE-2026-19445 
+│                        │       ╰ LastModifiedDate: 2026-12-01T01:17:09.857Z 
+│                        ├ [66]  ╭ VulnerabilityID : CVE-2026-19445 
 │                        │       ├ PkgID           : libpython3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14@3.14.4-1ubuntu0.2?arch
@@ -3790,7 +4978,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.72Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.197Z 
-│                        ├ [48]  ╭ VulnerabilityID : CVE-2026-19553 
+│                        ├ [67]  ╭ VulnerabilityID : CVE-2026-19553 
 │                        │       ├ PkgID           : libpython3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14@3.14.4-1ubuntu0.2?arch
@@ -3931,7 +5119,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.88Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.66Z 
-│                        ├ [49]  ╭ VulnerabilityID : CVE-2026-7210 
+│                        ├ [68]  ╭ VulnerabilityID : CVE-2026-7210 
 │                        │       ├ PkgID           : libpython3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14@3.14.4-1ubuntu0.2?arch
@@ -3965,6 +5153,7 @@
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ amazon : 2 
 │                        │       │                  ├ bitnami: 3 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 3 
 │                        │       │                  ├ photon : 3 
 │                        │       │                  ├ redhat : 2 
@@ -3972,6 +5161,12 @@
 │                        │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:N/A:H 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC
+│                        │       │                  │         │            :N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 7.5 
+│                        │       │                  │         ╰ V40Score : 6.3 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
@@ -4010,7 +5205,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                        ├ [50]  ╭ VulnerabilityID : CVE-2026-0864 
+│                        ├ [69]  ╭ VulnerabilityID : CVE-2026-0864 
 │                        │       ├ PkgID           : libpython3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu
@@ -4046,12 +5241,19 @@
 │                        │       ├ VendorSeverity   ╭ amazon : 3 
 │                        │       │                  ├ azure  : 2 
 │                        │       │                  ├ bitnami: 2 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 2 
 │                        │       │                  ├ photon : 2 
 │                        │       │                  ├ redhat : 2 
 │                        │       │                  ╰ ubuntu : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
 │                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ╰ V40Score : 4.1 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:H/A:N 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
+│                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 5.5 
 │                        │       │                  │         ╰ V40Score : 4.1 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:H/A:N 
@@ -4089,7 +5291,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                        ├ [51]  ╭ VulnerabilityID : CVE-2026-11940 
+│                        ├ [70]  ╭ VulnerabilityID : CVE-2026-11940 
 │                        │       ├ PkgID           : libpython3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu
@@ -4197,7 +5399,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T17:16:40.847Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T11:10:00.157Z 
-│                        ├ [52]  ╭ VulnerabilityID : CVE-2026-12345 
+│                        ├ [71]  ╭ VulnerabilityID : CVE-2026-12345 
 │                        │       ├ PkgID           : libpython3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu
@@ -4279,12 +5481,18 @@
 │                        │       │                  38795df302fe60b544dc74                                     
 │                        │       │                  https://github.com/python/cpython/commit/5c20517a4fc56683ef
 │                        │       │                  e63a7751020db9573f538d                                     
+│                        │       │                  https://github.com/python/cpython/commit/8fa0152f7dbd65b634
+│                        │       │                  1a7b00a56227127dc2ec99                                     
 │                        │       │                  https://github.com/python/cpython/commit/aa17c688d2c160969f
 │                        │       │                  2c8963f4454cdd139808e7                                     
+│                        │       │                  https://github.com/python/cpython/commit/ac0487e42060a39ce6
+│                        │       │                  48e40f0a63e37391b2d816                                     
 │                        │       │                  https://github.com/python/cpython/commit/c39b52d00b42200aaa
 │                        │       │                  dff679e2fe3f1006d57c58                                     
 │                        │       │                  https://github.com/python/cpython/commit/e1f3590f155c6d6600
 │                        │       │                  7e958c98c9d69316551993                                     
+│                        │       │                  https://github.com/python/cpython/commit/e82a65ade532d4204e
+│                        │       │                  9c507e462dbcce8815fb93                                     
 │                        │       │                  https://github.com/python/cpython/issues/157579            
 │                        │       │                                                                             
 │                        │       │                  https://github.com/python/cpython/pull/157580              
@@ -4299,8 +5507,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-29T18:17:14.707Z 
-│                        │       ╰ LastModifiedDate: 2026-11-19T01:16:48.603Z 
-│                        ├ [53]  ╭ VulnerabilityID : CVE-2026-19445 
+│                        │       ╰ LastModifiedDate: 2026-12-01T01:17:09.857Z 
+│                        ├ [72]  ╭ VulnerabilityID : CVE-2026-19445 
 │                        │       ├ PkgID           : libpython3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu
@@ -4423,7 +5631,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.72Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.197Z 
-│                        ├ [54]  ╭ VulnerabilityID : CVE-2026-19553 
+│                        ├ [73]  ╭ VulnerabilityID : CVE-2026-19553 
 │                        │       ├ PkgID           : libpython3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu
@@ -4481,9 +5689,9 @@
 │                        │       │                   server_hostname
 │                        │       │                   isn't supplied. 
 │                        │       ├ Severity        : MEDIUM 
-│                        │       ├ CweIDs                  
-│                        │       │                  ───────
-│                        │       │                  CWE-297
+│                        │       ├ CweIDs                       
+│                        │       │                  ────────────
+│                        │       │                  GO-2026-6859
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ alma       : 3 
 │                        │       │                  ├ amazon     : 3 
@@ -4564,7 +5772,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.88Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.66Z 
-│                        ├ [55]  ╭ VulnerabilityID : CVE-2026-7210 
+│                        ├ [74]  ╭ VulnerabilityID : CVE-2026-7210 
 │                        │       ├ PkgID           : libpython3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-minimal@3.14.4-1ubuntu
@@ -4598,6 +5806,7 @@
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ amazon : 2 
 │                        │       │                  ├ bitnami: 3 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 3 
 │                        │       │                  ├ photon : 3 
 │                        │       │                  ├ redhat : 2 
@@ -4605,6 +5814,12 @@
 │                        │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:N/A:H 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC
+│                        │       │                  │         │            :N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 7.5 
+│                        │       │                  │         ╰ V40Score : 6.3 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
@@ -4643,7 +5858,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                        ├ [56]  ╭ VulnerabilityID : CVE-2026-0864 
+│                        ├ [75]  ╭ VulnerabilityID : CVE-2026-0864 
 │                        │       ├ PkgID           : libpython3.14-stdlib@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-stdlib 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0
@@ -4679,12 +5894,19 @@
 │                        │       ├ VendorSeverity   ╭ amazon : 3 
 │                        │       │                  ├ azure  : 2 
 │                        │       │                  ├ bitnami: 2 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 2 
 │                        │       │                  ├ photon : 2 
 │                        │       │                  ├ redhat : 2 
 │                        │       │                  ╰ ubuntu : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
 │                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ╰ V40Score : 4.1 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:H/A:N 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
+│                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 5.5 
 │                        │       │                  │         ╰ V40Score : 4.1 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:H/A:N 
@@ -4722,7 +5944,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                        ├ [57]  ╭ VulnerabilityID : CVE-2026-11940 
+│                        ├ [76]  ╭ VulnerabilityID : CVE-2026-11940 
 │                        │       ├ PkgID           : libpython3.14-stdlib@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-stdlib 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0
@@ -4830,7 +6052,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T17:16:40.847Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T11:10:00.157Z 
-│                        ├ [58]  ╭ VulnerabilityID : CVE-2026-12345 
+│                        ├ [77]  ╭ VulnerabilityID : CVE-2026-12345 
 │                        │       ├ PkgID           : libpython3.14-stdlib@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-stdlib 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0
@@ -4912,12 +6134,18 @@
 │                        │       │                  38795df302fe60b544dc74                                     
 │                        │       │                  https://github.com/python/cpython/commit/5c20517a4fc56683ef
 │                        │       │                  e63a7751020db9573f538d                                     
+│                        │       │                  https://github.com/python/cpython/commit/8fa0152f7dbd65b634
+│                        │       │                  1a7b00a56227127dc2ec99                                     
 │                        │       │                  https://github.com/python/cpython/commit/aa17c688d2c160969f
 │                        │       │                  2c8963f4454cdd139808e7                                     
+│                        │       │                  https://github.com/python/cpython/commit/ac0487e42060a39ce6
+│                        │       │                  48e40f0a63e37391b2d816                                     
 │                        │       │                  https://github.com/python/cpython/commit/c39b52d00b42200aaa
 │                        │       │                  dff679e2fe3f1006d57c58                                     
 │                        │       │                  https://github.com/python/cpython/commit/e1f3590f155c6d6600
 │                        │       │                  7e958c98c9d69316551993                                     
+│                        │       │                  https://github.com/python/cpython/commit/e82a65ade532d4204e
+│                        │       │                  9c507e462dbcce8815fb93                                     
 │                        │       │                  https://github.com/python/cpython/issues/157579            
 │                        │       │                                                                             
 │                        │       │                  https://github.com/python/cpython/pull/157580              
@@ -4932,8 +6160,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-29T18:17:14.707Z 
-│                        │       ╰ LastModifiedDate: 2026-11-19T01:16:48.603Z 
-│                        ├ [59]  ╭ VulnerabilityID : CVE-2026-19445 
+│                        │       ╰ LastModifiedDate: 2026-12-01T01:17:09.857Z 
+│                        ├ [78]  ╭ VulnerabilityID : CVE-2026-19445 
 │                        │       ├ PkgID           : libpython3.14-stdlib@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-stdlib 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0
@@ -5056,7 +6284,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.72Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.197Z 
-│                        ├ [60]  ╭ VulnerabilityID : CVE-2026-19553 
+│                        ├ [79]  ╭ VulnerabilityID : CVE-2026-19553 
 │                        │       ├ PkgID           : libpython3.14-stdlib@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-stdlib 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0
@@ -5197,7 +6425,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.88Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.66Z 
-│                        ├ [61]  ╭ VulnerabilityID : CVE-2026-7210 
+│                        ├ [80]  ╭ VulnerabilityID : CVE-2026-7210 
 │                        │       ├ PkgID           : libpython3.14-stdlib@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : libpython3.14-stdlib 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpython3.14-stdlib@3.14.4-1ubuntu0
@@ -5231,6 +6459,7 @@
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ amazon : 2 
 │                        │       │                  ├ bitnami: 3 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 3 
 │                        │       │                  ├ photon : 3 
 │                        │       │                  ├ redhat : 2 
@@ -5238,6 +6467,12 @@
 │                        │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:N/A:H 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC
+│                        │       │                  │         │            :N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 7.5 
+│                        │       │                  │         ╰ V40Score : 6.3 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
@@ -5276,14 +6511,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                        ├ [62]  ╭ VulnerabilityID : CVE-2026-107161 
+│                        ├ [81]  ╭ VulnerabilityID : CVE-2026-107161 
 │                        │       ├ PkgID           : libsasl2-2@2.1.28+dfsg1-9ubuntu3 
 │                        │       ├ PkgName         : libsasl2-2 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-2@2.1.28%2Bdfsg1-9ubuntu3?a
 │                        │       │                  │       rch=amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : ce43896f1160cd76 
 │                        │       ├ InstalledVersion: 2.1.28+dfsg1-9ubuntu3 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 2.1.28+dfsg1-9ubuntu3.1 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -5332,19 +6568,22 @@
 │                        │       │                  64.html                                                    
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107161           
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9275-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161           
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                        │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                        ├ [63]  ╭ VulnerabilityID : CVE-2026-107161 
+│                        ├ [82]  ╭ VulnerabilityID : CVE-2026-107161 
 │                        │       ├ PkgID           : libsasl2-modules@2.1.28+dfsg1-9ubuntu3 
 │                        │       ├ PkgName         : libsasl2-modules 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-modules@2.1.28%2Bdfsg1-9ubu
 │                        │       │                  │       ntu3?arch=amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : 3ff75fb97a34dfe2 
 │                        │       ├ InstalledVersion: 2.1.28+dfsg1-9ubuntu3 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 2.1.28+dfsg1-9ubuntu3.1 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -5393,19 +6632,22 @@
 │                        │       │                  64.html                                                    
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107161           
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9275-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161           
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                        │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                        ├ [64]  ╭ VulnerabilityID : CVE-2026-107161 
+│                        ├ [83]  ╭ VulnerabilityID : CVE-2026-107161 
 │                        │       ├ PkgID           : libsasl2-modules-db@2.1.28+dfsg1-9ubuntu3 
 │                        │       ├ PkgName         : libsasl2-modules-db 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-modules-db@2.1.28%2Bdfsg1-9
 │                        │       │                  │       ubuntu3?arch=amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : 7587f9c9aa6527ce 
 │                        │       ├ InstalledVersion: 2.1.28+dfsg1-9ubuntu3 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 2.1.28+dfsg1-9ubuntu3.1 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -5454,12 +6696,14 @@
 │                        │       │                  64.html                                                    
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107161           
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9275-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161           
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                        │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                        ├ [65]  ╭ VulnerabilityID : CVE-2026-76642 
+│                        ├ [84]  ╭ VulnerabilityID : CVE-2026-76642 
 │                        │       ├ PkgID           : libsmartcols1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libsmartcols1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.41.3-3ubuntu2.2?arch
@@ -5580,7 +6824,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                        │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                        ├ [66]  ╭ VulnerabilityID : CVE-2026-78408 
+│                        ├ [85]  ╭ VulnerabilityID : CVE-2026-78408 
 │                        │       ├ PkgID           : libsmartcols1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libsmartcols1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.41.3-3ubuntu2.2?arch
@@ -5631,6 +6875,8 @@
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7840
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
+│                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
@@ -5694,8 +6940,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
-│                        ├ [67]  ╭ VulnerabilityID : CVE-2026-78410 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
+│                        ├ [86]  ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : libsmartcols1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libsmartcols1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.41.3-3ubuntu2.2?arch
@@ -5744,6 +6990,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -5806,15 +7054,16 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [68]  ╭ VulnerabilityID : CVE-2026-119371 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [87]  ╭ VulnerabilityID : CVE-2026-119371 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -5901,7 +7150,7 @@
 │                        │       │                  fd5add12e8f32702a17fb                                      
 │                        │       │                  https://linux.oracle.com/cve/CVE-2026-119371.html          
 │                        │       │                                                                             
-│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-102648.html      
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104830.html      
 │                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119371           
 │                        │       │                                                                             
@@ -5911,6 +7160,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/f54730871303e655               
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119371           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-s
@@ -5918,14 +7169,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:35.69Z 
 │                        │       ╰ LastModifiedDate: 2026-11-03T16:10:07.23Z 
-│                        ├ [69]  ╭ VulnerabilityID : CVE-2026-119372 
+│                        ├ [88]  ╭ VulnerabilityID : CVE-2026-119372 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6011,7 +7263,7 @@
 │                        │       │                  d3c3678bcd9cecaa0e731                                      
 │                        │       │                  https://linux.oracle.com/cve/CVE-2026-119372.html          
 │                        │       │                                                                             
-│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-102648.html      
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104830.html      
 │                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119372           
 │                        │       │                                                                             
@@ -6021,6 +7273,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/e4635c4153                     
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119372           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-u
@@ -6028,14 +7282,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:35.873Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T02:17:19.233Z 
-│                        ├ [70]  ╭ VulnerabilityID : CVE-2026-119373 
+│                        ├ [89]  ╭ VulnerabilityID : CVE-2026-119373 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6141,6 +7396,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/a7f8c92f62                     
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119373           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-f
@@ -6148,14 +7405,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.027Z 
 │                        │       ╰ LastModifiedDate: 2026-11-05T21:18:41.047Z 
-│                        ├ [71]  ╭ VulnerabilityID : CVE-2026-119374 
+│                        ├ [90]  ╭ VulnerabilityID : CVE-2026-119374 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6259,6 +7517,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/9cd4f9e920                     
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119374           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-h
@@ -6266,14 +7526,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.187Z 
 │                        │       ╰ LastModifiedDate: 2026-11-03T16:09:06.143Z 
-│                        ├ [72]  ╭ VulnerabilityID : CVE-2026-119375 
+│                        ├ [91]  ╭ VulnerabilityID : CVE-2026-119375 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6359,7 +7620,7 @@
 │                        │       │                  10ef0a2edbe175289166e                                      
 │                        │       │                  https://linux.oracle.com/cve/CVE-2026-119375.html          
 │                        │       │                                                                             
-│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-102648.html      
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104830.html      
 │                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119375           
 │                        │       │                                                                             
@@ -6369,6 +7630,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/f9b4ee369557c36c               
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119375           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-i
@@ -6376,14 +7639,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.34Z 
 │                        │       ╰ LastModifiedDate: 2026-11-03T16:08:59.173Z 
-│                        ├ [73]  ╭ VulnerabilityID : CVE-2026-119376 
+│                        ├ [92]  ╭ VulnerabilityID : CVE-2026-119376 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6469,7 +7733,7 @@
 │                        │       │                  3a1e9fa7a99ab314ea4e2                                      
 │                        │       │                  https://linux.oracle.com/cve/CVE-2026-119376.html          
 │                        │       │                                                                             
-│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-102648.html      
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104830.html      
 │                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119376           
 │                        │       │                                                                             
@@ -6479,6 +7743,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/252c0b7bf5a727d2               
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119376           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-s
@@ -6486,14 +7752,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.49Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T02:17:19.41Z 
-│                        ├ [74]  ╭ VulnerabilityID : CVE-2026-119377 
+│                        ├ [93]  ╭ VulnerabilityID : CVE-2026-119377 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6518,12 +7785,14 @@
 │                        │       │                  ───────
 │                        │       │                  CWE-863
 │                        │       │                  
-│                        │       ├ VendorSeverity   ╭ amazon : 2 
-│                        │       │                  ├ azure  : 1 
-│                        │       │                  ├ bitnami: 1 
-│                        │       │                  ├ nvd    : 1 
-│                        │       │                  ├ redhat : 1 
-│                        │       │                  ╰ ubuntu : 2 
+│                        │       ├ VendorSeverity   ╭ alma       : 3 
+│                        │       │                  ├ amazon     : 2 
+│                        │       │                  ├ azure      : 1 
+│                        │       │                  ├ bitnami    : 1 
+│                        │       │                  ├ nvd        : 1 
+│                        │       │                  ├ oracle-oval: 3 
+│                        │       │                  ├ redhat     : 1 
+│                        │       │                  ╰ ubuntu     : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC
 │                        │       │                  │         │            :L/VI:N/VA:N/SC:N/SI:N/SA:N 
 │                        │       │                  │         ╰ V40Score : 2 
@@ -6536,7 +7805,20 @@
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  https://abraxaslabs.tech/research/sqlite-fj-using-auth     
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:104829          
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-119377     
+│                        │       │                  https://bugzilla.redhat.com/2563931                        
+│                        │       │                  https://bugzilla.redhat.com/2563943                        
+│                        │       │                  https://bugzilla.redhat.com/2563947                        
+│                        │       │                  https://bugzilla.redhat.com/2563953                        
+│                        │       │                  https://bugzilla.redhat.com/2563955                        
+│                        │       │                  https://bugzilla.redhat.com/2563978                        
+│                        │       │                  https://bugzilla.redhat.com/2563979                        
+│                        │       │                  https://bugzilla.redhat.com/2563985                        
+│                        │       │                  https://bugzilla.redhat.com/2564005                        
+│                        │       │                  https://bugzilla.redhat.com/2564011                        
+│                        │       │                  https://bugzilla.redhat.com/2564015                        
+│                        │       │                  https://errata.almalinux.org/10/ALSA-2026-104829.html      
 │                        │       │                  https://github.com/sqlite/sqlite                           
 │                        │       │                  https://github.com/sqlite/sqlite/blob/version-3.53.4/src/re
 │                        │       │                  solve.c#L775                                               
@@ -6544,6 +7826,10 @@
 │                        │       │                  d2f65910eea756734dfd8                                      
 │                        │       │                  https://github.com/sqlite/sqlite/commit/7ff247c5b9ead3ad8a6
 │                        │       │                  9c26d3fd264878e127237                                      
+│                        │       │                  https://linux.oracle.com/cve/CVE-2026-119377.html          
+│                        │       │                                                                             
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104829.html      
+│                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119377           
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/bugs/info/2026-07-05T08:15:45Z          
@@ -6554,6 +7840,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/bbd69ce274620008               
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119377           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-a
@@ -6561,14 +7849,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.65Z 
 │                        │       ╰ LastModifiedDate: 2026-11-05T22:17:49.053Z 
-│                        ├ [75]  ╭ VulnerabilityID : CVE-2026-119378 
+│                        ├ [94]  ╭ VulnerabilityID : CVE-2026-119378 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6654,13 +7943,15 @@
 │                        │       │                  a6703555f0926b6236e04                                      
 │                        │       │                  https://linux.oracle.com/cve/CVE-2026-119378.html          
 │                        │       │                                                                             
-│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-102648.html      
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104830.html      
 │                        │       │                                                                             
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119378           
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/releaselog/3_54_0.html                  
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/6a9e1415659f9e75               
+│                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
 │                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119378           
 │                        │       │                                                                             
@@ -6669,14 +7960,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.807Z 
 │                        │       ╰ LastModifiedDate: 2026-11-03T15:39:25.017Z 
-│                        ├ [76]  ╭ VulnerabilityID : CVE-2026-119379 
+│                        ├ [95]  ╭ VulnerabilityID : CVE-2026-119379 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6781,6 +8073,8 @@
 │                        │       │                                                                             
 │                        │       │                  https://sqlite.org/src/info/3f57024aecea0f3b               
 │                        │       │                                                                             
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1             
+│                        │       │                                                                             
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119379           
 │                        │       │                                                                             
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-h
@@ -6788,14 +8082,15 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:36.967Z 
 │                        │       ╰ LastModifiedDate: 2026-11-03T15:38:24.827Z 
-│                        ├ [77]  ╭ VulnerabilityID : CVE-2026-119591 
+│                        ├ [96]  ╭ VulnerabilityID : CVE-2026-119591 
 │                        │       ├ PkgID           : libsqlite3-0@3.46.1-9ubuntu0.4 
 │                        │       ├ PkgName         : libsqlite3-0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.4?arch=
 │                        │       │                  │       amd64&distro=ubuntu-26.04 
 │                        │       │                  ╰ UID : e3c4926b35558c1b 
 │                        │       ├ InstalledVersion: 3.46.1-9ubuntu0.4 
-│                        │       ├ Status          : affected 
+│                        │       ├ FixedVersion    : 3.46.1-9ubuntu0.5 
+│                        │       ├ Status          : fixed 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                        │       │                  │         391ab680a0928c62da08dc 
 │                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
@@ -6822,11 +8117,13 @@
 │                        │       │                  ───────
 │                        │       │                  CWE-674
 │                        │       │                  
-│                        │       ├ VendorSeverity   ╭ amazon : 3 
-│                        │       │                  ├ azure  : 2 
-│                        │       │                  ├ bitnami: 2 
-│                        │       │                  ├ redhat : 2 
-│                        │       │                  ╰ ubuntu : 2 
+│                        │       ├ VendorSeverity   ╭ alma       : 3 
+│                        │       │                  ├ amazon     : 3 
+│                        │       │                  ├ azure      : 2 
+│                        │       │                  ├ bitnami    : 2 
+│                        │       │                  ├ oracle-oval: 3 
+│                        │       │                  ├ redhat     : 2 
+│                        │       │                  ╰ ubuntu     : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC
 │                        │       │                  │         │            :N/VI:N/VA:H/SC:N/SI:N/SA:N 
 │                        │       │                  │         ╰ V40Score : 6.8 
@@ -6836,7 +8133,20 @@
 │                        │       ├ References                                                                   
 │                        │       │                  ────────────────────────────────────────────────────────────
 │                        │       │                  https://abraxaslabs.tech/research/sqlite-values-union       
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:104829           
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-119591      
+│                        │       │                  https://bugzilla.redhat.com/2563931                         
+│                        │       │                  https://bugzilla.redhat.com/2563943                         
+│                        │       │                  https://bugzilla.redhat.com/2563947                         
+│                        │       │                  https://bugzilla.redhat.com/2563953                         
+│                        │       │                  https://bugzilla.redhat.com/2563955                         
+│                        │       │                  https://bugzilla.redhat.com/2563978                         
+│                        │       │                  https://bugzilla.redhat.com/2563979                         
+│                        │       │                  https://bugzilla.redhat.com/2563985                         
+│                        │       │                  https://bugzilla.redhat.com/2564005                         
+│                        │       │                  https://bugzilla.redhat.com/2564011                         
+│                        │       │                  https://bugzilla.redhat.com/2564015                         
+│                        │       │                  https://errata.almalinux.org/10/ALSA-2026-104829.html       
 │                        │       │                  https://github.com/sqlite/sqlite                            
 │                        │       │                  https://github.com/sqlite/sqlite/blob/version-3.53.4/src/sel
 │                        │       │                  ect.c#L7199                                                 
@@ -6844,6 +8154,10 @@
 │                        │       │                  7780e506e91382d08de2                                        
 │                        │       │                  https://github.com/sqlite/sqlite/commit/eff50a067c55f972909e
 │                        │       │                  7780e506e91382d08de2%20%28version-3.54.0%29                 
+│                        │       │                  https://linux.oracle.com/cve/CVE-2026-119591.html           
+│                        │       │                                                                              
+│                        │       │                  https://linux.oracle.com/errata/ELSA-2026-104830.html       
+│                        │       │                                                                              
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-119591            
 │                        │       │                                                                              
 │                        │       │                  https://sqlite.org/bugs/info/2026-10-04T05:34:47Z           
@@ -6852,6 +8166,8 @@
 │                        │       │                                                                              
 │                        │       │                  https://sqlite.org/src/info/ab621a3e11ee4acc                
 │                        │       │                                                                              
+│                        │       │                  https://ubuntu.com/security/notices/USN-9259-1              
+│                        │       │                                                                              
 │                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119591            
 │                        │       │                                                                              
 │                        │       │                  https://www.vulncheck.com/advisories/sqlite-before-3.54.0-st
@@ -6859,7 +8175,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-10-30T12:16:44.873Z 
 │                        │       ╰ LastModifiedDate: 2026-11-04T23:17:20.72Z 
-│                        ├ [78]  ╭ VulnerabilityID : CVE-2026-107493 
+│                        ├ [97]  ╭ VulnerabilityID : CVE-2026-107493 
 │                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
 │                        │       ├ PkgName         : libssl3t64 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
@@ -6974,7 +8290,837 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                        │       ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                        ├ [79]  ╭ VulnerabilityID : CVE-2024-56433 
+│                        ├ [98]  ╭ VulnerabilityID : CVE-2026-107494 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107494 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:853ca959996663862ebd693eff22a209c3ef0924a2b008d4591
+│                        │       │                   e706ae2496193 
+│                        │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC
+│                        │       │                   frame queueing 
+│                        │       ├ Description     : Issue summary: The QUIC stack queues a
+│                        │       │                   RETIRE_CONNECTION_ID frame also for
+│                        │       │                   retransmitted NEW_CONNECTION_ID frames. This allows a
+│                        │       │                   remote malicious
+│                        │       │                   QUIC stack to queue an unlimited number of
+│                        │       │                   RETIRE_CONNECTION_ID frames.
+│                        │       │                   
+│                        │       │                   Impact summary: A malicious remote QUIC peer can trigger
+│                        │       │                   an out-of-memory
+│                        │       │                   condition causing a Denial of Service.
+│                        │       │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                        │       │                   Throttling
+│                        │       │                   Description: The earlier fix for CVE-2026-84784 was not
+│                        │       │                   complete. It
+│                        │       │                   failed to ignore retransmissions of the NEW_CONNECTION_ID
+│                        │       │                   frame. The QUIC
+│                        │       │                   implementation created and inserted a RETIRE_CONNECTION_ID
+│                        │       │                    frame for every
+│                        │       │                   retransmitted NEW_CONNECTION_ID frame it received and
+│                        │       │                   there was no limit
+│                        │       │                   on how many RETIRE_CONNECTION_ID frames were queued.
+│                        │       │                   This issue allows a malicious remote QUIC stack to trigger
+│                        │       │                    an unbounded
+│                        │       │                   allocation of memory and eventually an out-of-memory (OOM)
+│                        │       │                    condition.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS module is not affected as the QUIC implementation
+│                        │       │                    is outside the
+│                        │       │                   OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-770
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 3 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 7.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-107494     
+│                        │       │                  https://github.com/openssl/openssl/commit/734c6cd7444bdbf58
+│                        │       │                  9bfec917e47598c1b21ddd3                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/c94e74a0d6273109a
+│                        │       │                  c86ad98ce42354c60499d1d                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/dec00b87a89e8f81c
+│                        │       │                  ef0e50cbbecdfad4d377849                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33544              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107494           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107494           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
+│                        ├ [99]  ╭ VulnerabilityID : CVE-2026-107496 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107496 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:45590178cfe2a9192773567919da7925533f2da329851062630
+│                        │       │                   bcfa60dd197bb 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via crafted EC
+│                        │       │                   certificate in CMS encryption 
+│                        │       ├ Description     : Issue summary: Encrypting a CMS message to an EC
+│                        │       │                   certificate whose group order
+│                        │       │                   is 1 may cause CMS_encrypt() or CMS_encrypt_ex() to loop
+│                        │       │                   indefinitely.
+│                        │       │                   
+│                        │       │                   Impact summary: An attacker able to supply the recipient
+│                        │       │                   certificate to an
+│                        │       │                   application performing CMS encryption can cause that
+│                        │       │                   application to loop
+│                        │       │                   indefinitely, consuming CPU and resulting in Denial of
+│                        │       │                   Service.
+│                        │       │                   CWE: CWE-835: Loop with Unreachable Exit Condition
+│                        │       │                   ('Infinite Loop')
+│                        │       │                   Description: CMS_encrypt() and CMS_encrypt_ex() encrypt a
+│                        │       │                   message to one or
+│                        │       │                   more recipient certificates and, for an EC recipient,
+│                        │       │                   generate an ephemeral
+│                        │       │                   key in the recipient's group. If the certificate declares
+│                        │       │                   a group order of 1,
+│                        │       │                   random scalar generation can only produce zero. The key
+│                        │       │                   generation routine
+│                        │       │                   then retries without limit while waiting for a nonzero
+│                        │       │                   private scalar, so the
+│                        │       │                   call never returns.
+│                        │       │                   The OpenSSL TLS and QUIC implementations do not use this
+│                        │       │                   path. An application
+│                        │       │                   is exposed only if it calls CMS_encrypt() or
+│                        │       │                   CMS_encrypt_ex() with a recipient
+│                        │       │                   certificate whose EC parameters are attacker-controlled.
+│                        │       │                   Certificates with
+│                        │       │                   normal EC group orders do not trigger the loop.
+│                        │       │                   OpenSSL 4.0 and later reject unknown explicit EC groups in
+│                        │       │                    default builds.
+│                        │       │                   These versions are affected only when configured with the
+│                        │       │                   enable-ec_explicit_curves option.
+│                        │       │                   The result is a hang that consumes a CPU core until the
+│                        │       │                   process is
+│                        │       │                   interrupted, a Denial of Service. The severity is Low
+│                        │       │                   because the attacker
+│                        │       │                   must supply the recipient certificate and the application
+│                        │       │                   must choose to
+│                        │       │                   encrypt to it; ordinary CMS encryption to trusted
+│                        │       │                   recipients is unaffected.
+│                        │       │                   The fix makes EC key generation fail when the group has no
+│                        │       │                    valid nonzero
+│                        │       │                   private scalar, instead of retrying indefinitely.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules in 4.1, 4.0, 3.5 and 3.0 are not
+│                        │       │                   affected. The FIPS provider
+│                        │       │                   does not support arbitrary explicit EC domain parameters,
+│                        │       │                   so an order-1 group
+│                        │       │                   is rejected during key import before the vulnerable key
+│                        │       │                   generation path is
+│                        │       │                   reached. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-835
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-107496     
+│                        │       │                  https://github.com/openssl/openssl/commit/36e15b618decdff1b
+│                        │       │                  116eead6747718e6e729ad2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a0051cfe699bf5a04
+│                        │       │                  7bc1c4faef65f80f7987366                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a8531368ddb1f86d2
+│                        │       │                  a2782a8b693926bb67b59e7                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107496           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107496           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
+│                        ├ [100] ╭ VulnerabilityID : CVE-2026-121482 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121482 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:9824b48314a8519dce2ba92fdebd2bb8f25ed13a69ebdc98888
+│                        │       │                   3ccf6f8f05870 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
+│                        │       │                   PKCS#7 SignedData message 
+│                        │       ├ Description     : Issue summary: Verifying a maliciously crafted CMS or
+│                        │       │                   PKCS#7 SignedData
+│                        │       │                   message with CRL checking enabled may consume excessive
+│                        │       │                   CPU time, growing with
+│                        │       │                   the square of the message size.
+│                        │       │                   
+│                        │       │                   Impact summary: An attacker who can submit a CMS or PKCS#7
+│                        │       │                    SignedData message
+│                        │       │                   to an application that verifies it with CRL checking
+│                        │       │                   enabled can occupy a CPU
+│                        │       │                   core for seconds to minutes, causing Denial of Service.
+│                        │       │                   Applications that
+│                        │       │                   leave CRL checking disabled are not affected.
+│                        │       │                   CWE: CWE-407: Inefficient Algorithmic Complexity
+│                        │       │                   Description: With CRL checking enabled, OpenSSL compares
+│                        │       │                   each CRL distribution
+│                        │       │                   point of a certificate against the issuing distribution
+│                        │       │                   point of every
+│                        │       │                   candidate CRL. For a nameRelativeToCRLIssuer distribution
+│                        │       │                   point, the full name
+│                        │       │                   is the CRL issuer name with the relative name appended.
+│                        │       │                   Since the change that
+│                        │       │                   deferred this computation, crl_crldp_check() rebuilds that
+│                        │       │                    full name for each
+│                        │       │                   candidate CRL and frees it again.
+│                        │       │                   CMS_verify() and PKCS7_verify() take both the distribution
+│                        │       │                    points and the
+│                        │       │                   candidate CRLs from the message, and this scoring runs
+│                        │       │                   before any signature is
+│                        │       │                   checked. An application is exposed only if it sets
+│                        │       │                   X509_V_FLAG_CRL_CHECK on
+│                        │       │                   the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL
+│                        │       │                   checking is off by
+│                        │       │                   default. In TLS the CRLs come from the local store, so a
+│                        │       │                   peer controls only
+│                        │       │                   the distribution point count.
+│                        │       │                   The cost grows with the product of the distribution point
+│                        │       │                   count, the CRL count
+│                        │       │                   and the issuer name length, all chosen by the message
+│                        │       │                   author; a few hundred
+│                        │       │                   kilobytes can occupy a CPU core for tens of seconds.
+│                        │       │                   Verification still fails
+│                        │       │                   as it should, with no crash, no incorrect result and no
+│                        │       │                   memory growth.
+│                        │       │                   Requiring CRL checking is what limits the severity.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-407
+│                        │       │                  CWE-400
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 5.3 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-121482     
+│                        │       │                  https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437
+│                        │       │                  fb75545f33e4fc56e9d41f6                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/468c287cf451a834b
+│                        │       │                  370b69ab321b8ffdfac23aa                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/c37874e29c43e86f5
+│                        │       │                  ed94d02275f1c31cf68afb3                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33546              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121482           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121482           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
+│                        ├ [101] ╭ VulnerabilityID : CVE-2026-124709 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:222d1388d2d0d5a5c79e86755d3834908d03b0b5d7c939b05b0
+│                        │       │                   a696ad19b33d9 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via memory leak in
+│                        │       │                   QUIC stream handling 
+│                        │       ├ Description     : Issue summary: A QUIC server that rejects a stream opened
+│                        │       │                   by the peer may
+│                        │       │                   retain that stream's state for the lifetime of the
+│                        │       │                   connection if the peer
+│                        │       │                   resets the stream before the rejection is signalled, even
+│                        │       │                   though the peer's
+│                        │       │                   stream credit is returned.
+│                        │       │                   
+│                        │       │                   Impact summary: A remote client that completes a QUIC
+│                        │       │                   handshake can repeatedly
+│                        │       │                   open and reset streams, causing server memory to grow
+│                        │       │                   without bound until the
+│                        │       │                   process runs out of memory and every connection on it is
+│                        │       │                   lost. This is a
+│                        │       │                   Denial of Service.
+│                        │       │                   CWE: CWE-401: Missing Release of Memory after Effective
+│                        │       │                   Lifetime
+│                        │       │                   Description: QUIC servers track each stream the peer
+│                        │       │                   opens. When the incoming
+│                        │       │                   stream policy rejects a stream, OpenSSL schedules a
+│                        │       │                   STOP_SENDING frame, marks
+│                        │       │                   the stream deleted and returns the peer's stream credit. A
+│                        │       │                    deleted stream is
+│                        │       │                   collected only once its receive part is fully drained,
+│                        │       │                   which for a rejected
+│                        │       │                   stream means the STOP_SENDING has been acknowledged. If
+│                        │       │                   the peer sends
+│                        │       │                   RESET_STREAM first, the reset cancels the pending
+│                        │       │                   STOP_SENDING, so it is never
+│                        │       │                   sent or acknowledged and the stream is never collected.
+│                        │       │                   The default configuration reaches this path. Once a
+│                        │       │                   connection has a default
+│                        │       │                   stream, meaning the application has read from or written
+│                        │       │                   to the connection as
+│                        │       │                   the tutorial server does, the effective incoming stream
+│                        │       │                   policy rejects streams
+│                        │       │                   the application does not accept. Applications that set the
+│                        │       │                    REJECT policy
+│                        │       │                   explicitly are affected too.
+│                        │       │                   Each retained stream costs about 300 bytes, and the peer's
+│                        │       │                    stream credit
+│                        │       │                   window paces how quickly they accumulate. A client that
+│                        │       │                   keeps the connection
+│                        │       │                   open and keeps opening and resetting streams grows server
+│                        │       │                   memory without
+│                        │       │                   bound. The severity is Low because growth is slow, needs a
+│                        │       │                    long-lived
+│                        │       │                   connection, and causes no memory corruption or
+│                        │       │                   disclosure.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-401
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 3 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 7.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-124709     
+│                        │       │                  https://github.com/openssl/openssl/commit/22291a6af12f158fb
+│                        │       │                  b13bfbd572a33dbdbf290d2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ead311df1037e7994
+│                        │       │                  a6d86c7e862d71ad59c52c7                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/f3acb0a3328046741
+│                        │       │                  479482c51cec815839e1b05                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124709           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261117.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124709           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
+│                        ├ [102] ╭ VulnerabilityID : CVE-2026-35190 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-35190 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:6f5ae95573e5cd5d72f9616386f8d40b48c8df3d41a835c700f
+│                        │       │                   02fd235631371 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via out-of-bounds read
+│                        │       │                    during TLS key-share processing 
+│                        │       ├ Description     : Issue summary: A server configured with the Suite B
+│                        │       │                   certificate flag through
+│                        │       │                   SSL_CTX_set_cert_flags() and with TLS 1.3 enabled may read
+│                        │       │                    past the end of a
+│                        │       │                   fixed group list when it processes a ClientHello whose
+│                        │       │                   supported_groups and
+│                        │       │                   key_share contain no Suite B group.
+│                        │       │                   
+│                        │       │                   Impact summary: A remote client can send a ClientHello
+│                        │       │                   that makes the server
+│                        │       │                   read past the end of a static array. The values read are
+│                        │       │                   never returned to the
+│                        │       │                   client, so no memory is disclosed; on builds with
+│                        │       │                   sanitizers or hardened
+│                        │       │                   allocators the read may crash the process, causing Denial
+│                        │       │                   of Service.
+│                        │       │                   CWE: CWE-125: Out-of-bounds Read
+│                        │       │                   Description: When the Suite B certificate flag is set,
+│                        │       │                   OpenSSL restricts the
+│                        │       │                   accepted groups to P-256 and P-384 by substituting a fixed
+│                        │       │                    two-element list
+│                        │       │                   for the configured group list. The tuple machinery used
+│                        │       │                   for key-share
+│                        │       │                   selection was not updated for this substitution:
+│                        │       │                   tls1_get_group_tuples() still
+│                        │       │                   returns the configured tuples, which by default describe
+│                        │       │                   eight groups. The
+│                        │       │                   server-side walk in tls_parse_ctos_key_share() then
+│                        │       │                   advances through the
+│                        │       │                   two-element list using those tuple counts without checking
+│                        │       │                    the cumulative
+│                        │       │                   offset against the number of groups present.
+│                        │       │                   Only applications that call SSL_CTX_set_cert_flags() with
+│                        │       │                   SSL_CERT_FLAG_SUITEB_128_LOS and leave TLS 1.3 enabled are
+│                        │       │                    affected. The
+│                        │       │                   openssl s_server -suiteB_128 option sets an X.509
+│                        │       │                   verification parameter
+│                        │       │                   instead, so the stock command line server is not
+│                        │       │                   vulnerable. Default
+│                        │       │                   configurations do not reach this code.
+│                        │       │                   A client that offers only groups outside the Suite B set,
+│                        │       │                   such as X25519,
+│                        │       │                   forces every tuple to be walked and the read to run past
+│                        │       │                   the array. The bytes
+│                        │       │                   read are compared against client group IDs and never sent
+│                        │       │                   back, so no memory
+│                        │       │                   is disclosed. On builds with address sanitizers or
+│                        │       │                   hardened allocators the
+│                        │       │                   read can abort the process; in ordinary release builds it
+│                        │       │                   reads a few bytes of
+│                        │       │                   adjacent constant data.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-125
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-35190      
+│                        │       │                  https://github.com/openssl/openssl/commit/9491b0d9cc7950af1
+│                        │       │                  f3dc89499bd5433b9cd4f43                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/9a812981b927c5714
+│                        │       │                  b7c2e5d138618105cea2152                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ade64619df04056b3
+│                        │       │                  e5fd1c1befe9425a7c80eb6                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-35190            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261117.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-35190            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T09:17:27.56Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T22:17:21.473Z 
+│                        ├ [103] ╭ VulnerabilityID : CVE-2026-84786 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84786 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:32940ebce485a6b05371aa9bb61db3c10e9cbf351e80a90fffa
+│                        │       │                   597fc95ef7ca5 
+│                        │       ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
+│                        │       │                   dereference during DANE TLSA record processing 
+│                        │       ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
+│                        │       │                   dereferencing a NULL
+│                        │       │                   pointer when processing an unusual combination of
+│                        │       │                   certificate and TLSA
+│                        │       │                   records.
+│                        │       │                   
+│                        │       │                   Impact summary: The impact is limited to a client crash
+│                        │       │                   (potential Denial
+│                        │       │                   of Service).
+│                        │       │                   CWE: CWE-476: NULL Pointer Dereference
+│                        │       │                   Description: A DANE-enabled TLS client that supports TLSA
+│                        │       │                   records with at
+│                        │       │                   least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside
+│                        │       │                    the DANE-TA(2)
+│                        │       │                   usage may crash by dereferencing a NULL pointer if the
+│                        │       │                   server claims a trusted
+│                        │       │                   CA's certificate to be its end-entity certificate and has
+│                        │       │                   an unusual mix of
+│                        │       │                   associated TLSA records.
+│                        │       │                   DANE SMTP clients should not be affected since only the
+│                        │       │                   DANE-TA(2) and DANE-EE(3) TLSA record usages are specified
+│                        │       │                    applicable
+│                        │       │                   in SMTP.  For example, the Postfix MTA is not affected,
+│                        │       │                   while the Exim
+│                        │       │                   MTA does not at present use OpenSSL's DANE
+│                        │       │                   implementation.
+│                        │       │                   Use of DANE in validation of RFC7250 raw public keys
+│                        │       │                   (RPKs) is also
+│                        │       │                   unaffected, as these only use DANE-EE(3) TLSA records.
+│                        │       │                   Only applications that support combining the DANE PKI with
+│                        │       │                    a traditional PKI
+│                        │       │                   are potentially affected.  A DANE-enabled browser or
+│                        │       │                   similar, that uses
+│                        │       │                   OpenSSL's DANE API could be affected.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The DANE API is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-476
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-84786      
+│                        │       │                  https://github.com/openssl/openssl/commit/1ad851363d5b8588b
+│                        │       │                  0d40edcc045fd633e93f0c2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a7e57082ccb27330a
+│                        │       │                  42f5f116a4e125b13bdcfef                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/fecc9ee387f3be48a
+│                        │       │                  fdaced3aeef243dc1566aab                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33634              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-84786            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-84786            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
+│                        ├ [104] ╭ VulnerabilityID : CVE-2026-88822 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:078f11aabc0382dc36a91289fb36e1209bf601398335450ce72
+│                        │       │                   7c517951a01ed 
+│                        │       ├ Title           : openssl: openssl: Information disclosure via uninitialized
+│                        │       │                    memory in QUIC peer detection 
+│                        │       ├ Description     : Issue summary: QUIC, when performing automated peer
+│                        │       │                   detection, may allow
+│                        │       │                   uninitialized stack data to leak into the received address
+│                        │       │                    which is then used
+│                        │       │                   as the destination for outgoing packets.
+│                        │       │                   
+│                        │       │                   Impact summary: Applications using QUIC's automated peer
+│                        │       │                   detection mechanism
+│                        │       │                   may receive an invalid address, leading to connection loss
+│                        │       │                    and disclosure of
+│                        │       │                   uninitialized stack data to an attacker observing the
+│                        │       │                   outgoing network traffic.
+│                        │       │                   CWE: CWE-457 (Use of Uninitialized Variable)
+│                        │       │                   Description: The OpenSSL QUIC stack contains a feature in
+│                        │       │                   which, when using an
+│                        │       │                   already connected socket, it will auto-detect the peer
+│                        │       │                   address during the SSL
+│                        │       │                   handshake.  This feature uses the getpeername() function,
+│                        │       │                   passing a buffer of
+│                        │       │                   sufficient length to hold any supported address family,
+│                        │       │                   but passes a buffer
+│                        │       │                   length that is only sized such that larger addresses, such
+│                        │       │                    as IPv6, cannot be
+│                        │       │                   retrieved. The getpeername() function however, still
+│                        │       │                   returns the full address
+│                        │       │                   length, which is accepted as the valid input buffer
+│                        │       │                   length, leading to the
+│                        │       │                   address buffer containing uninitialized stack data instead
+│                        │       │                    of the actual peer
+│                        │       │                   address. The invalid peer address is then used as
+│                        │       │                   destination for the outgoing
+│                        │       │                   packets which leads to a connectivity breakage and a
+│                        │       │                   leakage of the
+│                        │       │                   uninitialized stack data to passive network observers.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not
+│                        │       │                   affected by this CVE as
+│                        │       │                   the affected protocol is not implemented in the FIPS
+│                        │       │                   module. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-457
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I
+│                        │       │                           │           :N/A:N 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-88822      
+│                        │       │                  https://github.com/openssl/openssl/commit/1a73dc590cbad62d6
+│                        │       │                  f0329ea4779eadaa8d8fd75                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b
+│                        │       │                  777640050b5257ed2a70e88                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/911eee8eb7550b95a
+│                        │       │                  206f1ad8cbdb986098982f3                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88822            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88822            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
+│                        ├ [105] ╭ VulnerabilityID : CVE-2026-88823 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88823 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:37380433052fe75b21a065fe8b3c7ddc4b7aa1ef892ca7b1a12
+│                        │       │                   18a0164f0d6ad 
+│                        │       ├ Title           : openssl: OpenSSL: Message authentication bypass via
+│                        │       │                   zero-length AAD update 
+│                        │       ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
+│                        │       │                   zero-length Additional
+│                        │       │                   Authenticated Data (AAD) update as a reset of all the AAD
+│                        │       │                   supplied so far,
+│                        │       │                   instead of leaving the AAD unchanged. An application that
+│                        │       │                   supplies its AAD in
+│                        │       │                   several fragments, one of which is empty, therefore
+│                        │       │                   produces or verifies
+│                        │       │                   messages whose authentication tag does not cover the AAD
+│                        │       │                   supplied before
+│                        │       │                   the empty fragment.
+│                        │       │                   
+│                        │       │                   Impact summary: Data an application intended to
+│                        │       │                   authenticate alongside a
+│                        │       │                   message is silently left unauthenticated. An attacker can
+│                        │       │                   forge the AAD of such
+│                        │       │                   a message.
+│                        │       │                   CWE: CWE-325: Missing Cryptographic Step
+│                        │       │                   Description: An application passing AAD in multiple chunks
+│                        │       │                    of which some have
+│                        │       │                   zero length will have the previous AAD chunks effectively
+│                        │       │                   unauthenticated. Also,
+│                        │       │                   on context re-initialisation, the AAD was not reset, which
+│                        │       │                    meant that any AAD
+│                        │       │                   accumulated from the previous context usage were also
+│                        │       │                   included in the AAD of the
+│                        │       │                   new message.
+│                        │       │                   The fix makes a zero-length AAD update a no-op and clears
+│                        │       │                   any accumulated AAD
+│                        │       │                   whenever the context is re-initialised with a key or a
+│                        │       │                   nonce.
+│                        │       │                   A re-initialisation that only changes parameters keeps the
+│                        │       │                    AAD.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules are not affected, as AES-GCM-SIV is not a
+│                        │       │                    FIPS approved
+│                        │       │                   algorithm and is implemented only in the default provider,
+│                        │       │                    outside the
+│                        │       │                   OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-325
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :L/A:N 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-88823      
+│                        │       │                  https://github.com/openssl/openssl/commit/159e1de0c448d7b9f
+│                        │       │                  09ad768c8e141def4aa1eb4                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe0
+│                        │       │                  0b32f8b5c74f73c5773c682                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/6747b1a278816dd7d
+│                        │       │                  b46438040a70b0b5e5e0a90                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88823            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88823            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
+│                        ├ [106] ╭ VulnerabilityID : CVE-2026-95691 
+│                        │       ├ PkgID           : libssl3t64@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : libssl3t64 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl3t64@3.5.5-1ubuntu3.7?arch=amd
+│                        │       │                  │       64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 5b50981856d59eff 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95691 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:ab99f745e3160be11572eb9eebd517c9a23f166667117502e38
+│                        │       │                   0e2cd16e1718d 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
+│                        │       │                   CRYPTO frame processing 
+│                        │       ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can
+│                        │       │                   release packet storage
+│                        │       │                   while the TLS record layer retains a direct pointer into
+│                        │       │                   that storage causing
+│                        │       │                   use after free.
+│                        │       │                   
+│                        │       │                   Impact summary: A malicious QUIC server can cause a
+│                        │       │                   heap-use-after-free read
+│                        │       │                   in the OpenSSL QUIC client. The server can also identify
+│                        │       │                   one allocator-adjacent
+│                        │       │                   byte through the client's protected Handshake response.
+│                        │       │                   CWE: CWE-416: Use After Free
+│                        │       │                   Description: During CRYPTO stream processing, a pointer
+│                        │       │                   into the first frame's
+│                        │       │                   memory on the stream is lent to the TLS handshake
+│                        │       │                   processing. The memory
+│                        │       │                   must remain stable until it is processed and released.
+│                        │       │                   However the processing
+│                        │       │                   of retransmitted CRYPTO frames could release the memory if
+│                        │       │                    the retransmitted
+│                        │       │                   frame fully overlapped the existing frame. This then
+│                        │       │                   causes use-after-free read
+│                        │       │                   when the TLS handshake processing continues.
+│                        │       │                   The use-after-free read can lead to a Denial-of-Service of
+│                        │       │                    the client
+│                        │       │                   application or a minor leak of information about the heap
+│                        │       │                   memory contents
+│                        │       │                   that might be overwritten with other data, subsequently
+│                        │       │                   allocated by
+│                        │       │                   the application, to the peer.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS module is not affected as the QUIC implementation
+│                        │       │                    is outside of
+│                        │       │                   the OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-416
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 5.4 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-95691      
+│                        │       │                  https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba
+│                        │       │                  336bb4a00be9ebabd84c2a1                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ec9d4de9d03989b29
+│                        │       │                  db5a3d7efdb4c285deaf386                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/f6244675833e097c2
+│                        │       │                  429a40d1b206d95385bd42f                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-95691            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-95691            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
+│                        ├ [107] ╭ VulnerabilityID : CVE-2024-56433 
 │                        │       ├ PkgID           : libsubid5@1:4.17.4-2ubuntu3 
 │                        │       ├ PkgName         : libsubid5 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsubid5@4.17.4-2ubuntu3?arch=amd64
@@ -7053,7 +9199,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                        │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                        ├ [80]  ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [108] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : libsystemd-shared@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libsystemd-shared 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd-shared@259.9-0ubuntu0.1?a
@@ -7174,7 +9320,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [81]  ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [109] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : libsystemd-shared@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libsystemd-shared 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd-shared@259.9-0ubuntu0.1?a
@@ -7223,7 +9369,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [82]  ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [110] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : libsystemd0@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libsystemd0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd0@259.9-0ubuntu0.1?arch=am
@@ -7344,7 +9490,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [83]  ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [111] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : libsystemd0@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libsystemd0 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd0@259.9-0ubuntu0.1?arch=am
@@ -7393,7 +9539,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [84]  ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [112] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : libudev1@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libudev1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libudev1@259.9-0ubuntu0.1?arch=amd64
@@ -7514,7 +9660,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [85]  ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [113] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : libudev1@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : libudev1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libudev1@259.9-0ubuntu0.1?arch=amd64
@@ -7563,7 +9709,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [86]  ╭ VulnerabilityID : CVE-2026-76642 
+│                        ├ [114] ╭ VulnerabilityID : CVE-2026-76642 
 │                        │       ├ PkgID           : libuuid1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libuuid1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.41.3-3ubuntu2.2?arch=amd6
@@ -7684,7 +9830,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                        │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                        ├ [87]  ╭ VulnerabilityID : CVE-2026-78408 
+│                        ├ [115] ╭ VulnerabilityID : CVE-2026-78408 
 │                        │       ├ PkgID           : libuuid1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libuuid1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.41.3-3ubuntu2.2?arch=amd6
@@ -7735,6 +9881,8 @@
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7840
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
+│                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
@@ -7798,8 +9946,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
-│                        ├ [88]  ╭ VulnerabilityID : CVE-2026-78410 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
+│                        ├ [116] ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : libuuid1@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : libuuid1 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.41.3-3ubuntu2.2?arch=amd6
@@ -7848,6 +9996,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -7910,8 +10060,115 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [89]  ╭ VulnerabilityID : CVE-2026-76642 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [117] ╭ VulnerabilityID : CVE-2026-137067 
+│                        │       ├ PkgID           : libxml2-16@2.15.2+dfsg-0.1ubuntu0.3 
+│                        │       ├ PkgName         : libxml2-16 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libxml2-16@2.15.2%2Bdfsg-0.1ubuntu0.
+│                        │       │                  │       3?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : c852071cb7ff679f 
+│                        │       ├ InstalledVersion: 2.15.2+dfsg-0.1ubuntu0.3 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-137067 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:7644c6d6f7ab8f8e3461e97ec99e511509e3266b3d4e0f46e7f
+│                        │       │                   517f31065048f 
+│                        │       ├ Title           : GNOME libxml2 2.9.10 through 2.15.4 contains a
+│                        │       │                   use-after-free vulnerab ... 
+│                        │       ├ Description     : GNOME libxml2 2.9.10 through 2.15.4 contains a
+│                        │       │                   use-after-free vulnerability in xmlValidatePopElement
+│                        │       │                   because xmlCtxtReset frees the DTD without popping stale
+│                        │       │                   validation states. Attackers supplying an XML document
+│                        │       │                   ending inside an element to an application reusing a
+│                        │       │                   DTD-validating xmlTextReader can trigger heap reads,
+│                        │       │                   causing crashes and limited heap disclosure via error
+│                        │       │                   messages. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-416
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/blob/v2.15.4/xmlre
+│                        │       │                  ader.c#L2201-L2238                                         
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/blob/v2.15.4/xmlre
+│                        │       │                  ader.c#L4714-L4830                                         
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/issues/1163       
+│                        │       │                                                                             
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/merge_requests/503
+│                        │       │                                                                             
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1163   
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-137067           
+│                        │       │                                                                             
+│                        │       │                  https://www.vulncheck.com/advisories/gnome-libxml2-2.9.10-t
+│                        │       │                  hrough-2.15.4-use-after-free-via-xmlvalidatepopelement     
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-25T20:18:41.467Z 
+│                        │       ╰ LastModifiedDate: 2026-11-27T17:17:47.777Z 
+│                        ├ [118] ╭ VulnerabilityID : CVE-2026-137068 
+│                        │       ├ PkgID           : libxml2-16@2.15.2+dfsg-0.1ubuntu0.3 
+│                        │       ├ PkgName         : libxml2-16 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libxml2-16@2.15.2%2Bdfsg-0.1ubuntu0.
+│                        │       │                  │       3?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : c852071cb7ff679f 
+│                        │       ├ InstalledVersion: 2.15.2+dfsg-0.1ubuntu0.3 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-137068 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:289278f0719e44fc5b8e2a472ab695efb4f3f6f08330a345b50
+│                        │       │                   acfc34baab536 
+│                        │       ├ Title           : libxml2 through 2.15.4 contains a heap use-after-free
+│                        │       │                   vulnerability th ... 
+│                        │       ├ Description     : libxml2 through 2.15.4 contains a heap use-after-free
+│                        │       │                   vulnerability that allows attackers to crash applications
+│                        │       │                   by triggering xmlFreeNode on a stale reader->faketext node
+│                        │       │                    after xmlTextReader reuse. Attackers can supply XML
+│                        │       │                   containing a namespace declaration to applications that
+│                        │       │                   read its value and reuse the reader, causing a freed
+│                        │       │                   document's dictionary read and process crash. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-416
+│                        │       │                  
+│                        │       ├ VendorSeverity   ─ ubuntu: 2 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/blob/v2.15.4/xmlre
+│                        │       │                  ader.c#L2801-L2840                                         
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/blob/v2.15.4/xmlre
+│                        │       │                  ader.c#L4714-L4830                                         
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/issues/1163       
+│                        │       │                                                                             
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/merge_requests/503
+│                        │       │                                                                             
+│                        │       │                  https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1163   
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-137068           
+│                        │       │                                                                             
+│                        │       │                  https://www.vulncheck.com/advisories/libxml2-through-2.15.4
+│                        │       │                  -use-after-free-in-xmlfreenode-via-reader-faketext         
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-25T20:18:41.63Z 
+│                        │       ╰ LastModifiedDate: 2026-11-30T20:17:50.043Z 
+│                        ├ [119] ╭ VulnerabilityID : CVE-2026-76642 
 │                        │       ├ PkgID           : login@1:4.16.0-2+really2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : login 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.41.3-3ubunt
@@ -8032,7 +10289,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                        │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                        ├ [90]  ╭ VulnerabilityID : CVE-2026-78408 
+│                        ├ [120] ╭ VulnerabilityID : CVE-2026-78408 
 │                        │       ├ PkgID           : login@1:4.16.0-2+really2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : login 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.41.3-3ubunt
@@ -8083,6 +10340,8 @@
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7840
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
+│                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
@@ -8146,8 +10405,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
-│                        ├ [91]  ╭ VulnerabilityID : CVE-2026-78410 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
+│                        ├ [121] ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : login@1:4.16.0-2+really2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : login 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.41.3-3ubunt
@@ -8196,6 +10455,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -8258,13 +10519,13 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [92]  ╭ VulnerabilityID : CVE-2024-56433 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [122] ╭ VulnerabilityID : CVE-2024-56433 
 │                        │       ├ PkgID           : login.defs@1:4.17.4-2ubuntu3 
 │                        │       ├ PkgName         : login.defs 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login.defs@4.17.4-2ubuntu3?arch=all&
 │                        │       │                  │       distro=ubuntu-26.04&epoch=1 
-│                        │       │                  ╰ UID : eaf648d5e4e975f7 
+│                        │       │                  ╰ UID : 9aa0ae2f936a7c51 
 │                        │       ├ InstalledVersion: 1:4.17.4-2ubuntu3 
 │                        │       ├ Status          : affected 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
@@ -8338,7 +10599,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                        │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                        ├ [93]  ╭ VulnerabilityID : CVE-2026-76642 
+│                        ├ [123] ╭ VulnerabilityID : CVE-2026-76642 
 │                        │       ├ PkgID           : mount@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : mount 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.41.3-3ubuntu2.2?arch=amd64&d
@@ -8459,7 +10720,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                        │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                        ├ [94]  ╭ VulnerabilityID : CVE-2026-78408 
+│                        ├ [124] ╭ VulnerabilityID : CVE-2026-78408 
 │                        │       ├ PkgID           : mount@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : mount 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.41.3-3ubuntu2.2?arch=amd64&d
@@ -8510,6 +10771,8 @@
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7840
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
+│                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
@@ -8573,8 +10836,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
-│                        ├ [95]  ╭ VulnerabilityID : CVE-2026-78410 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
+│                        ├ [125] ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : mount@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : mount 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.41.3-3ubuntu2.2?arch=amd64&d
@@ -8623,6 +10886,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -8685,8 +10950,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [96]  ╭ VulnerabilityID : CVE-2026-107493 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [126] ╭ VulnerabilityID : CVE-2026-107493 
 │                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
 │                        │       ├ PkgName         : openssl 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
@@ -8801,7 +11066,837 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                        │       ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                        ├ [97]  ╭ VulnerabilityID : CVE-2026-107493 
+│                        ├ [127] ╭ VulnerabilityID : CVE-2026-107494 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107494 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:5a923ac08112607d2935fd7c895161cbd9d8faf89fc615f3eea
+│                        │       │                   75c9a98c970dc 
+│                        │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC
+│                        │       │                   frame queueing 
+│                        │       ├ Description     : Issue summary: The QUIC stack queues a
+│                        │       │                   RETIRE_CONNECTION_ID frame also for
+│                        │       │                   retransmitted NEW_CONNECTION_ID frames. This allows a
+│                        │       │                   remote malicious
+│                        │       │                   QUIC stack to queue an unlimited number of
+│                        │       │                   RETIRE_CONNECTION_ID frames.
+│                        │       │                   
+│                        │       │                   Impact summary: A malicious remote QUIC peer can trigger
+│                        │       │                   an out-of-memory
+│                        │       │                   condition causing a Denial of Service.
+│                        │       │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                        │       │                   Throttling
+│                        │       │                   Description: The earlier fix for CVE-2026-84784 was not
+│                        │       │                   complete. It
+│                        │       │                   failed to ignore retransmissions of the NEW_CONNECTION_ID
+│                        │       │                   frame. The QUIC
+│                        │       │                   implementation created and inserted a RETIRE_CONNECTION_ID
+│                        │       │                    frame for every
+│                        │       │                   retransmitted NEW_CONNECTION_ID frame it received and
+│                        │       │                   there was no limit
+│                        │       │                   on how many RETIRE_CONNECTION_ID frames were queued.
+│                        │       │                   This issue allows a malicious remote QUIC stack to trigger
+│                        │       │                    an unbounded
+│                        │       │                   allocation of memory and eventually an out-of-memory (OOM)
+│                        │       │                    condition.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS module is not affected as the QUIC implementation
+│                        │       │                    is outside the
+│                        │       │                   OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-770
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 3 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 7.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-107494     
+│                        │       │                  https://github.com/openssl/openssl/commit/734c6cd7444bdbf58
+│                        │       │                  9bfec917e47598c1b21ddd3                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/c94e74a0d6273109a
+│                        │       │                  c86ad98ce42354c60499d1d                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/dec00b87a89e8f81c
+│                        │       │                  ef0e50cbbecdfad4d377849                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33544              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107494           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107494           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
+│                        ├ [128] ╭ VulnerabilityID : CVE-2026-107496 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107496 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:3f85e604afd1d9c72bce6c47cb9bc8d5b34e538107330eca4dd
+│                        │       │                   8d5a233b6568c 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via crafted EC
+│                        │       │                   certificate in CMS encryption 
+│                        │       ├ Description     : Issue summary: Encrypting a CMS message to an EC
+│                        │       │                   certificate whose group order
+│                        │       │                   is 1 may cause CMS_encrypt() or CMS_encrypt_ex() to loop
+│                        │       │                   indefinitely.
+│                        │       │                   
+│                        │       │                   Impact summary: An attacker able to supply the recipient
+│                        │       │                   certificate to an
+│                        │       │                   application performing CMS encryption can cause that
+│                        │       │                   application to loop
+│                        │       │                   indefinitely, consuming CPU and resulting in Denial of
+│                        │       │                   Service.
+│                        │       │                   CWE: CWE-835: Loop with Unreachable Exit Condition
+│                        │       │                   ('Infinite Loop')
+│                        │       │                   Description: CMS_encrypt() and CMS_encrypt_ex() encrypt a
+│                        │       │                   message to one or
+│                        │       │                   more recipient certificates and, for an EC recipient,
+│                        │       │                   generate an ephemeral
+│                        │       │                   key in the recipient's group. If the certificate declares
+│                        │       │                   a group order of 1,
+│                        │       │                   random scalar generation can only produce zero. The key
+│                        │       │                   generation routine
+│                        │       │                   then retries without limit while waiting for a nonzero
+│                        │       │                   private scalar, so the
+│                        │       │                   call never returns.
+│                        │       │                   The OpenSSL TLS and QUIC implementations do not use this
+│                        │       │                   path. An application
+│                        │       │                   is exposed only if it calls CMS_encrypt() or
+│                        │       │                   CMS_encrypt_ex() with a recipient
+│                        │       │                   certificate whose EC parameters are attacker-controlled.
+│                        │       │                   Certificates with
+│                        │       │                   normal EC group orders do not trigger the loop.
+│                        │       │                   OpenSSL 4.0 and later reject unknown explicit EC groups in
+│                        │       │                    default builds.
+│                        │       │                   These versions are affected only when configured with the
+│                        │       │                   enable-ec_explicit_curves option.
+│                        │       │                   The result is a hang that consumes a CPU core until the
+│                        │       │                   process is
+│                        │       │                   interrupted, a Denial of Service. The severity is Low
+│                        │       │                   because the attacker
+│                        │       │                   must supply the recipient certificate and the application
+│                        │       │                   must choose to
+│                        │       │                   encrypt to it; ordinary CMS encryption to trusted
+│                        │       │                   recipients is unaffected.
+│                        │       │                   The fix makes EC key generation fail when the group has no
+│                        │       │                    valid nonzero
+│                        │       │                   private scalar, instead of retrying indefinitely.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules in 4.1, 4.0, 3.5 and 3.0 are not
+│                        │       │                   affected. The FIPS provider
+│                        │       │                   does not support arbitrary explicit EC domain parameters,
+│                        │       │                   so an order-1 group
+│                        │       │                   is rejected during key import before the vulnerable key
+│                        │       │                   generation path is
+│                        │       │                   reached. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-835
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-107496     
+│                        │       │                  https://github.com/openssl/openssl/commit/36e15b618decdff1b
+│                        │       │                  116eead6747718e6e729ad2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a0051cfe699bf5a04
+│                        │       │                  7bc1c4faef65f80f7987366                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a8531368ddb1f86d2
+│                        │       │                  a2782a8b693926bb67b59e7                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107496           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107496           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
+│                        ├ [129] ╭ VulnerabilityID : CVE-2026-121482 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121482 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:855cc9409a3227e42adaa67678e699bbe4f09bdbeab4a886716
+│                        │       │                   1ddf95710b1d2 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
+│                        │       │                   PKCS#7 SignedData message 
+│                        │       ├ Description     : Issue summary: Verifying a maliciously crafted CMS or
+│                        │       │                   PKCS#7 SignedData
+│                        │       │                   message with CRL checking enabled may consume excessive
+│                        │       │                   CPU time, growing with
+│                        │       │                   the square of the message size.
+│                        │       │                   
+│                        │       │                   Impact summary: An attacker who can submit a CMS or PKCS#7
+│                        │       │                    SignedData message
+│                        │       │                   to an application that verifies it with CRL checking
+│                        │       │                   enabled can occupy a CPU
+│                        │       │                   core for seconds to minutes, causing Denial of Service.
+│                        │       │                   Applications that
+│                        │       │                   leave CRL checking disabled are not affected.
+│                        │       │                   CWE: CWE-407: Inefficient Algorithmic Complexity
+│                        │       │                   Description: With CRL checking enabled, OpenSSL compares
+│                        │       │                   each CRL distribution
+│                        │       │                   point of a certificate against the issuing distribution
+│                        │       │                   point of every
+│                        │       │                   candidate CRL. For a nameRelativeToCRLIssuer distribution
+│                        │       │                   point, the full name
+│                        │       │                   is the CRL issuer name with the relative name appended.
+│                        │       │                   Since the change that
+│                        │       │                   deferred this computation, crl_crldp_check() rebuilds that
+│                        │       │                    full name for each
+│                        │       │                   candidate CRL and frees it again.
+│                        │       │                   CMS_verify() and PKCS7_verify() take both the distribution
+│                        │       │                    points and the
+│                        │       │                   candidate CRLs from the message, and this scoring runs
+│                        │       │                   before any signature is
+│                        │       │                   checked. An application is exposed only if it sets
+│                        │       │                   X509_V_FLAG_CRL_CHECK on
+│                        │       │                   the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL
+│                        │       │                   checking is off by
+│                        │       │                   default. In TLS the CRLs come from the local store, so a
+│                        │       │                   peer controls only
+│                        │       │                   the distribution point count.
+│                        │       │                   The cost grows with the product of the distribution point
+│                        │       │                   count, the CRL count
+│                        │       │                   and the issuer name length, all chosen by the message
+│                        │       │                   author; a few hundred
+│                        │       │                   kilobytes can occupy a CPU core for tens of seconds.
+│                        │       │                   Verification still fails
+│                        │       │                   as it should, with no crash, no incorrect result and no
+│                        │       │                   memory growth.
+│                        │       │                   Requiring CRL checking is what limits the severity.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-407
+│                        │       │                  CWE-400
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 5.3 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-121482     
+│                        │       │                  https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437
+│                        │       │                  fb75545f33e4fc56e9d41f6                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/468c287cf451a834b
+│                        │       │                  370b69ab321b8ffdfac23aa                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/c37874e29c43e86f5
+│                        │       │                  ed94d02275f1c31cf68afb3                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33546              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121482           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121482           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
+│                        ├ [130] ╭ VulnerabilityID : CVE-2026-124709 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:ec98e08088b3e4ceb7ab4d0f2e28e32b6013e97a7b3582d63f6
+│                        │       │                   66614cc8efd57 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via memory leak in
+│                        │       │                   QUIC stream handling 
+│                        │       ├ Description     : Issue summary: A QUIC server that rejects a stream opened
+│                        │       │                   by the peer may
+│                        │       │                   retain that stream's state for the lifetime of the
+│                        │       │                   connection if the peer
+│                        │       │                   resets the stream before the rejection is signalled, even
+│                        │       │                   though the peer's
+│                        │       │                   stream credit is returned.
+│                        │       │                   
+│                        │       │                   Impact summary: A remote client that completes a QUIC
+│                        │       │                   handshake can repeatedly
+│                        │       │                   open and reset streams, causing server memory to grow
+│                        │       │                   without bound until the
+│                        │       │                   process runs out of memory and every connection on it is
+│                        │       │                   lost. This is a
+│                        │       │                   Denial of Service.
+│                        │       │                   CWE: CWE-401: Missing Release of Memory after Effective
+│                        │       │                   Lifetime
+│                        │       │                   Description: QUIC servers track each stream the peer
+│                        │       │                   opens. When the incoming
+│                        │       │                   stream policy rejects a stream, OpenSSL schedules a
+│                        │       │                   STOP_SENDING frame, marks
+│                        │       │                   the stream deleted and returns the peer's stream credit. A
+│                        │       │                    deleted stream is
+│                        │       │                   collected only once its receive part is fully drained,
+│                        │       │                   which for a rejected
+│                        │       │                   stream means the STOP_SENDING has been acknowledged. If
+│                        │       │                   the peer sends
+│                        │       │                   RESET_STREAM first, the reset cancels the pending
+│                        │       │                   STOP_SENDING, so it is never
+│                        │       │                   sent or acknowledged and the stream is never collected.
+│                        │       │                   The default configuration reaches this path. Once a
+│                        │       │                   connection has a default
+│                        │       │                   stream, meaning the application has read from or written
+│                        │       │                   to the connection as
+│                        │       │                   the tutorial server does, the effective incoming stream
+│                        │       │                   policy rejects streams
+│                        │       │                   the application does not accept. Applications that set the
+│                        │       │                    REJECT policy
+│                        │       │                   explicitly are affected too.
+│                        │       │                   Each retained stream costs about 300 bytes, and the peer's
+│                        │       │                    stream credit
+│                        │       │                   window paces how quickly they accumulate. A client that
+│                        │       │                   keeps the connection
+│                        │       │                   open and keeps opening and resetting streams grows server
+│                        │       │                   memory without
+│                        │       │                   bound. The severity is Low because growth is slow, needs a
+│                        │       │                    long-lived
+│                        │       │                   connection, and causes no memory corruption or
+│                        │       │                   disclosure.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-401
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 3 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 7.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-124709     
+│                        │       │                  https://github.com/openssl/openssl/commit/22291a6af12f158fb
+│                        │       │                  b13bfbd572a33dbdbf290d2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ead311df1037e7994
+│                        │       │                  a6d86c7e862d71ad59c52c7                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/f3acb0a3328046741
+│                        │       │                  479482c51cec815839e1b05                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124709           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261117.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124709           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
+│                        ├ [131] ╭ VulnerabilityID : CVE-2026-35190 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-35190 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:0ad270deedba69fe13c97cb999d6001b80eeee377181039bd26
+│                        │       │                   88f93bfc68614 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via out-of-bounds read
+│                        │       │                    during TLS key-share processing 
+│                        │       ├ Description     : Issue summary: A server configured with the Suite B
+│                        │       │                   certificate flag through
+│                        │       │                   SSL_CTX_set_cert_flags() and with TLS 1.3 enabled may read
+│                        │       │                    past the end of a
+│                        │       │                   fixed group list when it processes a ClientHello whose
+│                        │       │                   supported_groups and
+│                        │       │                   key_share contain no Suite B group.
+│                        │       │                   
+│                        │       │                   Impact summary: A remote client can send a ClientHello
+│                        │       │                   that makes the server
+│                        │       │                   read past the end of a static array. The values read are
+│                        │       │                   never returned to the
+│                        │       │                   client, so no memory is disclosed; on builds with
+│                        │       │                   sanitizers or hardened
+│                        │       │                   allocators the read may crash the process, causing Denial
+│                        │       │                   of Service.
+│                        │       │                   CWE: CWE-125: Out-of-bounds Read
+│                        │       │                   Description: When the Suite B certificate flag is set,
+│                        │       │                   OpenSSL restricts the
+│                        │       │                   accepted groups to P-256 and P-384 by substituting a fixed
+│                        │       │                    two-element list
+│                        │       │                   for the configured group list. The tuple machinery used
+│                        │       │                   for key-share
+│                        │       │                   selection was not updated for this substitution:
+│                        │       │                   tls1_get_group_tuples() still
+│                        │       │                   returns the configured tuples, which by default describe
+│                        │       │                   eight groups. The
+│                        │       │                   server-side walk in tls_parse_ctos_key_share() then
+│                        │       │                   advances through the
+│                        │       │                   two-element list using those tuple counts without checking
+│                        │       │                    the cumulative
+│                        │       │                   offset against the number of groups present.
+│                        │       │                   Only applications that call SSL_CTX_set_cert_flags() with
+│                        │       │                   SSL_CERT_FLAG_SUITEB_128_LOS and leave TLS 1.3 enabled are
+│                        │       │                    affected. The
+│                        │       │                   openssl s_server -suiteB_128 option sets an X.509
+│                        │       │                   verification parameter
+│                        │       │                   instead, so the stock command line server is not
+│                        │       │                   vulnerable. Default
+│                        │       │                   configurations do not reach this code.
+│                        │       │                   A client that offers only groups outside the Suite B set,
+│                        │       │                   such as X25519,
+│                        │       │                   forces every tuple to be walked and the read to run past
+│                        │       │                   the array. The bytes
+│                        │       │                   read are compared against client group IDs and never sent
+│                        │       │                   back, so no memory
+│                        │       │                   is disclosed. On builds with address sanitizers or
+│                        │       │                   hardened allocators the
+│                        │       │                   read can abort the process; in ordinary release builds it
+│                        │       │                   reads a few bytes of
+│                        │       │                   adjacent constant data.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-125
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-35190      
+│                        │       │                  https://github.com/openssl/openssl/commit/9491b0d9cc7950af1
+│                        │       │                  f3dc89499bd5433b9cd4f43                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/9a812981b927c5714
+│                        │       │                  b7c2e5d138618105cea2152                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ade64619df04056b3
+│                        │       │                  e5fd1c1befe9425a7c80eb6                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-35190            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261117.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-35190            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T09:17:27.56Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T22:17:21.473Z 
+│                        ├ [132] ╭ VulnerabilityID : CVE-2026-84786 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84786 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:9412d3c3592beee8e0898da2d1ccc3cce1e9d5ca393c72c2c99
+│                        │       │                   9436d31d07251 
+│                        │       ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
+│                        │       │                   dereference during DANE TLSA record processing 
+│                        │       ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
+│                        │       │                   dereferencing a NULL
+│                        │       │                   pointer when processing an unusual combination of
+│                        │       │                   certificate and TLSA
+│                        │       │                   records.
+│                        │       │                   
+│                        │       │                   Impact summary: The impact is limited to a client crash
+│                        │       │                   (potential Denial
+│                        │       │                   of Service).
+│                        │       │                   CWE: CWE-476: NULL Pointer Dereference
+│                        │       │                   Description: A DANE-enabled TLS client that supports TLSA
+│                        │       │                   records with at
+│                        │       │                   least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside
+│                        │       │                    the DANE-TA(2)
+│                        │       │                   usage may crash by dereferencing a NULL pointer if the
+│                        │       │                   server claims a trusted
+│                        │       │                   CA's certificate to be its end-entity certificate and has
+│                        │       │                   an unusual mix of
+│                        │       │                   associated TLSA records.
+│                        │       │                   DANE SMTP clients should not be affected since only the
+│                        │       │                   DANE-TA(2) and DANE-EE(3) TLSA record usages are specified
+│                        │       │                    applicable
+│                        │       │                   in SMTP.  For example, the Postfix MTA is not affected,
+│                        │       │                   while the Exim
+│                        │       │                   MTA does not at present use OpenSSL's DANE
+│                        │       │                   implementation.
+│                        │       │                   Use of DANE in validation of RFC7250 raw public keys
+│                        │       │                   (RPKs) is also
+│                        │       │                   unaffected, as these only use DANE-EE(3) TLSA records.
+│                        │       │                   Only applications that support combining the DANE PKI with
+│                        │       │                    a traditional PKI
+│                        │       │                   are potentially affected.  A DANE-enabled browser or
+│                        │       │                   similar, that uses
+│                        │       │                   OpenSSL's DANE API could be affected.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The DANE API is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-476
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-84786      
+│                        │       │                  https://github.com/openssl/openssl/commit/1ad851363d5b8588b
+│                        │       │                  0d40edcc045fd633e93f0c2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a7e57082ccb27330a
+│                        │       │                  42f5f116a4e125b13bdcfef                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/fecc9ee387f3be48a
+│                        │       │                  fdaced3aeef243dc1566aab                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33634              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-84786            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-84786            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
+│                        ├ [133] ╭ VulnerabilityID : CVE-2026-88822 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:405f5a1e3bf3874622b97b8c8274d26b0c67b8ec5d0ea131d30
+│                        │       │                   8e845fac1c66a 
+│                        │       ├ Title           : openssl: openssl: Information disclosure via uninitialized
+│                        │       │                    memory in QUIC peer detection 
+│                        │       ├ Description     : Issue summary: QUIC, when performing automated peer
+│                        │       │                   detection, may allow
+│                        │       │                   uninitialized stack data to leak into the received address
+│                        │       │                    which is then used
+│                        │       │                   as the destination for outgoing packets.
+│                        │       │                   
+│                        │       │                   Impact summary: Applications using QUIC's automated peer
+│                        │       │                   detection mechanism
+│                        │       │                   may receive an invalid address, leading to connection loss
+│                        │       │                    and disclosure of
+│                        │       │                   uninitialized stack data to an attacker observing the
+│                        │       │                   outgoing network traffic.
+│                        │       │                   CWE: CWE-457 (Use of Uninitialized Variable)
+│                        │       │                   Description: The OpenSSL QUIC stack contains a feature in
+│                        │       │                   which, when using an
+│                        │       │                   already connected socket, it will auto-detect the peer
+│                        │       │                   address during the SSL
+│                        │       │                   handshake.  This feature uses the getpeername() function,
+│                        │       │                   passing a buffer of
+│                        │       │                   sufficient length to hold any supported address family,
+│                        │       │                   but passes a buffer
+│                        │       │                   length that is only sized such that larger addresses, such
+│                        │       │                    as IPv6, cannot be
+│                        │       │                   retrieved. The getpeername() function however, still
+│                        │       │                   returns the full address
+│                        │       │                   length, which is accepted as the valid input buffer
+│                        │       │                   length, leading to the
+│                        │       │                   address buffer containing uninitialized stack data instead
+│                        │       │                    of the actual peer
+│                        │       │                   address. The invalid peer address is then used as
+│                        │       │                   destination for the outgoing
+│                        │       │                   packets which leads to a connectivity breakage and a
+│                        │       │                   leakage of the
+│                        │       │                   uninitialized stack data to passive network observers.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not
+│                        │       │                   affected by this CVE as
+│                        │       │                   the affected protocol is not implemented in the FIPS
+│                        │       │                   module. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-457
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I
+│                        │       │                           │           :N/A:N 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-88822      
+│                        │       │                  https://github.com/openssl/openssl/commit/1a73dc590cbad62d6
+│                        │       │                  f0329ea4779eadaa8d8fd75                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b
+│                        │       │                  777640050b5257ed2a70e88                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/911eee8eb7550b95a
+│                        │       │                  206f1ad8cbdb986098982f3                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88822            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88822            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
+│                        ├ [134] ╭ VulnerabilityID : CVE-2026-88823 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88823 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:07b022d2f8669577c9e67770f71015d975b4ba85b4fdc1e6afa
+│                        │       │                   b63b613ff20b9 
+│                        │       ├ Title           : openssl: OpenSSL: Message authentication bypass via
+│                        │       │                   zero-length AAD update 
+│                        │       ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
+│                        │       │                   zero-length Additional
+│                        │       │                   Authenticated Data (AAD) update as a reset of all the AAD
+│                        │       │                   supplied so far,
+│                        │       │                   instead of leaving the AAD unchanged. An application that
+│                        │       │                   supplies its AAD in
+│                        │       │                   several fragments, one of which is empty, therefore
+│                        │       │                   produces or verifies
+│                        │       │                   messages whose authentication tag does not cover the AAD
+│                        │       │                   supplied before
+│                        │       │                   the empty fragment.
+│                        │       │                   
+│                        │       │                   Impact summary: Data an application intended to
+│                        │       │                   authenticate alongside a
+│                        │       │                   message is silently left unauthenticated. An attacker can
+│                        │       │                   forge the AAD of such
+│                        │       │                   a message.
+│                        │       │                   CWE: CWE-325: Missing Cryptographic Step
+│                        │       │                   Description: An application passing AAD in multiple chunks
+│                        │       │                    of which some have
+│                        │       │                   zero length will have the previous AAD chunks effectively
+│                        │       │                   unauthenticated. Also,
+│                        │       │                   on context re-initialisation, the AAD was not reset, which
+│                        │       │                    meant that any AAD
+│                        │       │                   accumulated from the previous context usage were also
+│                        │       │                   included in the AAD of the
+│                        │       │                   new message.
+│                        │       │                   The fix makes a zero-length AAD update a no-op and clears
+│                        │       │                   any accumulated AAD
+│                        │       │                   whenever the context is re-initialised with a key or a
+│                        │       │                   nonce.
+│                        │       │                   A re-initialisation that only changes parameters keeps the
+│                        │       │                    AAD.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules are not affected, as AES-GCM-SIV is not a
+│                        │       │                    FIPS approved
+│                        │       │                   algorithm and is implemented only in the default provider,
+│                        │       │                    outside the
+│                        │       │                   OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-325
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :L/A:N 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-88823      
+│                        │       │                  https://github.com/openssl/openssl/commit/159e1de0c448d7b9f
+│                        │       │                  09ad768c8e141def4aa1eb4                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe0
+│                        │       │                  0b32f8b5c74f73c5773c682                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/6747b1a278816dd7d
+│                        │       │                  b46438040a70b0b5e5e0a90                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88823            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88823            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
+│                        ├ [135] ╭ VulnerabilityID : CVE-2026-95691 
+│                        │       ├ PkgID           : openssl@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@3.5.5-1ubuntu3.7?arch=amd64&
+│                        │       │                  │       distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 20cfd1f93bf757a9 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95691 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:8f30ad0f42524d88b15c921421b5a1fd3143b59d29094634648
+│                        │       │                   f82b33d46a7e5 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
+│                        │       │                   CRYPTO frame processing 
+│                        │       ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can
+│                        │       │                   release packet storage
+│                        │       │                   while the TLS record layer retains a direct pointer into
+│                        │       │                   that storage causing
+│                        │       │                   use after free.
+│                        │       │                   
+│                        │       │                   Impact summary: A malicious QUIC server can cause a
+│                        │       │                   heap-use-after-free read
+│                        │       │                   in the OpenSSL QUIC client. The server can also identify
+│                        │       │                   one allocator-adjacent
+│                        │       │                   byte through the client's protected Handshake response.
+│                        │       │                   CWE: CWE-416: Use After Free
+│                        │       │                   Description: During CRYPTO stream processing, a pointer
+│                        │       │                   into the first frame's
+│                        │       │                   memory on the stream is lent to the TLS handshake
+│                        │       │                   processing. The memory
+│                        │       │                   must remain stable until it is processed and released.
+│                        │       │                   However the processing
+│                        │       │                   of retransmitted CRYPTO frames could release the memory if
+│                        │       │                    the retransmitted
+│                        │       │                   frame fully overlapped the existing frame. This then
+│                        │       │                   causes use-after-free read
+│                        │       │                   when the TLS handshake processing continues.
+│                        │       │                   The use-after-free read can lead to a Denial-of-Service of
+│                        │       │                    the client
+│                        │       │                   application or a minor leak of information about the heap
+│                        │       │                   memory contents
+│                        │       │                   that might be overwritten with other data, subsequently
+│                        │       │                   allocated by
+│                        │       │                   the application, to the peer.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS module is not affected as the QUIC implementation
+│                        │       │                    is outside of
+│                        │       │                   the OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-416
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 5.4 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-95691      
+│                        │       │                  https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba
+│                        │       │                  336bb4a00be9ebabd84c2a1                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ec9d4de9d03989b29
+│                        │       │                  db5a3d7efdb4c285deaf386                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/f6244675833e097c2
+│                        │       │                  429a40d1b206d95385bd42f                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-95691            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-95691            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
+│                        ├ [136] ╭ VulnerabilityID : CVE-2026-107493 
 │                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
 │                        │       ├ PkgName         : openssl-provider-legacy 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
@@ -8916,12 +12011,842 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                        │       ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                        ├ [98]  ╭ VulnerabilityID : CVE-2024-56433 
+│                        ├ [137] ╭ VulnerabilityID : CVE-2026-107494 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107494 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:6b4b55e9e758d3842ab43c3c7a29bebef3a7e2927a01f86b696
+│                        │       │                   0148b8935e235 
+│                        │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC
+│                        │       │                   frame queueing 
+│                        │       ├ Description     : Issue summary: The QUIC stack queues a
+│                        │       │                   RETIRE_CONNECTION_ID frame also for
+│                        │       │                   retransmitted NEW_CONNECTION_ID frames. This allows a
+│                        │       │                   remote malicious
+│                        │       │                   QUIC stack to queue an unlimited number of
+│                        │       │                   RETIRE_CONNECTION_ID frames.
+│                        │       │                   
+│                        │       │                   Impact summary: A malicious remote QUIC peer can trigger
+│                        │       │                   an out-of-memory
+│                        │       │                   condition causing a Denial of Service.
+│                        │       │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                        │       │                   Throttling
+│                        │       │                   Description: The earlier fix for CVE-2026-84784 was not
+│                        │       │                   complete. It
+│                        │       │                   failed to ignore retransmissions of the NEW_CONNECTION_ID
+│                        │       │                   frame. The QUIC
+│                        │       │                   implementation created and inserted a RETIRE_CONNECTION_ID
+│                        │       │                    frame for every
+│                        │       │                   retransmitted NEW_CONNECTION_ID frame it received and
+│                        │       │                   there was no limit
+│                        │       │                   on how many RETIRE_CONNECTION_ID frames were queued.
+│                        │       │                   This issue allows a malicious remote QUIC stack to trigger
+│                        │       │                    an unbounded
+│                        │       │                   allocation of memory and eventually an out-of-memory (OOM)
+│                        │       │                    condition.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS module is not affected as the QUIC implementation
+│                        │       │                    is outside the
+│                        │       │                   OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-770
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 3 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 7.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-107494     
+│                        │       │                  https://github.com/openssl/openssl/commit/734c6cd7444bdbf58
+│                        │       │                  9bfec917e47598c1b21ddd3                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/c94e74a0d6273109a
+│                        │       │                  c86ad98ce42354c60499d1d                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/dec00b87a89e8f81c
+│                        │       │                  ef0e50cbbecdfad4d377849                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33544              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107494           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107494           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
+│                        ├ [138] ╭ VulnerabilityID : CVE-2026-107496 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107496 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:a63bb0fe45f4d3a9ab33dd5c1e5b5bc9f2c4f51351282aa8d50
+│                        │       │                   ee846d580bea8 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via crafted EC
+│                        │       │                   certificate in CMS encryption 
+│                        │       ├ Description     : Issue summary: Encrypting a CMS message to an EC
+│                        │       │                   certificate whose group order
+│                        │       │                   is 1 may cause CMS_encrypt() or CMS_encrypt_ex() to loop
+│                        │       │                   indefinitely.
+│                        │       │                   
+│                        │       │                   Impact summary: An attacker able to supply the recipient
+│                        │       │                   certificate to an
+│                        │       │                   application performing CMS encryption can cause that
+│                        │       │                   application to loop
+│                        │       │                   indefinitely, consuming CPU and resulting in Denial of
+│                        │       │                   Service.
+│                        │       │                   CWE: CWE-835: Loop with Unreachable Exit Condition
+│                        │       │                   ('Infinite Loop')
+│                        │       │                   Description: CMS_encrypt() and CMS_encrypt_ex() encrypt a
+│                        │       │                   message to one or
+│                        │       │                   more recipient certificates and, for an EC recipient,
+│                        │       │                   generate an ephemeral
+│                        │       │                   key in the recipient's group. If the certificate declares
+│                        │       │                   a group order of 1,
+│                        │       │                   random scalar generation can only produce zero. The key
+│                        │       │                   generation routine
+│                        │       │                   then retries without limit while waiting for a nonzero
+│                        │       │                   private scalar, so the
+│                        │       │                   call never returns.
+│                        │       │                   The OpenSSL TLS and QUIC implementations do not use this
+│                        │       │                   path. An application
+│                        │       │                   is exposed only if it calls CMS_encrypt() or
+│                        │       │                   CMS_encrypt_ex() with a recipient
+│                        │       │                   certificate whose EC parameters are attacker-controlled.
+│                        │       │                   Certificates with
+│                        │       │                   normal EC group orders do not trigger the loop.
+│                        │       │                   OpenSSL 4.0 and later reject unknown explicit EC groups in
+│                        │       │                    default builds.
+│                        │       │                   These versions are affected only when configured with the
+│                        │       │                   enable-ec_explicit_curves option.
+│                        │       │                   The result is a hang that consumes a CPU core until the
+│                        │       │                   process is
+│                        │       │                   interrupted, a Denial of Service. The severity is Low
+│                        │       │                   because the attacker
+│                        │       │                   must supply the recipient certificate and the application
+│                        │       │                   must choose to
+│                        │       │                   encrypt to it; ordinary CMS encryption to trusted
+│                        │       │                   recipients is unaffected.
+│                        │       │                   The fix makes EC key generation fail when the group has no
+│                        │       │                    valid nonzero
+│                        │       │                   private scalar, instead of retrying indefinitely.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules in 4.1, 4.0, 3.5 and 3.0 are not
+│                        │       │                   affected. The FIPS provider
+│                        │       │                   does not support arbitrary explicit EC domain parameters,
+│                        │       │                   so an order-1 group
+│                        │       │                   is rejected during key import before the vulnerable key
+│                        │       │                   generation path is
+│                        │       │                   reached. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-835
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-107496     
+│                        │       │                  https://github.com/openssl/openssl/commit/36e15b618decdff1b
+│                        │       │                  116eead6747718e6e729ad2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a0051cfe699bf5a04
+│                        │       │                  7bc1c4faef65f80f7987366                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a8531368ddb1f86d2
+│                        │       │                  a2782a8b693926bb67b59e7                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107496           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107496           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
+│                        ├ [139] ╭ VulnerabilityID : CVE-2026-121482 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121482 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:c4589865d624a7454d556fc9614e27f3453baa1ea4eedd99aeb
+│                        │       │                   f15302b06a786 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
+│                        │       │                   PKCS#7 SignedData message 
+│                        │       ├ Description     : Issue summary: Verifying a maliciously crafted CMS or
+│                        │       │                   PKCS#7 SignedData
+│                        │       │                   message with CRL checking enabled may consume excessive
+│                        │       │                   CPU time, growing with
+│                        │       │                   the square of the message size.
+│                        │       │                   
+│                        │       │                   Impact summary: An attacker who can submit a CMS or PKCS#7
+│                        │       │                    SignedData message
+│                        │       │                   to an application that verifies it with CRL checking
+│                        │       │                   enabled can occupy a CPU
+│                        │       │                   core for seconds to minutes, causing Denial of Service.
+│                        │       │                   Applications that
+│                        │       │                   leave CRL checking disabled are not affected.
+│                        │       │                   CWE: CWE-407: Inefficient Algorithmic Complexity
+│                        │       │                   Description: With CRL checking enabled, OpenSSL compares
+│                        │       │                   each CRL distribution
+│                        │       │                   point of a certificate against the issuing distribution
+│                        │       │                   point of every
+│                        │       │                   candidate CRL. For a nameRelativeToCRLIssuer distribution
+│                        │       │                   point, the full name
+│                        │       │                   is the CRL issuer name with the relative name appended.
+│                        │       │                   Since the change that
+│                        │       │                   deferred this computation, crl_crldp_check() rebuilds that
+│                        │       │                    full name for each
+│                        │       │                   candidate CRL and frees it again.
+│                        │       │                   CMS_verify() and PKCS7_verify() take both the distribution
+│                        │       │                    points and the
+│                        │       │                   candidate CRLs from the message, and this scoring runs
+│                        │       │                   before any signature is
+│                        │       │                   checked. An application is exposed only if it sets
+│                        │       │                   X509_V_FLAG_CRL_CHECK on
+│                        │       │                   the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL
+│                        │       │                   checking is off by
+│                        │       │                   default. In TLS the CRLs come from the local store, so a
+│                        │       │                   peer controls only
+│                        │       │                   the distribution point count.
+│                        │       │                   The cost grows with the product of the distribution point
+│                        │       │                   count, the CRL count
+│                        │       │                   and the issuer name length, all chosen by the message
+│                        │       │                   author; a few hundred
+│                        │       │                   kilobytes can occupy a CPU core for tens of seconds.
+│                        │       │                   Verification still fails
+│                        │       │                   as it should, with no crash, no incorrect result and no
+│                        │       │                   memory growth.
+│                        │       │                   Requiring CRL checking is what limits the severity.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-407
+│                        │       │                  CWE-400
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 5.3 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-121482     
+│                        │       │                  https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437
+│                        │       │                  fb75545f33e4fc56e9d41f6                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/468c287cf451a834b
+│                        │       │                  370b69ab321b8ffdfac23aa                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/c37874e29c43e86f5
+│                        │       │                  ed94d02275f1c31cf68afb3                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33546              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121482           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121482           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
+│                        ├ [140] ╭ VulnerabilityID : CVE-2026-124709 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:d5bb63e33feb4a6b5b570db0969f21ffe213ca3c8b7a9742c5e
+│                        │       │                   5b6e6e1c60e84 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via memory leak in
+│                        │       │                   QUIC stream handling 
+│                        │       ├ Description     : Issue summary: A QUIC server that rejects a stream opened
+│                        │       │                   by the peer may
+│                        │       │                   retain that stream's state for the lifetime of the
+│                        │       │                   connection if the peer
+│                        │       │                   resets the stream before the rejection is signalled, even
+│                        │       │                   though the peer's
+│                        │       │                   stream credit is returned.
+│                        │       │                   
+│                        │       │                   Impact summary: A remote client that completes a QUIC
+│                        │       │                   handshake can repeatedly
+│                        │       │                   open and reset streams, causing server memory to grow
+│                        │       │                   without bound until the
+│                        │       │                   process runs out of memory and every connection on it is
+│                        │       │                   lost. This is a
+│                        │       │                   Denial of Service.
+│                        │       │                   CWE: CWE-401: Missing Release of Memory after Effective
+│                        │       │                   Lifetime
+│                        │       │                   Description: QUIC servers track each stream the peer
+│                        │       │                   opens. When the incoming
+│                        │       │                   stream policy rejects a stream, OpenSSL schedules a
+│                        │       │                   STOP_SENDING frame, marks
+│                        │       │                   the stream deleted and returns the peer's stream credit. A
+│                        │       │                    deleted stream is
+│                        │       │                   collected only once its receive part is fully drained,
+│                        │       │                   which for a rejected
+│                        │       │                   stream means the STOP_SENDING has been acknowledged. If
+│                        │       │                   the peer sends
+│                        │       │                   RESET_STREAM first, the reset cancels the pending
+│                        │       │                   STOP_SENDING, so it is never
+│                        │       │                   sent or acknowledged and the stream is never collected.
+│                        │       │                   The default configuration reaches this path. Once a
+│                        │       │                   connection has a default
+│                        │       │                   stream, meaning the application has read from or written
+│                        │       │                   to the connection as
+│                        │       │                   the tutorial server does, the effective incoming stream
+│                        │       │                   policy rejects streams
+│                        │       │                   the application does not accept. Applications that set the
+│                        │       │                    REJECT policy
+│                        │       │                   explicitly are affected too.
+│                        │       │                   Each retained stream costs about 300 bytes, and the peer's
+│                        │       │                    stream credit
+│                        │       │                   window paces how quickly they accumulate. A client that
+│                        │       │                   keeps the connection
+│                        │       │                   open and keeps opening and resetting streams grows server
+│                        │       │                   memory without
+│                        │       │                   bound. The severity is Low because growth is slow, needs a
+│                        │       │                    long-lived
+│                        │       │                   connection, and causes no memory corruption or
+│                        │       │                   disclosure.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-401
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 3 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 7.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-124709     
+│                        │       │                  https://github.com/openssl/openssl/commit/22291a6af12f158fb
+│                        │       │                  b13bfbd572a33dbdbf290d2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ead311df1037e7994
+│                        │       │                  a6d86c7e862d71ad59c52c7                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/f3acb0a3328046741
+│                        │       │                  479482c51cec815839e1b05                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124709           
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261117.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124709           
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
+│                        ├ [141] ╭ VulnerabilityID : CVE-2026-35190 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-35190 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:9688a010285d38c730a5d0f1381344380eea0c2b42ac7e4067a
+│                        │       │                   aa7f81bc86ea7 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via out-of-bounds read
+│                        │       │                    during TLS key-share processing 
+│                        │       ├ Description     : Issue summary: A server configured with the Suite B
+│                        │       │                   certificate flag through
+│                        │       │                   SSL_CTX_set_cert_flags() and with TLS 1.3 enabled may read
+│                        │       │                    past the end of a
+│                        │       │                   fixed group list when it processes a ClientHello whose
+│                        │       │                   supported_groups and
+│                        │       │                   key_share contain no Suite B group.
+│                        │       │                   
+│                        │       │                   Impact summary: A remote client can send a ClientHello
+│                        │       │                   that makes the server
+│                        │       │                   read past the end of a static array. The values read are
+│                        │       │                   never returned to the
+│                        │       │                   client, so no memory is disclosed; on builds with
+│                        │       │                   sanitizers or hardened
+│                        │       │                   allocators the read may crash the process, causing Denial
+│                        │       │                   of Service.
+│                        │       │                   CWE: CWE-125: Out-of-bounds Read
+│                        │       │                   Description: When the Suite B certificate flag is set,
+│                        │       │                   OpenSSL restricts the
+│                        │       │                   accepted groups to P-256 and P-384 by substituting a fixed
+│                        │       │                    two-element list
+│                        │       │                   for the configured group list. The tuple machinery used
+│                        │       │                   for key-share
+│                        │       │                   selection was not updated for this substitution:
+│                        │       │                   tls1_get_group_tuples() still
+│                        │       │                   returns the configured tuples, which by default describe
+│                        │       │                   eight groups. The
+│                        │       │                   server-side walk in tls_parse_ctos_key_share() then
+│                        │       │                   advances through the
+│                        │       │                   two-element list using those tuple counts without checking
+│                        │       │                    the cumulative
+│                        │       │                   offset against the number of groups present.
+│                        │       │                   Only applications that call SSL_CTX_set_cert_flags() with
+│                        │       │                   SSL_CERT_FLAG_SUITEB_128_LOS and leave TLS 1.3 enabled are
+│                        │       │                    affected. The
+│                        │       │                   openssl s_server -suiteB_128 option sets an X.509
+│                        │       │                   verification parameter
+│                        │       │                   instead, so the stock command line server is not
+│                        │       │                   vulnerable. Default
+│                        │       │                   configurations do not reach this code.
+│                        │       │                   A client that offers only groups outside the Suite B set,
+│                        │       │                   such as X25519,
+│                        │       │                   forces every tuple to be walked and the read to run past
+│                        │       │                   the array. The bytes
+│                        │       │                   read are compared against client group IDs and never sent
+│                        │       │                   back, so no memory
+│                        │       │                   is disclosed. On builds with address sanitizers or
+│                        │       │                   hardened allocators the
+│                        │       │                   read can abort the process; in ordinary release builds it
+│                        │       │                   reads a few bytes of
+│                        │       │                   adjacent constant data.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The affected code is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-125
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-35190      
+│                        │       │                  https://github.com/openssl/openssl/commit/9491b0d9cc7950af1
+│                        │       │                  f3dc89499bd5433b9cd4f43                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/9a812981b927c5714
+│                        │       │                  b7c2e5d138618105cea2152                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ade64619df04056b3
+│                        │       │                  e5fd1c1befe9425a7c80eb6                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-35190            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261117.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-35190            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-17T09:17:27.56Z 
+│                        │       ╰ LastModifiedDate: 2026-11-17T22:17:21.473Z 
+│                        ├ [142] ╭ VulnerabilityID : CVE-2026-84786 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84786 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:4e554b9d27fad0423e497c99099e2b3624a8eb6164530e62153
+│                        │       │                   da898d5518c46 
+│                        │       ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
+│                        │       │                   dereference during DANE TLSA record processing 
+│                        │       ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
+│                        │       │                   dereferencing a NULL
+│                        │       │                   pointer when processing an unusual combination of
+│                        │       │                   certificate and TLSA
+│                        │       │                   records.
+│                        │       │                   
+│                        │       │                   Impact summary: The impact is limited to a client crash
+│                        │       │                   (potential Denial
+│                        │       │                   of Service).
+│                        │       │                   CWE: CWE-476: NULL Pointer Dereference
+│                        │       │                   Description: A DANE-enabled TLS client that supports TLSA
+│                        │       │                   records with at
+│                        │       │                   least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside
+│                        │       │                    the DANE-TA(2)
+│                        │       │                   usage may crash by dereferencing a NULL pointer if the
+│                        │       │                   server claims a trusted
+│                        │       │                   CA's certificate to be its end-entity certificate and has
+│                        │       │                   an unusual mix of
+│                        │       │                   associated TLSA records.
+│                        │       │                   DANE SMTP clients should not be affected since only the
+│                        │       │                   DANE-TA(2) and DANE-EE(3) TLSA record usages are specified
+│                        │       │                    applicable
+│                        │       │                   in SMTP.  For example, the Postfix MTA is not affected,
+│                        │       │                   while the Exim
+│                        │       │                   MTA does not at present use OpenSSL's DANE
+│                        │       │                   implementation.
+│                        │       │                   Use of DANE in validation of RFC7250 raw public keys
+│                        │       │                   (RPKs) is also
+│                        │       │                   unaffected, as these only use DANE-EE(3) TLSA records.
+│                        │       │                   Only applications that support combining the DANE PKI with
+│                        │       │                    a traditional PKI
+│                        │       │                   are potentially affected.  A DANE-enabled browser or
+│                        │       │                   similar, that uses
+│                        │       │                   OpenSSL's DANE API could be affected.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The DANE API is outside the FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-476
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 5.9 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-84786      
+│                        │       │                  https://github.com/openssl/openssl/commit/1ad851363d5b8588b
+│                        │       │                  0d40edcc045fd633e93f0c2                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/a7e57082ccb27330a
+│                        │       │                  42f5f116a4e125b13bdcfef                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/fecc9ee387f3be48a
+│                        │       │                  fdaced3aeef243dc1566aab                                    
+│                        │       │                  https://github.com/openssl/openssl/pull/33634              
+│                        │       │                                                                             
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-84786            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261124.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-84786            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
+│                        │       ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
+│                        ├ [143] ╭ VulnerabilityID : CVE-2026-88822 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:607a3990ff1a140652c145fb99164b1ef042596a87a1afdb20f
+│                        │       │                   b4b803a1b1d72 
+│                        │       ├ Title           : openssl: openssl: Information disclosure via uninitialized
+│                        │       │                    memory in QUIC peer detection 
+│                        │       ├ Description     : Issue summary: QUIC, when performing automated peer
+│                        │       │                   detection, may allow
+│                        │       │                   uninitialized stack data to leak into the received address
+│                        │       │                    which is then used
+│                        │       │                   as the destination for outgoing packets.
+│                        │       │                   
+│                        │       │                   Impact summary: Applications using QUIC's automated peer
+│                        │       │                   detection mechanism
+│                        │       │                   may receive an invalid address, leading to connection loss
+│                        │       │                    and disclosure of
+│                        │       │                   uninitialized stack data to an attacker observing the
+│                        │       │                   outgoing network traffic.
+│                        │       │                   CWE: CWE-457 (Use of Uninitialized Variable)
+│                        │       │                   Description: The OpenSSL QUIC stack contains a feature in
+│                        │       │                   which, when using an
+│                        │       │                   already connected socket, it will auto-detect the peer
+│                        │       │                   address during the SSL
+│                        │       │                   handshake.  This feature uses the getpeername() function,
+│                        │       │                   passing a buffer of
+│                        │       │                   sufficient length to hold any supported address family,
+│                        │       │                   but passes a buffer
+│                        │       │                   length that is only sized such that larger addresses, such
+│                        │       │                    as IPv6, cannot be
+│                        │       │                   retrieved. The getpeername() function however, still
+│                        │       │                   returns the full address
+│                        │       │                   length, which is accepted as the valid input buffer
+│                        │       │                   length, leading to the
+│                        │       │                   address buffer containing uninitialized stack data instead
+│                        │       │                    of the actual peer
+│                        │       │                   address. The invalid peer address is then used as
+│                        │       │                   destination for the outgoing
+│                        │       │                   packets which leads to a connectivity breakage and a
+│                        │       │                   leakage of the
+│                        │       │                   uninitialized stack data to passive network observers.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not
+│                        │       │                   affected by this CVE as
+│                        │       │                   the affected protocol is not implemented in the FIPS
+│                        │       │                   module. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-457
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I
+│                        │       │                           │           :N/A:N 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-88822      
+│                        │       │                  https://github.com/openssl/openssl/commit/1a73dc590cbad62d6
+│                        │       │                  f0329ea4779eadaa8d8fd75                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b
+│                        │       │                  777640050b5257ed2a70e88                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/911eee8eb7550b95a
+│                        │       │                  206f1ad8cbdb986098982f3                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88822            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88822            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
+│                        ├ [144] ╭ VulnerabilityID : CVE-2026-88823 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88823 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:4666f1ce417f743b88ecb52546e693a0746932d1ae5bb71390a
+│                        │       │                   fd4908f569ddf 
+│                        │       ├ Title           : openssl: OpenSSL: Message authentication bypass via
+│                        │       │                   zero-length AAD update 
+│                        │       ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
+│                        │       │                   zero-length Additional
+│                        │       │                   Authenticated Data (AAD) update as a reset of all the AAD
+│                        │       │                   supplied so far,
+│                        │       │                   instead of leaving the AAD unchanged. An application that
+│                        │       │                   supplies its AAD in
+│                        │       │                   several fragments, one of which is empty, therefore
+│                        │       │                   produces or verifies
+│                        │       │                   messages whose authentication tag does not cover the AAD
+│                        │       │                   supplied before
+│                        │       │                   the empty fragment.
+│                        │       │                   
+│                        │       │                   Impact summary: Data an application intended to
+│                        │       │                   authenticate alongside a
+│                        │       │                   message is silently left unauthenticated. An attacker can
+│                        │       │                   forge the AAD of such
+│                        │       │                   a message.
+│                        │       │                   CWE: CWE-325: Missing Cryptographic Step
+│                        │       │                   Description: An application passing AAD in multiple chunks
+│                        │       │                    of which some have
+│                        │       │                   zero length will have the previous AAD chunks effectively
+│                        │       │                   unauthenticated. Also,
+│                        │       │                   on context re-initialisation, the AAD was not reset, which
+│                        │       │                    meant that any AAD
+│                        │       │                   accumulated from the previous context usage were also
+│                        │       │                   included in the AAD of the
+│                        │       │                   new message.
+│                        │       │                   The fix makes a zero-length AAD update a no-op and clears
+│                        │       │                   any accumulated AAD
+│                        │       │                   whenever the context is re-initialised with a key or a
+│                        │       │                   nonce.
+│                        │       │                   A re-initialisation that only changes parameters keeps the
+│                        │       │                    AAD.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS modules are not affected, as AES-GCM-SIV is not a
+│                        │       │                    FIPS approved
+│                        │       │                   algorithm and is implemented only in the default provider,
+│                        │       │                    outside the
+│                        │       │                   OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-325
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 1 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
+│                        │       │                           │           :L/A:N 
+│                        │       │                           ╰ V3Score : 3.7 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-88823      
+│                        │       │                  https://github.com/openssl/openssl/commit/159e1de0c448d7b9f
+│                        │       │                  09ad768c8e141def4aa1eb4                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe0
+│                        │       │                  0b32f8b5c74f73c5773c682                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/6747b1a278816dd7d
+│                        │       │                  b46438040a70b0b5e5e0a90                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88823            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88823            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
+│                        ├ [145] ╭ VulnerabilityID : CVE-2026-95691 
+│                        │       ├ PkgID           : openssl-provider-legacy@3.5.5-1ubuntu3.7 
+│                        │       ├ PkgName         : openssl-provider-legacy 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@3.5.5-1ubunt
+│                        │       │                  │       u3.7?arch=amd64&distro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 52a0a348aec80bb0 
+│                        │       ├ InstalledVersion: 3.5.5-1ubuntu3.7 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95691 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:6edfa887822089089b809f1b6ba9b34c707fa5d97b2ae3dd7c5
+│                        │       │                   38ca17621bad0 
+│                        │       ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
+│                        │       │                   CRYPTO frame processing 
+│                        │       ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can
+│                        │       │                   release packet storage
+│                        │       │                   while the TLS record layer retains a direct pointer into
+│                        │       │                   that storage causing
+│                        │       │                   use after free.
+│                        │       │                   
+│                        │       │                   Impact summary: A malicious QUIC server can cause a
+│                        │       │                   heap-use-after-free read
+│                        │       │                   in the OpenSSL QUIC client. The server can also identify
+│                        │       │                   one allocator-adjacent
+│                        │       │                   byte through the client's protected Handshake response.
+│                        │       │                   CWE: CWE-416: Use After Free
+│                        │       │                   Description: During CRYPTO stream processing, a pointer
+│                        │       │                   into the first frame's
+│                        │       │                   memory on the stream is lent to the TLS handshake
+│                        │       │                   processing. The memory
+│                        │       │                   must remain stable until it is processed and released.
+│                        │       │                   However the processing
+│                        │       │                   of retransmitted CRYPTO frames could release the memory if
+│                        │       │                    the retransmitted
+│                        │       │                   frame fully overlapped the existing frame. This then
+│                        │       │                   causes use-after-free read
+│                        │       │                   when the TLS handshake processing continues.
+│                        │       │                   The use-after-free read can lead to a Denial-of-Service of
+│                        │       │                    the client
+│                        │       │                   application or a minor leak of information about the heap
+│                        │       │                   memory contents
+│                        │       │                   that might be overwritten with other data, subsequently
+│                        │       │                   allocated by
+│                        │       │                   the application, to the peer.
+│                        │       │                   FIPS impact: no
+│                        │       │                   The FIPS module is not affected as the QUIC implementation
+│                        │       │                    is outside of
+│                        │       │                   the OpenSSL FIPS module boundary. 
+│                        │       ├ Severity        : MEDIUM 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-416
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       │                  ╰ ubuntu: 2 
+│                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I
+│                        │       │                           │           :N/A:L 
+│                        │       │                           ╰ V3Score : 5.4 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-95691      
+│                        │       │                  https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba
+│                        │       │                  336bb4a00be9ebabd84c2a1                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/ec9d4de9d03989b29
+│                        │       │                  db5a3d7efdb4c285deaf386                                    
+│                        │       │                  https://github.com/openssl/openssl/commit/f6244675833e097c2
+│                        │       │                  429a40d1b206d95385bd42f                                    
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-95691            
+│                        │       │                                                                             
+│                        │       │                  https://openssl-library.org/news/secadv/20261110.txt       
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-95691            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
+│                        │       ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
+│                        ├ [146] ╭ VulnerabilityID : CVE-2024-56433 
 │                        │       ├ PkgID           : passwd@1:4.17.4-2ubuntu3 
 │                        │       ├ PkgName         : passwd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/passwd@4.17.4-2ubuntu3?arch=amd64&di
 │                        │       │                  │       stro=ubuntu-26.04&epoch=1 
-│                        │       │                  ╰ UID : bef5c1aa78fcc8b6 
+│                        │       │                  ╰ UID : b360f90d41c80323 
 │                        │       ├ InstalledVersion: 1:4.17.4-2ubuntu3 
 │                        │       ├ Status          : affected 
 │                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
@@ -8995,7 +12920,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                        │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                        ├ [99]  ╭ VulnerabilityID : CVE-2021-45261 
+│                        ├ [147] ╭ VulnerabilityID : CVE-2021-45261 
 │                        │       ├ PkgID           : patch@2.8-2build1 
 │                        │       ├ PkgName         : patch 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/patch@2.8-2build1?arch=amd64&distro=
@@ -9043,7 +12968,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2021-12-22T18:15:08.1Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T04:13:14.107Z 
-│                        ├ [100] ╭ VulnerabilityID : CVE-2026-56288 
+│                        ├ [148] ╭ VulnerabilityID : CVE-2026-56288 
 │                        │       ├ PkgID           : patch@2.8-2build1 
 │                        │       ├ PkgName         : patch 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/patch@2.8-2build1?arch=amd64&distro=
@@ -9115,7 +13040,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-09T11:16:40.713Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                        ├ [101] ╭ VulnerabilityID : CVE-2026-56289 
+│                        ├ [149] ╭ VulnerabilityID : CVE-2026-56289 
 │                        │       ├ PkgID           : patch@2.8-2build1 
 │                        │       ├ PkgName         : patch 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/patch@2.8-2build1?arch=amd64&distro=
@@ -9190,7 +13115,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-09T11:16:40.84Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                        ├ [102] ╭ VulnerabilityID : CVE-2026-48959 
+│                        ├ [150] ╭ VulnerabilityID : CVE-2026-48959 
 │                        │       ├ PkgID           : perl@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&di
@@ -9255,7 +13180,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.093Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.663Z 
-│                        ├ [103] ╭ VulnerabilityID : CVE-2026-48961 
+│                        ├ [151] ╭ VulnerabilityID : CVE-2026-48961 
 │                        │       ├ PkgID           : perl@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&di
@@ -9321,7 +13246,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.21Z 
 │                        │       ╰ LastModifiedDate: 2026-07-24T12:10:00.21Z 
-│                        ├ [104] ╭ VulnerabilityID : CVE-2026-48962 
+│                        ├ [152] ╭ VulnerabilityID : CVE-2026-48962 
 │                        │       ├ PkgID           : perl@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&di
@@ -9420,7 +13345,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.333Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.847Z 
-│                        ├ [105] ╭ VulnerabilityID : CVE-2026-7017 
+│                        ├ [153] ╭ VulnerabilityID : CVE-2026-7017 
 │                        │       ├ PkgID           : perl@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&di
@@ -9499,7 +13424,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-07T19:16:55.53Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:40.47Z 
-│                        ├ [106] ╭ VulnerabilityID : CVE-2026-9538 
+│                        ├ [154] ╭ VulnerabilityID : CVE-2026-9538 
 │                        │       ├ PkgID           : perl@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.4?arch=amd64&di
@@ -9581,7 +13506,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-26T02:16:41.15Z 
 │                        │       ╰ LastModifiedDate: 2026-07-23T11:10:00.12Z 
-│                        ├ [107] ╭ VulnerabilityID : CVE-2026-48959 
+│                        ├ [155] ╭ VulnerabilityID : CVE-2026-48959 
 │                        │       ├ PkgID           : perl-base@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-base 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd
@@ -9646,7 +13571,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.093Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.663Z 
-│                        ├ [108] ╭ VulnerabilityID : CVE-2026-48961 
+│                        ├ [156] ╭ VulnerabilityID : CVE-2026-48961 
 │                        │       ├ PkgID           : perl-base@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-base 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd
@@ -9712,7 +13637,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.21Z 
 │                        │       ╰ LastModifiedDate: 2026-07-24T12:10:00.21Z 
-│                        ├ [109] ╭ VulnerabilityID : CVE-2026-48962 
+│                        ├ [157] ╭ VulnerabilityID : CVE-2026-48962 
 │                        │       ├ PkgID           : perl-base@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-base 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd
@@ -9811,7 +13736,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.333Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.847Z 
-│                        ├ [110] ╭ VulnerabilityID : CVE-2026-7017 
+│                        ├ [158] ╭ VulnerabilityID : CVE-2026-7017 
 │                        │       ├ PkgID           : perl-base@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-base 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd
@@ -9890,7 +13815,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-07T19:16:55.53Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:40.47Z 
-│                        ├ [111] ╭ VulnerabilityID : CVE-2026-9538 
+│                        ├ [159] ╭ VulnerabilityID : CVE-2026-9538 
 │                        │       ├ PkgID           : perl-base@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-base 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.4?arch=amd
@@ -9972,7 +13897,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-26T02:16:41.15Z 
 │                        │       ╰ LastModifiedDate: 2026-07-23T11:10:00.12Z 
-│                        ├ [112] ╭ VulnerabilityID : CVE-2026-48959 
+│                        ├ [160] ╭ VulnerabilityID : CVE-2026-48959 
 │                        │       ├ PkgID           : perl-modules-5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-modules-5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?
@@ -10037,7 +13962,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.093Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.663Z 
-│                        ├ [113] ╭ VulnerabilityID : CVE-2026-48961 
+│                        ├ [161] ╭ VulnerabilityID : CVE-2026-48961 
 │                        │       ├ PkgID           : perl-modules-5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-modules-5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?
@@ -10103,7 +14028,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.21Z 
 │                        │       ╰ LastModifiedDate: 2026-07-24T12:10:00.21Z 
-│                        ├ [114] ╭ VulnerabilityID : CVE-2026-48962 
+│                        ├ [162] ╭ VulnerabilityID : CVE-2026-48962 
 │                        │       ├ PkgID           : perl-modules-5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-modules-5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?
@@ -10202,7 +14127,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-27T04:16:31.333Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:18.847Z 
-│                        ├ [115] ╭ VulnerabilityID : CVE-2026-7017 
+│                        ├ [163] ╭ VulnerabilityID : CVE-2026-7017 
 │                        │       ├ PkgID           : perl-modules-5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-modules-5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?
@@ -10281,7 +14206,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-07T19:16:55.53Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:19:40.47Z 
-│                        ├ [116] ╭ VulnerabilityID : CVE-2026-9538 
+│                        ├ [164] ╭ VulnerabilityID : CVE-2026-9538 
 │                        │       ├ PkgID           : perl-modules-5.40@5.40.1-7ubuntu0.4 
 │                        │       ├ PkgName         : perl-modules-5.40 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.4?
@@ -10363,7 +14288,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-26T02:16:41.15Z 
 │                        │       ╰ LastModifiedDate: 2026-07-23T11:10:00.12Z 
-│                        ├ [117] ╭ VulnerabilityID : CVE-2026-59890 
+│                        ├ [165] ╭ VulnerabilityID : CVE-2026-59890 
 │                        │       ├ PkgID           : python3-pkg-resources@78.1.1-0.1build1 
 │                        │       ├ PkgName         : python3-pkg-resources 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3-pkg-resources@78.1.1-0.1buil
@@ -10434,7 +14359,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-08T17:17:27.02Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                        ├ [118] ╭ VulnerabilityID : CVE-2026-59890 
+│                        ├ [166] ╭ VulnerabilityID : CVE-2026-59890 
 │                        │       ├ PkgID           : python3-setuptools@78.1.1-0.1build1 
 │                        │       ├ PkgName         : python3-setuptools 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3-setuptools@78.1.1-0.1build1?
@@ -10505,7 +14430,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-07-08T17:17:27.02Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                        ├ [119] ╭ VulnerabilityID : CVE-2026-0864 
+│                        ├ [167] ╭ VulnerabilityID : CVE-2026-0864 
 │                        │       ├ PkgID           : python3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=am
@@ -10541,12 +14466,19 @@
 │                        │       ├ VendorSeverity   ╭ amazon : 3 
 │                        │       │                  ├ azure  : 2 
 │                        │       │                  ├ bitnami: 2 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 2 
 │                        │       │                  ├ photon : 2 
 │                        │       │                  ├ redhat : 2 
 │                        │       │                  ╰ ubuntu : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
 │                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ╰ V40Score : 4.1 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:H/A:N 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
+│                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 5.5 
 │                        │       │                  │         ╰ V40Score : 4.1 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:H/A:N 
@@ -10584,7 +14516,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                        ├ [120] ╭ VulnerabilityID : CVE-2026-11940 
+│                        ├ [168] ╭ VulnerabilityID : CVE-2026-11940 
 │                        │       ├ PkgID           : python3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=am
@@ -10692,7 +14624,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T17:16:40.847Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T11:10:00.157Z 
-│                        ├ [121] ╭ VulnerabilityID : CVE-2026-12345 
+│                        ├ [169] ╭ VulnerabilityID : CVE-2026-12345 
 │                        │       ├ PkgID           : python3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=am
@@ -10774,12 +14706,18 @@
 │                        │       │                  38795df302fe60b544dc74                                     
 │                        │       │                  https://github.com/python/cpython/commit/5c20517a4fc56683ef
 │                        │       │                  e63a7751020db9573f538d                                     
+│                        │       │                  https://github.com/python/cpython/commit/8fa0152f7dbd65b634
+│                        │       │                  1a7b00a56227127dc2ec99                                     
 │                        │       │                  https://github.com/python/cpython/commit/aa17c688d2c160969f
 │                        │       │                  2c8963f4454cdd139808e7                                     
+│                        │       │                  https://github.com/python/cpython/commit/ac0487e42060a39ce6
+│                        │       │                  48e40f0a63e37391b2d816                                     
 │                        │       │                  https://github.com/python/cpython/commit/c39b52d00b42200aaa
 │                        │       │                  dff679e2fe3f1006d57c58                                     
 │                        │       │                  https://github.com/python/cpython/commit/e1f3590f155c6d6600
 │                        │       │                  7e958c98c9d69316551993                                     
+│                        │       │                  https://github.com/python/cpython/commit/e82a65ade532d4204e
+│                        │       │                  9c507e462dbcce8815fb93                                     
 │                        │       │                  https://github.com/python/cpython/issues/157579            
 │                        │       │                                                                             
 │                        │       │                  https://github.com/python/cpython/pull/157580              
@@ -10794,8 +14732,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-29T18:17:14.707Z 
-│                        │       ╰ LastModifiedDate: 2026-11-19T01:16:48.603Z 
-│                        ├ [122] ╭ VulnerabilityID : CVE-2026-19445 
+│                        │       ╰ LastModifiedDate: 2026-12-01T01:17:09.857Z 
+│                        ├ [170] ╭ VulnerabilityID : CVE-2026-19445 
 │                        │       ├ PkgID           : python3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=am
@@ -10918,7 +14856,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.72Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.197Z 
-│                        ├ [123] ╭ VulnerabilityID : CVE-2026-19553 
+│                        ├ [171] ╭ VulnerabilityID : CVE-2026-19553 
 │                        │       ├ PkgID           : python3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=am
@@ -11059,7 +14997,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.88Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.66Z 
-│                        ├ [124] ╭ VulnerabilityID : CVE-2026-7210 
+│                        ├ [172] ╭ VulnerabilityID : CVE-2026-7210 
 │                        │       ├ PkgID           : python3.14@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14@3.14.4-1ubuntu0.2?arch=am
@@ -11093,6 +15031,7 @@
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ amazon : 2 
 │                        │       │                  ├ bitnami: 3 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 3 
 │                        │       │                  ├ photon : 3 
 │                        │       │                  ├ redhat : 2 
@@ -11100,6 +15039,12 @@
 │                        │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:N/A:H 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC
+│                        │       │                  │         │            :N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 7.5 
+│                        │       │                  │         ╰ V40Score : 6.3 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
@@ -11138,7 +15083,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                        ├ [125] ╭ VulnerabilityID : CVE-2026-0864 
+│                        ├ [173] ╭ VulnerabilityID : CVE-2026-0864 
 │                        │       ├ PkgID           : python3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2
@@ -11174,12 +15119,19 @@
 │                        │       ├ VendorSeverity   ╭ amazon : 3 
 │                        │       │                  ├ azure  : 2 
 │                        │       │                  ├ bitnami: 2 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 2 
 │                        │       │                  ├ photon : 2 
 │                        │       │                  ├ redhat : 2 
 │                        │       │                  ╰ ubuntu : 2 
 │                        │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
 │                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ╰ V40Score : 4.1 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:H/A:N 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC
+│                        │       │                  │         │            :N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 5.5 
 │                        │       │                  │         ╰ V40Score : 4.1 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:H/A:N 
@@ -11217,7 +15169,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                        ├ [126] ╭ VulnerabilityID : CVE-2026-11940 
+│                        ├ [174] ╭ VulnerabilityID : CVE-2026-11940 
 │                        │       ├ PkgID           : python3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2
@@ -11325,7 +15277,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-06-23T17:16:40.847Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T11:10:00.157Z 
-│                        ├ [127] ╭ VulnerabilityID : CVE-2026-12345 
+│                        ├ [175] ╭ VulnerabilityID : CVE-2026-12345 
 │                        │       ├ PkgID           : python3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2
@@ -11407,12 +15359,18 @@
 │                        │       │                  38795df302fe60b544dc74                                     
 │                        │       │                  https://github.com/python/cpython/commit/5c20517a4fc56683ef
 │                        │       │                  e63a7751020db9573f538d                                     
+│                        │       │                  https://github.com/python/cpython/commit/8fa0152f7dbd65b634
+│                        │       │                  1a7b00a56227127dc2ec99                                     
 │                        │       │                  https://github.com/python/cpython/commit/aa17c688d2c160969f
 │                        │       │                  2c8963f4454cdd139808e7                                     
+│                        │       │                  https://github.com/python/cpython/commit/ac0487e42060a39ce6
+│                        │       │                  48e40f0a63e37391b2d816                                     
 │                        │       │                  https://github.com/python/cpython/commit/c39b52d00b42200aaa
 │                        │       │                  dff679e2fe3f1006d57c58                                     
 │                        │       │                  https://github.com/python/cpython/commit/e1f3590f155c6d6600
 │                        │       │                  7e958c98c9d69316551993                                     
+│                        │       │                  https://github.com/python/cpython/commit/e82a65ade532d4204e
+│                        │       │                  9c507e462dbcce8815fb93                                     
 │                        │       │                  https://github.com/python/cpython/issues/157579            
 │                        │       │                                                                             
 │                        │       │                  https://github.com/python/cpython/pull/157580              
@@ -11427,8 +15385,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-29T18:17:14.707Z 
-│                        │       ╰ LastModifiedDate: 2026-11-19T01:16:48.603Z 
-│                        ├ [128] ╭ VulnerabilityID : CVE-2026-19445 
+│                        │       ╰ LastModifiedDate: 2026-12-01T01:17:09.857Z 
+│                        ├ [176] ╭ VulnerabilityID : CVE-2026-19445 
 │                        │       ├ PkgID           : python3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2
@@ -11551,7 +15509,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.72Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.197Z 
-│                        ├ [129] ╭ VulnerabilityID : CVE-2026-19553 
+│                        ├ [177] ╭ VulnerabilityID : CVE-2026-19553 
 │                        │       ├ PkgID           : python3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2
@@ -11692,7 +15650,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-30T17:16:45.88Z 
 │                        │       ╰ LastModifiedDate: 2026-11-10T13:18:30.66Z 
-│                        ├ [130] ╭ VulnerabilityID : CVE-2026-7210 
+│                        ├ [178] ╭ VulnerabilityID : CVE-2026-7210 
 │                        │       ├ PkgID           : python3.14-minimal@3.14.4-1ubuntu0.2 
 │                        │       ├ PkgName         : python3.14-minimal 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/python3.14-minimal@3.14.4-1ubuntu0.2
@@ -11726,6 +15684,7 @@
 │                        │       │                  
 │                        │       ├ VendorSeverity   ╭ amazon : 2 
 │                        │       │                  ├ bitnami: 3 
+│                        │       │                  ├ julia  : 2 
 │                        │       │                  ├ nvd    : 3 
 │                        │       │                  ├ photon : 3 
 │                        │       │                  ├ redhat : 2 
@@ -11733,6 +15692,12 @@
 │                        │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
+│                        │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N
+│                        │       │                  │         │            /I:N/A:H 
+│                        │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC
+│                        │       │                  │         │            :N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                        │       │                  │         ├ V3Score  : 7.5 
+│                        │       │                  │         ╰ V40Score : 6.3 
 │                        │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
 │                        │       │                  │         │           I:N/A:H 
 │                        │       │                  │         ╰ V3Score : 7.5 
@@ -11771,7 +15736,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                        ├ [131] ╭ VulnerabilityID : CVE-2026-35370 
+│                        ├ [179] ╭ VulnerabilityID : CVE-2026-35370 
 │                        │       ├ PkgID           : rust-coreutils@0.10.0-1ubuntu2~26.04.1 
 │                        │       ├ PkgName         : rust-coreutils 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/rust-coreutils@0.10.0-1ubuntu2~26.04
@@ -11824,7 +15789,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-22T17:16:40.833Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                        ├ [132] ╭ VulnerabilityID : CVE-2026-35371 
+│                        ├ [180] ╭ VulnerabilityID : CVE-2026-35371 
 │                        │       ├ PkgID           : rust-coreutils@0.10.0-1ubuntu2~26.04.1 
 │                        │       ├ PkgName         : rust-coreutils 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/rust-coreutils@0.10.0-1ubuntu2~26.04
@@ -11877,7 +15842,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-22T17:16:40.987Z 
 │                        │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                        ├ [133] ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [181] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : systemd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@259.9-0ubuntu0.1?arch=amd64&
@@ -11998,7 +15963,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [134] ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [182] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : systemd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@259.9-0ubuntu0.1?arch=amd64&
@@ -12047,7 +16012,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [135] ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [183] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : systemd-cryptsetup@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-cryptsetup 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@259.9-0ubuntu0.1?
@@ -12168,7 +16133,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [136] ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [184] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : systemd-cryptsetup@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-cryptsetup 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@259.9-0ubuntu0.1?
@@ -12217,7 +16182,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [137] ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [185] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : systemd-resolved@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-resolved 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@259.9-0ubuntu0.1?ar
@@ -12338,7 +16303,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [138] ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [186] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : systemd-resolved@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-resolved 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@259.9-0ubuntu0.1?ar
@@ -12387,7 +16352,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [139] ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [187] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : systemd-sysv@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-sysv 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@259.9-0ubuntu0.1?arch=a
@@ -12508,7 +16473,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [140] ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [188] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : systemd-sysv@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-sysv 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@259.9-0ubuntu0.1?arch=a
@@ -12557,7 +16522,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [141] ╭ VulnerabilityID : CVE-2026-121876 
+│                        ├ [189] ╭ VulnerabilityID : CVE-2026-121876 
 │                        │       ├ PkgID           : systemd-timesyncd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-timesyncd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@259.9-0ubuntu0.1?a
@@ -12678,7 +16643,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                        │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                        ├ [142] ╭ VulnerabilityID : CVE-2026-40228 
+│                        ├ [190] ╭ VulnerabilityID : CVE-2026-40228 
 │                        │       ├ PkgID           : systemd-timesyncd@259.9-0ubuntu0.1 
 │                        │       ├ PkgName         : systemd-timesyncd 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@259.9-0ubuntu0.1?a
@@ -12727,7 +16692,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                        │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                        ├ [143] ╭ VulnerabilityID : CVE-2026-18477 
+│                        ├ [191] ╭ VulnerabilityID : CVE-2026-18477 
 │                        │       ├ PkgID           : tar@1.35+dfsg-4ubuntu0.4 
 │                        │       ├ PkgName         : tar 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-4ubuntu0.4?arch=amd6
@@ -12807,7 +16772,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                        │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                        ├ [144] ╭ VulnerabilityID : CVE-2026-18508 
+│                        ├ [192] ╭ VulnerabilityID : CVE-2026-18508 
 │                        │       ├ PkgID           : tar@1.35+dfsg-4ubuntu0.4 
 │                        │       ├ PkgName         : tar 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-4ubuntu0.4?arch=amd6
@@ -12882,7 +16847,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                        │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
-│                        ├ [145] ╭ VulnerabilityID : CVE-2024-56433 
+│                        ├ [193] ╭ VulnerabilityID : CVE-2024-56433 
 │                        │       ├ PkgID           : uidmap@1:4.17.4-2ubuntu3 
 │                        │       ├ PkgName         : uidmap 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/uidmap@4.17.4-2ubuntu3?arch=amd64&di
@@ -12961,7 +16926,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                        │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                        ├ [146] ╭ VulnerabilityID : CVE-2026-76642 
+│                        ├ [194] ╭ VulnerabilityID : CVE-2026-76642 
 │                        │       ├ PkgID           : util-linux@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : util-linux 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.41.3-3ubuntu2.2?arch=am
@@ -13082,7 +17047,7 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                        │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                        ├ [147] ╭ VulnerabilityID : CVE-2026-78408 
+│                        ├ [195] ╭ VulnerabilityID : CVE-2026-78408 
 │                        │       ├ PkgID           : util-linux@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : util-linux 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.41.3-3ubuntu2.2?arch=am
@@ -13133,6 +17098,8 @@
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7840
 │                        │       │                  8                                                          
 │                        │       │                  http://www.openwall.com/lists/oss-security/2026/09/05/2    
+│                        │       │                                                                             
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
@@ -13196,8 +17163,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:17:59.867Z 
-│                        ├ [148] ╭ VulnerabilityID : CVE-2026-78410 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
+│                        ├ [196] ╭ VulnerabilityID : CVE-2026-78410 
 │                        │       ├ PkgID           : util-linux@2.41.3-3ubuntu2.2 
 │                        │       ├ PkgName         : util-linux 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.41.3-3ubuntu2.2?arch=am
@@ -13246,6 +17213,8 @@
 │                        │       │                  ───────────────────────────────────────────────────────────
 │                        │       │                  http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7841
 │                        │       │                  0                                                          
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:105061          
+│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:63162           
 │                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:93461           
@@ -13308,8 +17277,8 @@
 │                        │       │                                                                             
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
-│                        │       ╰ LastModifiedDate: 2026-11-23T16:18:00.23Z 
-│                        ├ [149] ╭ VulnerabilityID : CVE-2021-31879 
+│                        │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
+│                        ├ [197] ╭ VulnerabilityID : CVE-2021-31879 
 │                        │       ├ PkgID           : wget@1.25.0-2ubuntu4.4 
 │                        │       ├ PkgName         : wget 
 │                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wget@1.25.0-2ubuntu4.4?arch=amd64&di
@@ -13371,73 +17340,125 @@
 │                        │       │                  
 │                        │       ├ PublishedDate   : 2021-04-29T05:15:08.707Z 
 │                        │       ╰ LastModifiedDate: 2026-10-08T21:17:35.39Z 
-│                        ╰ [150] ╭ VulnerabilityID : CVE-2026-16599 
-│                                ├ PkgID           : wget@1.25.0-2ubuntu4.4 
-│                                ├ PkgName         : wget 
-│                                ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wget@1.25.0-2ubuntu4.4?arch=amd64&di
-│                                │                  │       stro=ubuntu-26.04 
-│                                │                  ╰ UID : 93138debf5e43904 
-│                                ├ InstalledVersion: 1.25.0-2ubuntu4.4 
-│                                ├ Status          : affected 
+│                        ├ [198] ╭ VulnerabilityID : CVE-2026-16599 
+│                        │       ├ PkgID           : wget@1.25.0-2ubuntu4.4 
+│                        │       ├ PkgName         : wget 
+│                        │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wget@1.25.0-2ubuntu4.4?arch=amd64&di
+│                        │       │                  │       stro=ubuntu-26.04 
+│                        │       │                  ╰ UID : 93138debf5e43904 
+│                        │       ├ InstalledVersion: 1.25.0-2ubuntu4.4 
+│                        │       ├ Status          : affected 
+│                        │       ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
+│                        │       │                  │         391ab680a0928c62da08dc 
+│                        │       │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
+│                        │       │                            58c2eaa05aafcd5093585e 
+│                        │       ├ SeveritySource  : ubuntu 
+│                        │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-16599 
+│                        │       ├ DataSource       ╭ ID  : ubuntu 
+│                        │       │                  ├ Name: Ubuntu CVE Tracker 
+│                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                        │       ├ Fingerprint     : sha256:bc9bef2324a580b6ad24ba9536078caf3cca7827a2b446fa7ba
+│                        │       │                   519105a265cc3 
+│                        │       ├ Title           : wget: wget: Denial of Service via crafted FTP OPIE/S-KEY
+│                        │       │                   authentication challenge 
+│                        │       ├ Description     : GNU wget is vulnerable to denial of service in its FTP
+│                        │       │                   OPIE/S-KEY authentication functionality. The
+│                        │       │                   server-supplied sequence number from the FTP challenge
+│                        │       │                   line is used as an iteration count for an MD5
+│                        │       │                   key-derivation loop without any upper bound validation. A
+│                        │       │                   malicious FTP server or a network attacker positioned to
+│                        │       │                   intercept FTP traffic can send a crafted OPIE challenge
+│                        │       │                   with a sequence number near INT_MAX, causing wget to
+│                        │       │                   perform up to approximately 2.1 billion MD5 computations
+│                        │       │                   and suspend for some time. The --timeout option does not
+│                        │       │                   mitigate this because it applies only to network I/O, not
+│                        │       │                   CPU computation.
+│                        │       │                   
+│                        │       │                   This issue was fixed in commit
+│                        │       │                   e9697d98e7249b0f68a6be040a4f3dcc5bc101fa 
+│                        │       ├ Severity        : LOW 
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-606
+│                        │       │                  
+│                        │       ├ VendorSeverity   ╭ julia : 2 
+│                        │       │                  ├ photon: 2 
+│                        │       │                  ├ redhat: 2 
+│                        │       │                  ╰ ubuntu: 1 
+│                        │       ├ CVSS             ╭ julia  ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:
+│                        │       │                  │        │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                        │       │                  │        ╰ V40Score : 5.1 
+│                        │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                        │       │                           │           :N/A:H 
+│                        │       │                           ╰ V3Score : 6.5 
+│                        │       ├ References                                                                  
+│                        │       │                  ───────────────────────────────────────────────────────────
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-16599      
+│                        │       │                  https://cert.pl/en/posts/2026/08/CVE-2026-16599            
+│                        │       │                  https://cert.pl/en/posts/2026/08/CVE-2026-16599/           
+│                        │       │                  https://github.com/advisories/GHSA-48r3-mr49-jp8x          
+│                        │       │                  https://gitlab.com/gnuwget/wget                            
+│                        │       │                  https://gitlab.com/gnuwget/wget/-/commit/e9697d98e7249b0f68
+│                        │       │                  a6be040a4f3dcc5bc101fa                                     
+│                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-16599            
+│                        │       │                                                                             
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-16599            
+│                        │       │                                                                             
+│                        │       │                  
+│                        │       ├ PublishedDate   : 2026-08-25T15:16:30.34Z 
+│                        │       ╰ LastModifiedDate: 2026-08-28T15:26:19.533Z 
+│                        ╰ [199] ╭ VulnerabilityID : CVE-2026-130335 
+│                                ├ PkgID           : zip@3.0-15ubuntu3 
+│                                ├ PkgName         : zip 
+│                                ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/zip@3.0-15ubuntu3?arch=amd64&distro=
+│                                │                  │       ubuntu-26.04 
+│                                │                  ╰ UID : ebfd8110abffe01b 
+│                                ├ InstalledVersion: 3.0-15ubuntu3 
+│                                ├ FixedVersion    : 3.0-15ubuntu3.1 
+│                                ├ Status          : fixed 
 │                                ├ Layer            ╭ Digest: sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5
 │                                │                  │         391ab680a0928c62da08dc 
 │                                │                  ╰ DiffID: sha256:900d61988074d6c0e2469fe01b22c51cc30c988f30
 │                                │                            58c2eaa05aafcd5093585e 
 │                                ├ SeveritySource  : ubuntu 
-│                                ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-16599 
+│                                ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-130335 
 │                                ├ DataSource       ╭ ID  : ubuntu 
 │                                │                  ├ Name: Ubuntu CVE Tracker 
 │                                │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                                ├ Fingerprint     : sha256:bc9bef2324a580b6ad24ba9536078caf3cca7827a2b446fa7ba
-│                                │                   519105a265cc3 
-│                                ├ Title           : wget: wget: Denial of Service via crafted FTP OPIE/S-KEY
-│                                │                   authentication challenge 
-│                                ├ Description     : GNU wget is vulnerable to denial of service in its FTP
-│                                │                   OPIE/S-KEY authentication functionality. The
-│                                │                   server-supplied sequence number from the FTP challenge
-│                                │                   line is used as an iteration count for an MD5
-│                                │                   key-derivation loop without any upper bound validation. A
-│                                │                   malicious FTP server or a network attacker positioned to
-│                                │                   intercept FTP traffic can send a crafted OPIE challenge
-│                                │                   with a sequence number near INT_MAX, causing wget to
-│                                │                   perform up to approximately 2.1 billion MD5 computations
-│                                │                   and suspend for some time. The --timeout option does not
-│                                │                   mitigate this because it applies only to network I/O, not
-│                                │                   CPU computation.
-│                                │                   
-│                                │                   This issue was fixed in commit
-│                                │                   e9697d98e7249b0f68a6be040a4f3dcc5bc101fa 
-│                                ├ Severity        : LOW 
-│                                ├ CweIDs                  
-│                                │                  ───────
-│                                │                  CWE-606
+│                                ├ Fingerprint     : sha256:4ff450672128d9ceef9211df22399a0c2ba0665606349c766d5
+│                                │                   e28c9a7f683a0 
+│                                ├ Title           : Info-ZIP Zip 3.0 (and 3.1 beta through 3.1c) allows OS
+│                                │                   command injecti ... 
+│                                ├ Description     : Info-ZIP Zip 3.0 (and 3.1 beta through 3.1c) allows OS
+│                                │                   command injection by an attacker who controls the command
+│                                │                   line. The victim must use the -T option followed by a
+│                                │                   filename containing shell metacharacters, on a platform
+│                                │                   (such as Linux) where a suitable shell is run. This occurs
+│                                │                    because the system C library function is used. NOTE:
+│                                │                   there is no known common scenario in which an untrusted
+│                                │                   filename reaches a zip -T call. 
+│                                ├ Severity        : MEDIUM 
+│                                ├ CweIDs                 
+│                                │                  ──────
+│                                │                  CWE-78
 │                                │                  
-│                                ├ VendorSeverity   ╭ julia : 2 
-│                                │                  ├ photon: 2 
-│                                │                  ├ redhat: 2 
-│                                │                  ╰ ubuntu: 1 
-│                                ├ CVSS             ╭ julia  ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:
-│                                │                  │        │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
-│                                │                  │        ╰ V40Score : 5.1 
-│                                │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
-│                                │                           │           :N/A:H 
-│                                │                           ╰ V3Score : 6.5 
+│                                ├ VendorSeverity   ─ ubuntu: 2 
 │                                ├ References                                                                  
 │                                │                  ───────────────────────────────────────────────────────────
-│                                │                  https://access.redhat.com/security/cve/CVE-2026-16599      
-│                                │                  https://cert.pl/en/posts/2026/08/CVE-2026-16599            
-│                                │                  https://cert.pl/en/posts/2026/08/CVE-2026-16599/           
-│                                │                  https://github.com/advisories/GHSA-48r3-mr49-jp8x          
-│                                │                  https://gitlab.com/gnuwget/wget                            
-│                                │                  https://gitlab.com/gnuwget/wget/-/commit/e9697d98e7249b0f68
-│                                │                  a6be040a4f3dcc5bc101fa                                     
-│                                │                  https://nvd.nist.gov/vuln/detail/CVE-2026-16599            
+│                                │                  https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1143866  
+│                                │                  https://github.com/apple-oss-distributions/zip/blob/zip-11.
+│                                │                  1/zip/patch-Apple                                          
+│                                │                  https://infozip.sourceforge.net/Zip.html                   
 │                                │                                                                             
-│                                │                  https://www.cve.org/CVERecord?id=CVE-2026-16599            
+│                                │                  https://lists.debian.org/debian-security-announce/2026/msg0
+│                                │                  0350.html                                                  
+│                                │                  https://ubuntu.com/security/notices/USN-9289-1             
+│                                │                                                                             
+│                                │                  https://www.cve.org/CVERecord?id=CVE-2026-130335           
 │                                │                                                                             
 │                                │                  
-│                                ├ PublishedDate   : 2026-08-25T15:16:30.34Z 
-│                                ╰ LastModifiedDate: 2026-08-28T15:26:19.533Z 
+│                                ├ PublishedDate   : 2026-11-17T00:17:26.777Z 
+│                                ╰ LastModifiedDate: 2026-11-25T18:18:49.287Z 
 ├ [1]  ╭ Target  : Java 
 │      ├ Class   : lang-pkgs 
 │      ├ Type    : jar 
@@ -13454,7 +17475,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -13529,7 +17550,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -13601,7 +17622,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.53.0 
 │                        │      ├ Status          : fixed 
@@ -13796,7 +17817,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.57.0 
 │                        │      ├ Status          : fixed 
@@ -14090,7 +18111,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -14144,7 +18165,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -14201,7 +18222,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -14294,7 +18315,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -14353,7 +18374,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -14416,7 +18437,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -14465,7 +18486,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -14540,7 +18561,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -14591,7 +18612,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -14701,7 +18722,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -14809,7 +18830,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -14916,7 +18937,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -15023,7 +19044,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 543edd873ca3925d 
+│                        │      │                  ╰ UID : 4ae48b4f1c627374 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -15083,7 +19104,7 @@
 │                        │      ├ PkgID           : golang.org/x/sys@v0.31.0 
 │                        │      ├ PkgName         : golang.org/x/sys 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/sys@v0.31.0 
-│                        │      │                  ╰ UID : 7b335e2dc5e86970 
+│                        │      │                  ╰ UID : 1401b428fc1bb59d 
 │                        │      ├ InstalledVersion: v0.31.0 
 │                        │      ├ FixedVersion    : 0.44.0 
 │                        │      ├ Status          : fixed 
@@ -15127,7 +19148,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.23.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.23.0 
-│                        │      │                  ╰ UID : a4d32ca94379a239 
+│                        │      │                  ╰ UID : bb7f5a57f0dbb07a 
 │                        │      ├ InstalledVersion: v0.23.0 
 │                        │      ├ FixedVersion    : 0.41.0 
 │                        │      ├ Status          : fixed 
@@ -15177,7 +19198,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.23.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.23.0 
-│                        │      │                  ╰ UID : a4d32ca94379a239 
+│                        │      │                  ╰ UID : bb7f5a57f0dbb07a 
 │                        │      ├ InstalledVersion: v0.23.0 
 │                        │      ├ FixedVersion    : 0.39.0 
 │                        │      ├ Status          : fixed 
@@ -20484,7 +24505,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -20559,7 +24580,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -20631,7 +24652,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.53.0 
 │                        │      ├ Status          : fixed 
@@ -20826,7 +24847,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.57.0 
 │                        │      ├ Status          : fixed 
@@ -21120,7 +25141,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -21174,7 +25195,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -21231,7 +25252,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -21324,7 +25345,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -21383,7 +25404,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.45.0 
 │                        │      ├ Status          : fixed 
@@ -21446,7 +25467,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -21495,7 +25516,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -21570,7 +25591,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.55.0 
 │                        │      ├ Status          : fixed 
@@ -21621,7 +25642,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -21731,7 +25752,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -21839,7 +25860,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -21946,7 +25967,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -22053,7 +26074,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.38.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.38.0 
-│                        │      │                  ╰ UID : 8ccc6242cc22bcf0 
+│                        │      │                  ╰ UID : 7732c3ee2e8c50d5 
 │                        │      ├ InstalledVersion: v0.38.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -22113,7 +26134,7 @@
 │                        │      ├ PkgID           : golang.org/x/sys@v0.31.0 
 │                        │      ├ PkgName         : golang.org/x/sys 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/sys@v0.31.0 
-│                        │      │                  ╰ UID : 69426a06e9e01739 
+│                        │      │                  ╰ UID : 36f1ddae44f05194 
 │                        │      ├ InstalledVersion: v0.31.0 
 │                        │      ├ FixedVersion    : 0.44.0 
 │                        │      ├ Status          : fixed 
@@ -22157,7 +26178,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.23.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.23.0 
-│                        │      │                  ╰ UID : d0635a036f3c0e04 
+│                        │      │                  ╰ UID : 4b2bc9fadb9d412b 
 │                        │      ├ InstalledVersion: v0.23.0 
 │                        │      ├ FixedVersion    : 0.41.0 
 │                        │      ├ Status          : fixed 
@@ -22207,7 +26228,7 @@
 │                        │      ├ PkgID           : golang.org/x/text@v0.23.0 
 │                        │      ├ PkgName         : golang.org/x/text 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/text@v0.23.0 
-│                        │      │                  ╰ UID : d0635a036f3c0e04 
+│                        │      │                  ╰ UID : 4b2bc9fadb9d412b 
 │                        │      ├ InstalledVersion: v0.23.0 
 │                        │      ├ FixedVersion    : 0.39.0 
 │                        │      ├ Status          : fixed 
@@ -27518,7 +31539,7 @@
 │                        │     ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.46.0 
 │                        │     ├ PkgName         : go.opentelemetry.io/otel/sdk 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.46.0 
-│                        │     │                  ╰ UID : f82bee0d4027b10e 
+│                        │     │                  ╰ UID : d75346a028248263 
 │                        │     ├ InstalledVersion: v1.46.0 
 │                        │     ├ FixedVersion    : 1.47.0 
 │                        │     ├ Status          : fixed 
@@ -27599,7 +31620,7 @@
 │                        │     ├ PkgID           : go.opentelemetry.io/otel/trace@v1.46.0 
 │                        │     ├ PkgName         : go.opentelemetry.io/otel/trace 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0 
-│                        │     │                  ╰ UID : 14d9a402f7c48829 
+│                        │     │                  ╰ UID : 50f9169b981e1950 
 │                        │     ├ InstalledVersion: v1.46.0 
 │                        │     ├ FixedVersion    : 1.47.0 
 │                        │     ├ Status          : fixed 
@@ -27676,7 +31697,7 @@
 │                        │     ├ PkgID           : golang.org/x/crypto@v0.57.0 
 │                        │     ├ PkgName         : golang.org/x/crypto 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.57.0 
-│                        │     │                  ╰ UID : 5a513668c5248254 
+│                        │     │                  ╰ UID : ef3e97af4f172a0c 
 │                        │     ├ InstalledVersion: v0.57.0 
 │                        │     ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │     ├ Status          : fixed 
@@ -27715,7 +31736,7 @@
 │                        │     ├ PkgID           : golang.org/x/net@v0.60.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                        │     │                  ╰ UID : f8d356ba93d340b5 
+│                        │     │                  ╰ UID : 53cd1aea786d1569 
 │                        │     ├ InstalledVersion: v0.60.0 
 │                        │     ├ FixedVersion    : 0.62.0 
 │                        │     ├ Status          : fixed 
@@ -27772,7 +31793,7 @@
 │                              ├ PkgID           : golang.org/x/net@v0.60.0 
 │                              ├ PkgName         : golang.org/x/net 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                              │                  ╰ UID : f8d356ba93d340b5 
+│                              │                  ╰ UID : 53cd1aea786d1569 
 │                              ├ InstalledVersion: v0.60.0 
 │                              ├ FixedVersion    : 0.62.0 
 │                              ├ Status          : fixed 
@@ -27950,7 +31971,7 @@
 │                              ├ PkgID           : golang.org/x/crypto@v0.58.0 
 │                              ├ PkgName         : golang.org/x/crypto 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.58.0 
-│                              │                  ╰ UID : b91331781fa43a2d 
+│                              │                  ╰ UID : 8ae8e74d53874eb1 
 │                              ├ InstalledVersion: v0.58.0 
 │                              ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                              ├ Status          : fixed 
@@ -28437,7 +32458,7 @@
 │                        ├ [5] ╭ VulnerabilityID : CVE-2026-78663 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-6612
+│                        │     │                  GO-2026-6860
 │                        │     │                  
 │                        │     ├ PkgID           : golang.org/x/net@v0.57.0 
 │                        │     ├ PkgName         : golang.org/x/net 
@@ -28763,9 +32784,9 @@
 │      ├ Type           : gobinary 
 │      ├ Packages        
 │      ╰ Vulnerabilities ─ [0] ╭ VulnerabilityID : CVE-2026-97054 
-│                              ├ VendorIDs                           
-│                              │                  ───────────────────
-│                              │                  GHSA-q7gw-24fr-5p69
+│                              ├ VendorIDs                    
+│                              │                  ────────────
+│                              │                  GO-2026-6859
 │                              │                  
 │                              ├ PkgID           : stdlib@v1.27.3 
 │                              ├ PkgName         : stdlib 
@@ -28874,7 +32895,7 @@
 │                        │     ├ PkgID           : golang.org/x/crypto@v0.57.0 
 │                        │     ├ PkgName         : golang.org/x/crypto 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.57.0 
-│                        │     │                  ╰ UID : a9da161a047e8c9c 
+│                        │     │                  ╰ UID : 70a06f84e00da99c 
 │                        │     ├ InstalledVersion: v0.57.0 
 │                        │     ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │     ├ Status          : fixed 
@@ -28913,7 +32934,7 @@
 │                        │     ├ PkgID           : golang.org/x/net@v0.60.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                        │     │                  ╰ UID : 498b4d1984a514b9 
+│                        │     │                  ╰ UID : 2a1c990721e0b019 
 │                        │     ├ InstalledVersion: v0.60.0 
 │                        │     ├ FixedVersion    : 0.62.0 
 │                        │     ├ Status          : fixed 
@@ -28970,7 +32991,7 @@
 │                              ├ PkgID           : golang.org/x/net@v0.60.0 
 │                              ├ PkgName         : golang.org/x/net 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                              │                  ╰ UID : 498b4d1984a514b9 
+│                              │                  ╰ UID : 2a1c990721e0b019 
 │                              ├ InstalledVersion: v0.60.0 
 │                              ├ FixedVersion    : 0.62.0 
 │                              ├ Status          : fixed 
@@ -29506,7 +33527,7 @@
 │                        │     ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.46.0 
 │                        │     ├ PkgName         : go.opentelemetry.io/otel/sdk 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.46.0 
-│                        │     │                  ╰ UID : f7f68f856405bfdb 
+│                        │     │                  ╰ UID : 7ab8ca6c63762c26 
 │                        │     ├ InstalledVersion: v1.46.0 
 │                        │     ├ FixedVersion    : 1.47.0 
 │                        │     ├ Status          : fixed 
@@ -29587,7 +33608,7 @@
 │                        │     ├ PkgID           : go.opentelemetry.io/otel/trace@v1.46.0 
 │                        │     ├ PkgName         : go.opentelemetry.io/otel/trace 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.46.0 
-│                        │     │                  ╰ UID : fb9df7a724d44460 
+│                        │     │                  ╰ UID : b7b0fae76e1239d5 
 │                        │     ├ InstalledVersion: v1.46.0 
 │                        │     ├ FixedVersion    : 1.47.0 
 │                        │     ├ Status          : fixed 
@@ -29664,7 +33685,7 @@
 │                        │     ├ PkgID           : golang.org/x/crypto@v0.57.0 
 │                        │     ├ PkgName         : golang.org/x/crypto 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.57.0 
-│                        │     │                  ╰ UID : e072afbb4ae39a45 
+│                        │     │                  ╰ UID : 9acc41ef6db1ae5d 
 │                        │     ├ InstalledVersion: v0.57.0 
 │                        │     ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │     ├ Status          : fixed 
@@ -29703,7 +33724,7 @@
 │                        │     ├ PkgID           : golang.org/x/net@v0.60.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                        │     │                  ╰ UID : f858ce978ffab4b4 
+│                        │     │                  ╰ UID : cdbd835137a2ba9c 
 │                        │     ├ InstalledVersion: v0.60.0 
 │                        │     ├ FixedVersion    : 0.62.0 
 │                        │     ├ Status          : fixed 
@@ -29760,7 +33781,7 @@
 │                              ├ PkgID           : golang.org/x/net@v0.60.0 
 │                              ├ PkgName         : golang.org/x/net 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.60.0 
-│                              │                  ╰ UID : f858ce978ffab4b4 
+│                              │                  ╰ UID : cdbd835137a2ba9c 
 │                              ├ InstalledVersion: v0.60.0 
 │                              ├ FixedVersion    : 0.62.0 
 │                              ├ Status          : fixed 
@@ -29825,7 +33846,7 @@
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/exporters/otlp/otlptrace 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/o
 │                        │      │                  │       tlptrace@v1.35.0 
-│                        │      │                  ╰ UID : a50287d86f94150 
+│                        │      │                  ╰ UID : d1cb1abc526fa67e 
 │                        │      ├ InstalledVersion: v1.35.0 
 │                        │      ├ FixedVersion    : 1.45.0 
 │                        │      ├ Status          : fixed 
@@ -29909,7 +33930,7 @@
 │                        │      │                   grpc 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/exporters/otlp/o
 │                        │      │                  │       tlptrace/otlptracegrpc@v1.35.0 
-│                        │      │                  ╰ UID : 959830f35d853eb8 
+│                        │      │                  ╰ UID : c16def7d6fbd57d2 
 │                        │      ├ InstalledVersion: v1.35.0 
 │                        │      ├ FixedVersion    : 1.45.0 
 │                        │      ├ Status          : fixed 
@@ -29990,7 +34011,7 @@
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.44.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/sdk 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.44.0 
-│                        │      │                  ╰ UID : bb17d8b4f7c9d6ef 
+│                        │      │                  ╰ UID : 277166de3ba7e4b9 
 │                        │      ├ InstalledVersion: v1.44.0 
 │                        │      ├ FixedVersion    : 1.47.0 
 │                        │      ├ Status          : fixed 
@@ -30071,7 +34092,7 @@
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/sdk@v1.44.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/sdk 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/sdk@v1.44.0 
-│                        │      │                  ╰ UID : bb17d8b4f7c9d6ef 
+│                        │      │                  ╰ UID : 277166de3ba7e4b9 
 │                        │      ├ InstalledVersion: v1.44.0 
 │                        │      ├ FixedVersion    : 1.45.0 
 │                        │      ├ Status          : fixed 
@@ -30152,7 +34173,7 @@
 │                        │      ├ PkgID           : go.opentelemetry.io/otel/trace@v1.44.0 
 │                        │      ├ PkgName         : go.opentelemetry.io/otel/trace 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.44.0 
-│                        │      │                  ╰ UID : 5269b116e77ac3 
+│                        │      │                  ╰ UID : 9b7de82ee18f48d 
 │                        │      ├ InstalledVersion: v1.44.0 
 │                        │      ├ FixedVersion    : 1.47.0 
 │                        │      ├ Status          : fixed 
@@ -30233,7 +34254,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.55.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.55.0 
-│                        │      │                  ╰ UID : 1647aab786764fe 
+│                        │      │                  ╰ UID : 1234aeb93f8ed744 
 │                        │      ├ InstalledVersion: v0.55.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -30306,7 +34327,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.55.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.55.0 
-│                        │      │                  ╰ UID : 1647aab786764fe 
+│                        │      │                  ╰ UID : 1234aeb93f8ed744 
 │                        │      ├ InstalledVersion: v0.55.0 
 │                        │      ├ FixedVersion    : 0.56.0 
 │                        │      ├ Status          : fixed 
@@ -30357,7 +34378,7 @@
 │                        │      ├ PkgID           : golang.org/x/crypto@v0.55.0 
 │                        │      ├ PkgName         : golang.org/x/crypto 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/crypto@v0.55.0 
-│                        │      │                  ╰ UID : 1647aab786764fe 
+│                        │      │                  ╰ UID : 1234aeb93f8ed744 
 │                        │      ├ InstalledVersion: v0.55.0 
 │                        │      ├ FixedVersion    : 0.58.1-0.20261009181718-2f1f834330b2 
 │                        │      ├ Status          : fixed 
@@ -30396,7 +34417,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : e226b92705309364 
+│                        │      │                  ╰ UID : 38cbbe66532c507c 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.62.0 
 │                        │      ├ Status          : fixed 
@@ -30453,7 +34474,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : e226b92705309364 
+│                        │      │                  ╰ UID : 38cbbe66532c507c 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -30546,7 +34567,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : e226b92705309364 
+│                        │      │                  ╰ UID : 38cbbe66532c507c 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -30656,7 +34677,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : e226b92705309364 
+│                        │      │                  ╰ UID : 38cbbe66532c507c 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -30764,7 +34785,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : e226b92705309364 
+│                        │      │                  ╰ UID : 38cbbe66532c507c 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -30871,7 +34892,7 @@
 │                        │      ├ PkgID           : golang.org/x/net@v0.58.0 
 │                        │      ├ PkgName         : golang.org/x/net 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                        │      │                  ╰ UID : e226b92705309364 
+│                        │      │                  ╰ UID : 38cbbe66532c507c 
 │                        │      ├ InstalledVersion: v0.58.0 
 │                        │      ├ FixedVersion    : 0.60.0 
 │                        │      ├ Status          : fixed 
@@ -30978,7 +34999,7 @@
 │                               ├ PkgID           : golang.org/x/net@v0.58.0 
 │                               ├ PkgName         : golang.org/x/net 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.58.0 
-│                               │                  ╰ UID : e226b92705309364 
+│                               │                  ╰ UID : 38cbbe66532c507c 
 │                               ├ InstalledVersion: v0.58.0 
 │                               ├ FixedVersion    : 0.62.0 
 │                               ├ Status          : fixed 
@@ -31272,7 +35293,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:44622            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:51057            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:97562            
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-41567       
+│                        │      │                  CWE-407                                                     
 │                        │      │                  https://bugzilla.redhat.com/2467822                         
 │                        │      │                  https://bugzilla.redhat.com/2485356                         
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467822         
@@ -32497,7 +36518,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54441            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54531            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:54580            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:54757            
+│                        │      │                  CWE-390                                                     
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56143            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56223            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:56340            
@@ -36828,384 +40849,384 @@
                        ├ Title    : Asymmetric Private Key 
                        ├ StartLine: 2 
                        ├ EndLine  : 37 
-                       ├ Code      ─ Lines Number│Content│IsCause│Annotation│Truncated│Highlighted│FirstCause│...
-                       │                   ──────┼───────┼───────┼──────────┼─────────┼───────────┼──────────┼...
-                       │                   1     │-----BE│false  │          │false    │-----BEGIN │false     │...
-                       │                         │GIN    │       │          │         │OPENSSH    │          │...
-                       │                         │OPENSSH│       │          │         │PRIVATE    │          │...
-                       │                         │PRIVATE│       │          │         │KEY-----   │          │...
-                       │                         │KEY----│       │          │         │           │          │...
-                       │                         │-      │       │          │         │           │          │...
-                       │                   2     │*******│true   │          │false    │***********│true      │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   3     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   4     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   5     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   6     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   7     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   8     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   9     │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   10    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   11    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   12    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   13    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   14    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   15    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   16    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   17    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   18    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   19    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   20    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   21    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   22    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   23    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   24    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   25    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   26    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   27    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   28    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   29    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   30    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   31    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   32    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   33    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   34    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   35    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   36    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │****       │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                   37    │*******│true   │          │false    │***********│false     │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │***********│          │...
-                       │                         │*******│       │          │         │********** │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*******│       │          │         │           │          │...
-                       │                         │*****  │       │          │         │           │          │...
-                       │                         │       │       │          │         │           │          │...
-                       │                         │       │       │          │         │           │          │...
-                       │                   38    │-----EN│false  │          │false    │-----END   │false     │...
-                       │                         │D      │       │          │         │OPENSSH    │          │...
-                       │                         │OPENSSH│       │          │         │PRIVATE    │          │...
-                       │                         │PRIVATE│       │          │         │KEY-----   │          │...
-                       │                         │KEY----│       │          │         │           │          │...
-                       │                         │-      │       │          │         │           │          │...
-                       │                         │       │       │          │         │           │          │...
-                       │                         │       │       │          │         │           │          │...
-                       │                         │       │       │          │         │           │          │...
-                       │                         │       │       │          │         │           │          │...
+                       ├ Code      ─ Lines Number│Content│IsCause                                            │...
+                       │                   ──────┼───────┼───────────────────────────────────────────────────┼...
+                       │                   1     │-----BE│false                                              │...
+                       │                         │GIN    │                                                   │...
+                       │                         │OPENSSH│                                                   │...
+                       │                         │PRIVATE│                                                   │...
+                       │                         │KEY----│                                                   │...
+                       │                         │-      │                                                   │...
+                       │                   2     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   3     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   4     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   5     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   6     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   7     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   8     │*******│https://bugzilla.redhat.com/show_bug.cgi?id=2544127│...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   9     │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   10    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   11    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   12    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   13    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   14    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   15    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   16    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   17    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   18    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   19    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   20    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   21    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   22    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   23    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   24    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   25    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   26    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   27    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   28    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   29    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   30    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   31    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   32    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   33    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   34    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   35    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   36    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                   37    │*******│true                                               │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*******│                                                   │...
+                       │                         │*****  │                                                   │...
+                       │                         │       │                                                   │...
+                       │                         │       │                                                   │...
+                       │                   38    │-----EN│false                                              │...
+                       │                         │D      │                                                   │...
+                       │                         │OPENSSH│                                                   │...
+                       │                         │PRIVATE│                                                   │...
+                       │                         │KEY----│                                                   │...
+                       │                         │-      │                                                   │...
+                       │                         │       │                                                   │...
+                       │                         │       │                                                   │...
+                       │                         │       │                                                   │...
+                       │                         │       │                                                   │...
                        │                   
                        ├ Match    : ********************************************************************** 
                        ├ Layer     ╭ Digest   : sha256:fc760ccd5b877ddfb69b2e9be5e9b81386128170b5391ab680a0928c
